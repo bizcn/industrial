@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-03T23:43:48.547Z",
+  "generatedAt": "2026-12-04T01:24:16.286Z",
   "pages": 548,
   "indexablePages": 548,
   "searchDocuments": 466,
@@ -22,13 +22,13 @@
     },
     {
       "path": "404.html",
-      "bytes": 7041,
-      "sha256": "82044e6bebd23553d104f3457273caf82879a497a79f66ec59fd49b3d2678dcc"
+      "bytes": 9665,
+      "sha256": "61be8970c0f267219544d4f8e603498855f4baa251ca17a833e50f725476bde6"
     },
     {
       "path": "about/index.html",
-      "bytes": 10399,
-      "sha256": "715a5927c6548ee1e958560821ab19ae6f89f6ff3671f46fe32e72b38d502019"
+      "bytes": 13023,
+      "sha256": "1edbdc0dc0af99e2e032ada6d4e24afc16a70da226e2ba8571b465454b46d4f0"
     },
     {
       "path": "assets/images/aksum-coin-trade-circuit.svg",
@@ -1697,2518 +1697,2518 @@
     },
     {
       "path": "collections/era-industrial-zh/index.html",
-      "bytes": 59046,
-      "sha256": "c02cfce62fae29b2fd6e44a7e2fe4f634f7d81982adbeabae54974fafcb01988"
+      "bytes": 61670,
+      "sha256": "4783825ea31ea5d175673a5dd1e500edefed227a28f6ad7b14663a2270466e62"
     },
     {
       "path": "collections/region-africa-zh/index.html",
-      "bytes": 10802,
-      "sha256": "b7a64041e3ed5be15e699e4286d696a3e1f172fe063be4339f55237ec00320e7"
+      "bytes": 13426,
+      "sha256": "710549433b4ddd26dd2166aff97e637986c816cb03394ff07780550605435e5c"
     },
     {
       "path": "collections/region-americas-zh/index.html",
-      "bytes": 16417,
-      "sha256": "f13377c9bcfbb033bf85856f55595f57568c2b9742736a5fe9dfeb7b14e4b1de"
+      "bytes": 19041,
+      "sha256": "d1608a7a25059c23be419e6d6e57d7e9877bcc9f8d1b9c5c18225f541daf0cc9"
     },
     {
       "path": "collections/region-central-west-asia-zh/index.html",
-      "bytes": 13182,
-      "sha256": "833542b457446f424f68b7b9c99a6b40a1d92fd7ba66ddaf94622c4e855caa4a"
+      "bytes": 15806,
+      "sha256": "12e929c0096f5685a22a7dcd46f8409511da9b97bfc742c6f80e851edd2bee85"
     },
     {
       "path": "collections/region-east-asia-zh/index.html",
-      "bytes": 13873,
-      "sha256": "c19f2eefb60c1df065b0d3933f12a53b6c03ec3b258e6be103ad33756de8af71"
+      "bytes": 16497,
+      "sha256": "8f87ecb66776c3b107657f5c7f889d3b2f878d0401a1566b2cb9f2054cb4e4e1"
     },
     {
       "path": "collections/region-europe-mediterranean-zh/index.html",
-      "bytes": 15439,
-      "sha256": "80ab882a376621f7fc5e9a1601c6a3cc0123796dbe675a546145c8a135a688c1"
+      "bytes": 18063,
+      "sha256": "ef70dcedc934a0252eb0a7d0e9668b89d0a7146eaa8598caf6eaae99748ac97c"
     },
     {
       "path": "collections/region-oceania-zh/index.html",
-      "bytes": 9454,
-      "sha256": "ff5cac016d15fc53411f9146a60450693124de26a3f9181c908c450b0c53dc4f"
+      "bytes": 12078,
+      "sha256": "e723728f92bc39d31ac28b059b6d49f57b68fbf260ba3a0f6649615a7a3173e7"
     },
     {
       "path": "collections/region-south-asia-zh/index.html",
-      "bytes": 19998,
-      "sha256": "960bd764531fd12c4986f6fca1bebfec8d67d0842f805ba4cf669adca941cf7d"
+      "bytes": 22622,
+      "sha256": "6f6f84e1519af2a739bab42239cf0a40768acb9f3f450f58744707276f8bcecc"
     },
     {
       "path": "collections/region-southeast-asia-zh/index.html",
-      "bytes": 16098,
-      "sha256": "99797bc5875bbbfe05a0b7592964373d64a1bc824bfbfe940f525947fde2f120"
+      "bytes": 18722,
+      "sha256": "0969f8e1931b6f381adcf789db5ce203335016ba8818f481428ee75422a9b475"
     },
     {
       "path": "collections/series-china-reform-zh/index.html",
-      "bytes": 8184,
-      "sha256": "0add5ec7168acc0b5e96bbe955dc0d739fdfd3f8ab85699d0ca9ce971dbdf169"
+      "bytes": 10808,
+      "sha256": "c4a9cf38f1a863bb0471b2930de8b25db2f3335619285e9424ba021d03ed89a1"
     },
     {
       "path": "collections/series-chola-zh/index.html",
-      "bytes": 8212,
-      "sha256": "40a0aa7df8f591151f7acf7649204369ab40b19f6c20d33c64d5a118c95291fb"
+      "bytes": 10836,
+      "sha256": "2b9e059eaabdbb9d084ceaf55dd05f243bcf602d8e41e0a0f6b2c780ec658b53"
     },
     {
       "path": "collections/series-container-zh/index.html",
-      "bytes": 8121,
-      "sha256": "40d92697f9e5da5a1e69d4209faa0d5c780c17fb2a6b99868d3e00d4703fad72"
+      "bytes": 10745,
+      "sha256": "9b1aa0c781fc719cdecfebe2093fe04d57bf327931f73e32721dc27cdf378711"
     },
     {
       "path": "collections/series-deli-zh/index.html",
-      "bytes": 16225,
-      "sha256": "b31ac7371c6949c530c6c3e3a3ef433304bf98b75f3c0765b19f006577c27aa6"
+      "bytes": 18849,
+      "sha256": "06832c9aa1630d0bc3fc63ddc1fc53b855fdfea24cf5c786cfecfd0f480db395"
     },
     {
       "path": "collections/series-denizli-zh/index.html",
-      "bytes": 8219,
-      "sha256": "dec2510c80aaf3743a91f8094a692994e643a0376370be96bcba8261229c1021"
+      "bytes": 10843,
+      "sha256": "43909b3bea5ba89f2872d5a8f5ebef50e56cef4d49bee175efdde0bb5a6cb925"
     },
     {
       "path": "collections/series-dongson-zh/index.html",
-      "bytes": 8258,
-      "sha256": "fd7723e9773afebede044c10630f664ef5373d001b3b52f4fa0f97b100ccb1ab"
+      "bytes": 10882,
+      "sha256": "52c6dc0c875c3eb88d8fefce4824f83f5390103d44ba2837b83fe577130afd37"
     },
     {
       "path": "collections/series-eic-zh/index.html",
-      "bytes": 8064,
-      "sha256": "36b7f862dd626284b95f691aef14a57e57c595a3d8ccd90b5a2aaf5d77e3aa29"
+      "bytes": 10688,
+      "sha256": "e656088b48f5978654c6cc236caaf05a84a539127532ee772d85bb59845f535b"
     },
     {
       "path": "collections/series-ford-zh/index.html",
-      "bytes": 9525,
-      "sha256": "398f8a801c3d4b2c3b9452d3af21e86952f3083c6271005dd3f6e1f82cdfbe22"
+      "bytes": 12149,
+      "sha256": "50f9c915ef6e06a01acb6c3900807c78bab5acfb19033784825d7256ce347c20"
     },
     {
       "path": "collections/series-gulf-swf-zh/index.html",
-      "bytes": 8245,
-      "sha256": "63572d088d0014c9ce801de8071c58d762f9935ba535101c714a2e9c4d489632"
+      "bytes": 10869,
+      "sha256": "15b375d7bda2b73011b30e0c0d32d98891538bff8d5aa912e21642383a9fe6c1"
     },
     {
       "path": "collections/series-hanse-zh/index.html",
-      "bytes": 8059,
-      "sha256": "abde5e4fec6796d6df2c1bbd55aa9c07577713a3b94047f9130cf95802696176"
+      "bytes": 10683,
+      "sha256": "8b36bbfabde76cd055d0f35dec4cf0135dc662f0171ab8b6ef082223a2857c85"
     },
     {
       "path": "collections/series-ikea-zh/index.html",
-      "bytes": 8078,
-      "sha256": "1305b68e7c74f282057ada2c76b66ef53a066a6857ac7aa9c8f4d4a1022e2dea"
+      "bytes": 10702,
+      "sha256": "e77938278fd5938ff1296546c68e16acf099d625bf2abe9b12aac658d16e5646"
     },
     {
       "path": "collections/series-indus-zh/index.html",
-      "bytes": 8269,
-      "sha256": "446570d7496f0ec20321e408c378ca0d965fb204e77d69b1b41406eb513a9b63"
+      "bytes": 10893,
+      "sha256": "79f5957beedd53dc7186d54f0aceca11cc12e3a72faa0ee5bd4f7cbe9a81da22"
     },
     {
       "path": "collections/series-korea-chaebol-zh/index.html",
-      "bytes": 8069,
-      "sha256": "b8a5d341a04f7af253cfdffb36a273f1e57f3fbcd50bcb5529102276e8b48bd3"
+      "bytes": 10693,
+      "sha256": "49aeeac496eadb42b5660a9fd3e6089f11b0b2c881d4cb7bb58edc650fcd7cd3"
     },
     {
       "path": "collections/series-lydian-zh/index.html",
-      "bytes": 8082,
-      "sha256": "04b67caebc8a0e36a9247862388e52fb35ac8ad4c722ee07e359bf9a36cdfe33"
+      "bytes": 10706,
+      "sha256": "1a15c73c382882d87cb33b054e7534242321f2b2df704b3386642ef4626c120d"
     },
     {
       "path": "collections/series-manila-zh/index.html",
-      "bytes": 8259,
-      "sha256": "62b98f272dfd6a36e80c264565035ba8f0865c44456df4205db23810ea0d4679"
+      "bytes": 10883,
+      "sha256": "08ab403dee2b38df8060ca071083b3f1dde4843637f534754a564772aebfd198"
     },
     {
       "path": "collections/series-mercado-libre-zh/index.html",
-      "bytes": 8208,
-      "sha256": "ae5eeb4b04e5072fc5af8daf707ffda6ef83a6cf46af366a5b9d5b471d6d3e6d"
+      "bytes": 10832,
+      "sha256": "3b8556fe54422afc4cb0ca1fcb75a916fa306b11bebfdc909f4450b18eaec868"
     },
     {
       "path": "collections/series-mongol-zh/index.html",
-      "bytes": 8088,
-      "sha256": "7b46ead0257810750f85df6c1a02085877eecf114351eaba1b5d43c302065621"
+      "bytes": 10712,
+      "sha256": "751943fa6182ff52ed99586afd239d72507c7a112322e76c65d3e612b17d08bf"
     },
     {
       "path": "collections/series-mughal-textiles-zh/index.html",
-      "bytes": 8133,
-      "sha256": "bdf62b5fccd30295d3af914b76461e952b21be59369c1aee2bdd40656cebc2ad"
+      "bytes": 10757,
+      "sha256": "a92736eeab0f7b07d585eed18fab016b96fb50cfc195d70db05fd6ec55f7d602"
     },
     {
       "path": "collections/series-nigeria-oil-zh/index.html",
-      "bytes": 8209,
-      "sha256": "675b35393f2c9e888615d17a7ffc15396501e6e264fbcebe5c8e1397c353e0ee"
+      "bytes": 10833,
+      "sha256": "da7319601fb6b3b1a7f99d4542148a9176ce7b9086bc0a32ab92a23a9f2b9b53"
     },
     {
       "path": "collections/series-ottoman-tobacco-zh/index.html",
-      "bytes": 13307,
-      "sha256": "963d986ad764bee36cecf97e8c5a2b0235ebed9359c820c296eeec713c6a0393"
+      "bytes": 15931,
+      "sha256": "0fead2d5163cd3dda2ebf94bcfe8ec32e32e4232c15c691a894d3c40a67f3477"
     },
     {
       "path": "collections/series-persia-zh/index.html",
-      "bytes": 8106,
-      "sha256": "9d140842072f75b371fa88618a916f61763dc8ef0feff302c8871590e45f45f6"
+      "bytes": 10730,
+      "sha256": "7598893a2a3dc6698204fa6f21b59227e9148e91a8d7b168d1330ccfe68a1412"
     },
     {
       "path": "collections/series-phoenician-zh/index.html",
-      "bytes": 8144,
-      "sha256": "f4184bfa6f164dcb740d87f1934a9bc4158ffe1ddb123f5ce1e74231c7264f9e"
+      "bytes": 10768,
+      "sha256": "671fbb440e75322a37b3fb4af61b4b4759571e00dff0ecab35741cebe00f9091"
     },
     {
       "path": "collections/series-quanzhou-zh/index.html",
-      "bytes": 8302,
-      "sha256": "f0975c6ffa3ad11ec6250dac23ee69226bbc33b5c8888030c04610bc70ce9d7b"
+      "bytes": 10926,
+      "sha256": "b7dc5ecf02e8cc3cbc7228ffbd862929085c4f8cc535757fc85c3934215808e2"
     },
     {
       "path": "collections/series-rong-zh/index.html",
-      "bytes": 10987,
-      "sha256": "4a08680c66e9627a5af697c455cfa9e937f8654dae6034252e4b66944448e6d1"
+      "bytes": 13611,
+      "sha256": "4b50b9694fb2e8226063e75bd8954446eac4f871a40b09719415e492f8a7ea15"
     },
     {
       "path": "collections/series-standard-oil-zh/index.html",
-      "bytes": 10884,
-      "sha256": "44975cc47c8618ebb572ab3433f60de30f3223a374564ba1ed83837bd909cd58"
+      "bytes": 13508,
+      "sha256": "5f77da77bedce76ba31eba3b1c4438c39c7c869fb95b9c7b765010c35df5e183"
     },
     {
       "path": "collections/series-sugar-slavery-zh/index.html",
-      "bytes": 8186,
-      "sha256": "ddf0deab7eba518ea6830a3613f12ec95315b8fa801195164e9c24730e9f0be5"
+      "bytes": 10810,
+      "sha256": "bdbcc6360fe3fdf83cb3b46de652189efec849065e984ac868b27b01664a5dcf"
     },
     {
       "path": "collections/series-swahili-zh/index.html",
-      "bytes": 8051,
-      "sha256": "62732cd6b964410a615e28f6c97c7e54e5b982bb313f70b23faa987a00587735"
+      "bytes": 10675,
+      "sha256": "907d2ebd26dd9a601522cb0cdd4434e7d90b37ce1287b2bd6266e238e0b3f24e"
     },
     {
       "path": "collections/series-tata-zh/index.html",
-      "bytes": 20325,
-      "sha256": "0c378f644dc6304f3e46b7e23b332c81a83f40bc18c185ffb18f5a451d65e638"
+      "bytes": 22949,
+      "sha256": "2ea899e2d15e66d022e6b07bb1e1dd6a0f674ab9925e7670317d69f0f688b39a"
     },
     {
       "path": "collections/series-tech-geopolitics-zh/index.html",
-      "bytes": 8378,
-      "sha256": "f3d5f0dd6fa335915efa73351c5f6c6ff9564b6a2dedfa811486151be32c8f0d"
+      "bytes": 11002,
+      "sha256": "95d5c52e33b4b7d6547b482a813b36e5a8e5b446ecc41e1dfffe0a854e7ffbe4"
     },
     {
       "path": "collections/series-toyota-zh/index.html",
-      "bytes": 8175,
-      "sha256": "85ac6fee7af858dd09ead1f22a8e136d8a5aaca0e5e06efbbdfd3d570acdda70"
+      "bytes": 10799,
+      "sha256": "fe373d9bfdea1bf0a3409687031fcb10ad01b8d3a51620838fd518c1b88a99ba"
     },
     {
       "path": "collections/series-upi-zh/index.html",
-      "bytes": 8209,
-      "sha256": "695a9758f6a4d8d594fc57ef2cc9025a2718e52a43860328a4e03eed8ce24f22"
+      "bytes": 10833,
+      "sha256": "0df1aff78439996e6880a7cccb4f89e590e54ef6cfcf17c02db5b7dfcd2c0732"
     },
     {
       "path": "collections/theme-consumption-zh/index.html",
-      "bytes": 17098,
-      "sha256": "822d32a6d82902be7ffdb38026a351e32fcdd1269d94682679794c3595996c3c"
+      "bytes": 19722,
+      "sha256": "ada32cd77e0b2a826f0d4431a80b5f6544d8aabf1fcf5a792010deee6a8ae07a"
     },
     {
       "path": "collections/theme-empire-zh/index.html",
-      "bytes": 15412,
-      "sha256": "1ddfdedf3e8291cca1987a8b40650b3308c0f42cca56f0eed99ae7a27e37b758"
+      "bytes": 18036,
+      "sha256": "6d19d161a6461f22b8095df9e9592c89c83b798f4d91cc9b9f9e2e91f29f2a36"
     },
     {
       "path": "collections/theme-finance-zh/index.html",
-      "bytes": 18297,
-      "sha256": "47db35b7c5f8becea823c9fc7ba3b653ff82287191dc69a2bafdce6855fabb80"
+      "bytes": 20921,
+      "sha256": "c3d88bc3201b5e365c3a7d7b31b16db4c2972863630c755cb36be095ce558484"
     },
     {
       "path": "collections/theme-information-zh/index.html",
-      "bytes": 13696,
-      "sha256": "ceead2a629f81694897a24b7a9d03fe88027651fa1816d8d28f380c12912f0a4"
+      "bytes": 16320,
+      "sha256": "0bbf743507ac3035a5b21f9141816d24e5cc821fe0b0805b1fdf4e812f634e9b"
     },
     {
       "path": "collections/theme-labor-zh/index.html",
-      "bytes": 31656,
-      "sha256": "302759bd7919a0491368f678ce5662ee1dc431f87f0924ad97c45a2cde08ca88"
+      "bytes": 34280,
+      "sha256": "e6e8649d0aaeeed7a4af52901b75200fdbf1275c4bdbe4266d2eca75e0e3f087"
     },
     {
       "path": "collections/theme-organization-zh/index.html",
-      "bytes": 17807,
-      "sha256": "2e79b3dd147c99a695d32de955f94af19adcc969005478fe6438bc97159b194a"
+      "bytes": 20431,
+      "sha256": "109928b0ccd4e803d74deac70793992622fa3796365b3db4dee239160214c18f"
     },
     {
       "path": "collections/theme-production-zh/index.html",
-      "bytes": 18102,
-      "sha256": "f154cf8c0687cf35c3c7c4e09944f74d566be9917d1e7cd8ef67433212a0c5b5"
+      "bytes": 20726,
+      "sha256": "bdec86e4f90b0db1431e967e89b1102fc1c1904c82f10198b4a4b943e61ba535"
     },
     {
       "path": "collections/theme-resources-zh/index.html",
-      "bytes": 26979,
-      "sha256": "c1a90eae71bd6c56627f54612cd9320c5ebb49d37824aaacd06f26d7675a580d"
+      "bytes": 29603,
+      "sha256": "50dff371a854a9bb902c852e1a2510afc438850114ec8f5f95b6611a8ad82d6e"
     },
     {
       "path": "collections/theme-state-zh/index.html",
-      "bytes": 21146,
-      "sha256": "b59405ca2f567fa3c72be69e54a2ef58b773e266f5af9f46460ced41465bad29"
+      "bytes": 23770,
+      "sha256": "dcd432f05e7db6007754c0966a1baf63df3597513f0d6704031ca84f3cf12f67"
     },
     {
       "path": "collections/theme-technology-zh/index.html",
-      "bytes": 13789,
-      "sha256": "0e34d171448479796a2daea11f0d3c78a97758792d49f76927ba73fa8d1c07f5"
+      "bytes": 16413,
+      "sha256": "48acf7f8e8e5b60527deeb6a87d2bb2989e6ecf8fa293c49acb23c09eab78734"
     },
     {
       "path": "collections/theme-trade-zh/index.html",
-      "bytes": 26218,
-      "sha256": "578e38adbc472005b8bb8e41668ae2b5f2fce1e2d0345d8a4b3c3c245e6f9d41"
+      "bytes": 28842,
+      "sha256": "5da8bc223bcc92e0769e6971c9bcdb536b76217ba4c30f77c12879043c8e4b3f"
     },
     {
       "path": "collections/theme-transport-zh/index.html",
-      "bytes": 17002,
-      "sha256": "ae836a4ba20e960425a9b190dcf60b7f3dbde147a153e4aacd85ff23a42f63f9"
+      "bytes": 19626,
+      "sha256": "83d81abd74c48da539afd5b402fdc3959fb8e1e7969bab3d09611866f43e720f"
     },
     {
       "path": "corrections/index.html",
-      "bytes": 8653,
-      "sha256": "f176c80f20d2c95f6cad43ff7fb29b280ff7461714d1060b4105b015e8b999ae"
+      "bytes": 11277,
+      "sha256": "a0a176e43419aa34d671afaa58d1f3b2d73fb1bed93dd9d1a322423240214bc2"
     },
     {
       "path": "countries/index.html",
-      "bytes": 9394,
-      "sha256": "71f1ca9c75b215c47d95544dbd5a16ce0d6e1425880f872fa7eba1267493f27f"
+      "bytes": 12018,
+      "sha256": "578bcc2ff0ab70562c640129e5164b772d476d10a9ccbce7a8687cc30dca6897"
     },
     {
       "path": "en/about/index.html",
-      "bytes": 10760,
-      "sha256": "8698fe2170b02e90ac56043c53d55064eff272582bc7dd052dc215cd395e67d0"
+      "bytes": 13500,
+      "sha256": "b5c65141795d7c800856b85c3110e2d0abb570790cc5d8fca2d8e07ec3fdbd79"
     },
     {
       "path": "en/collections/era-industrial-en/index.html",
-      "bytes": 61776,
-      "sha256": "20f7b9d952f8f7eb493e1282364b0358bf2b12ee2daa0a8a4dd3a90cfcb7a678"
+      "bytes": 64516,
+      "sha256": "554b8b3f61c438b962c9036fb328e854e6c57bb82fc12d6fcae28dce9e205ade"
     },
     {
       "path": "en/collections/region-africa-en/index.html",
-      "bytes": 10987,
-      "sha256": "b9275c9f9703591f3dfcef6112d8c11cd22e8d910ab7b7ec41df7f57e21fe9d5"
+      "bytes": 13727,
+      "sha256": "33ecb83c99387818980bf0756180251b32f1af34731944ad1c4e4c4484f54a02"
     },
     {
       "path": "en/collections/region-americas-en/index.html",
-      "bytes": 16723,
-      "sha256": "65cdab413d13ca2d04cf488fa2a943fe99a32230e7d5e470d65f5a8825ddc5cb"
+      "bytes": 19463,
+      "sha256": "8d2dc6e62a0ed4589b2d1e7aaa8ebd9ba8f3a6d6190dc92d71eda1f0e6b0e00f"
     },
     {
       "path": "en/collections/region-central-west-asia-en/index.html",
-      "bytes": 13651,
-      "sha256": "3791312664641dbbd172c2166aba81c2307a530735df06df4fd8ed5ee882af86"
+      "bytes": 16391,
+      "sha256": "ca4cca38518b770e52781b07eb10f953ad3b852bd3914e02c20da4d2e277e559"
     },
     {
       "path": "en/collections/region-east-asia-en/index.html",
-      "bytes": 14360,
-      "sha256": "87ec2a1a3a51b006130ba6d3aa3723682a9dbf54e814b2ba495c82f24fa9c164"
+      "bytes": 17100,
+      "sha256": "1765e710c503e0b1e66279ca031e5cb66a290422b44792bf54ffcc163584baaf"
     },
     {
       "path": "en/collections/region-europe-mediterranean-en/index.html",
-      "bytes": 16029,
-      "sha256": "1c942bae3355a6e4da28f00a89808e995652ad0e72f1c7c0cdaea38fc6356aec"
+      "bytes": 18769,
+      "sha256": "aaee78bf827dcd57e8943a87ed9c5ab7f33e06a07056be06494f4c96d60fc6e6"
     },
     {
       "path": "en/collections/region-oceania-en/index.html",
-      "bytes": 9510,
-      "sha256": "e05eeb15a2448a2fee0f1875442274a5cc037a7ffbf66d3411d38961512e6592"
+      "bytes": 12250,
+      "sha256": "a895d06f912d09ee67e7fc416a072fd9e74131106c40999d8b60c672f5beabac"
     },
     {
       "path": "en/collections/region-south-asia-en/index.html",
-      "bytes": 20714,
-      "sha256": "a5490fcd2f7036640730ccaeca2eaeb0c737428e96f641ef06ee4d1d5537f7f6"
+      "bytes": 23454,
+      "sha256": "a3ce8b692903f3e1ab1223d373a603e576ac786d99d307f4c98c08fa994aace0"
     },
     {
       "path": "en/collections/region-southeast-asia-en/index.html",
-      "bytes": 16754,
-      "sha256": "f2aabf3cd08d94f5b6cfbb4b7a217cf0c00ed72a7995aa0ab7a06c47ba4b697a"
+      "bytes": 19494,
+      "sha256": "20b20fea9464c785c5b4745f3d487d1024a3979d8c4bebb529bf9f0a1a2cbdd7"
     },
     {
       "path": "en/collections/series-china-reform-en/index.html",
-      "bytes": 8334,
-      "sha256": "59312a685a51b3237be18c23dc18cae99d0339774ac1aaad436b19e8455b07c9"
+      "bytes": 11074,
+      "sha256": "0b6b54bab54fff6782a79bae27255bedc9c9f6a305015ca975984e731fa6867e"
     },
     {
       "path": "en/collections/series-chola-en/index.html",
-      "bytes": 8359,
-      "sha256": "ebe4815e61db26ad41115b9dabc476ee3fa4512a45d9b6c6b62c14ca1be519d9"
+      "bytes": 11099,
+      "sha256": "fc13658e5c93a63c71307b448a7c701aca9a91ed1a744aa5de8dd4da7874387b"
     },
     {
       "path": "en/collections/series-container-en/index.html",
-      "bytes": 8287,
-      "sha256": "c0c084ca6a3489aaec3fbed9db6536e1e4c8f7be5ac1c5a6495868f9c734fcbb"
+      "bytes": 11027,
+      "sha256": "f34aa4931975718a9504c8ce9e548ae5c5eeccd72ea5e1cfd61fa653ae4b5052"
     },
     {
       "path": "en/collections/series-deli-en/index.html",
-      "bytes": 16907,
-      "sha256": "c73fa575b8931190119008fb3c6ba4a34297a4b13b1c06fee7100c441d4e361c"
+      "bytes": 19647,
+      "sha256": "6a0411e559c8189bc283aa30ce89e36d25fa542edab3fa2366d2a721447e23cf"
     },
     {
       "path": "en/collections/series-denizli-en/index.html",
-      "bytes": 8259,
-      "sha256": "ac08ae7f7a38d393599bbecde785378fffd5247f4490580b778bfde970b15d61"
+      "bytes": 10999,
+      "sha256": "bb9366cc981b762a97382f849ea0c6fe7477244ed21891fdcfb8cec5ba392418"
     },
     {
       "path": "en/collections/series-dongson-en/index.html",
-      "bytes": 8389,
-      "sha256": "2d4c11b57d957a8c83b2682a792a177e1b7d7576de0f8e340646e424b5e6e6a1"
+      "bytes": 11129,
+      "sha256": "6a3999533b0e08eb0284e17172537216e5dcbac723f462c149acd58aa5d8f566"
     },
     {
       "path": "en/collections/series-eic-en/index.html",
-      "bytes": 8223,
-      "sha256": "769c2677afe3cd734bbd8a3a6fa0362e599b3cd9b884752ebd4e7ece93c847d6"
+      "bytes": 10963,
+      "sha256": "0696568d4cf37c9e923bded3a4ce461c39a2bc16f41e5450a66418fbc4c865f1"
     },
     {
       "path": "en/collections/series-ford-en/index.html",
-      "bytes": 9725,
-      "sha256": "1727d7ad973128bf0a1f1af8b926395db11d20d6172fcc135064188dd7c81de8"
+      "bytes": 12465,
+      "sha256": "bd393c15fc9ac52f327dca4649f0463ae45c57c4f168a2d11c59bf6ee5a85c86"
     },
     {
       "path": "en/collections/series-gulf-swf-en/index.html",
-      "bytes": 8268,
-      "sha256": "860c647fe672bd6124e7abe21be90ed19b477b24a8b65c1926452af01640bd3c"
+      "bytes": 11008,
+      "sha256": "3e9e40f86a6514ee41ef2a8b401798bd7af44e251579eb5f9398daf26f386ada"
     },
     {
       "path": "en/collections/series-hanse-en/index.html",
-      "bytes": 8209,
-      "sha256": "ba73491bb95e2e330ccacc3221c70def33bdbd79f7205fbb9376e3c03276f95a"
+      "bytes": 10949,
+      "sha256": "d5fefad93c6eba12732f990b191b6258b811065fba0db7ed01be8edf99204a7e"
     },
     {
       "path": "en/collections/series-ikea-en/index.html",
-      "bytes": 8198,
-      "sha256": "5a6d512a1079898bed126378fe32b7effd8d501b5a0a3a83fbdea16bbfcac0b1"
+      "bytes": 10938,
+      "sha256": "51bea5c7e534d310495b689bf0840fef8bc8e3f146489d761746aba5d8c60fc4"
     },
     {
       "path": "en/collections/series-indus-en/index.html",
-      "bytes": 8439,
-      "sha256": "e9189aac107b912294473c93720b86b4f823e69cbf11dff49f712bd2c9bdfb9b"
+      "bytes": 11179,
+      "sha256": "1cf2bff105baedcfbf3daada3f1abc6ba8b087a1ab9b6f8de7bef5300a975c9d"
     },
     {
       "path": "en/collections/series-korea-chaebol-en/index.html",
-      "bytes": 8199,
-      "sha256": "c2533cb0f745995ac58accab80e6f60e294177ce00dd62ada2333c6669b8d058"
+      "bytes": 10939,
+      "sha256": "02125db1c6ad58378a5f7ec3a458d836bf3d6d71eaf2d5c93c056464fad423bb"
     },
     {
       "path": "en/collections/series-lydian-en/index.html",
-      "bytes": 8149,
-      "sha256": "21c5de5c1b1a6815aa3aa3782769e6da89faf272b2e76eb0d7face3b83b92fce"
+      "bytes": 10889,
+      "sha256": "7fca23072a6a74b99272df8c16d8a4f7dba82bca5acb07edaaf7a7e998c8e5bd"
     },
     {
       "path": "en/collections/series-manila-en/index.html",
-      "bytes": 8337,
-      "sha256": "c53316b49864a93262df16aa1f1ffd9be4d70daac8423f1ce074e4a2492120d6"
+      "bytes": 11077,
+      "sha256": "4f72f3090922c9546a5067ee318a73b854fe577bc78a8b6c9513960b576e9761"
     },
     {
       "path": "en/collections/series-mercado-libre-en/index.html",
-      "bytes": 8384,
-      "sha256": "c73724d28315b6901667bbbcd009585dea3f6deb973f71ede31199b45d18cc6a"
+      "bytes": 11124,
+      "sha256": "a65f066a1d17b18ed727d815508ffccd1c17081ca946e7fdf33d1d1bf0252b70"
     },
     {
       "path": "en/collections/series-mongol-en/index.html",
-      "bytes": 8226,
-      "sha256": "f1f63e7945f405b4e7ca429eb43966eb3c6142d36d091c5ee175b18eb0105154"
+      "bytes": 10966,
+      "sha256": "d5e78c56e89432b0b0c13493dc56d88d71856cf478641e58ef66bb67b6c02f6f"
     },
     {
       "path": "en/collections/series-mughal-textiles-en/index.html",
-      "bytes": 8277,
-      "sha256": "cb881856ea2ad83024362c3e9c958490451752b7a7360b47a304396981fe7692"
+      "bytes": 11017,
+      "sha256": "0a76fbfa9289900fe50695a7c0fbda2610abe2913a619435fe7184c9b380bf25"
     },
     {
       "path": "en/collections/series-nigeria-oil-en/index.html",
-      "bytes": 8362,
-      "sha256": "2fd03bd3f42300747981ffa39a1157bab87357aef74e0ec7d0d734635ff6f879"
+      "bytes": 11102,
+      "sha256": "2b7df5e15f3d20f8285eb05806aee84c460ce3668529d19a00967f13e28652e8"
     },
     {
       "path": "en/collections/series-ottoman-tobacco-en/index.html",
-      "bytes": 13715,
-      "sha256": "0bcdddbe65be9048b17a3e75809266f1dce9c0c333748cb46159a810407f6b56"
+      "bytes": 16455,
+      "sha256": "5c6d5059a4ee3638baaffb0693f7e0204fa233ba783b9b1421d46f4b44b552fe"
     },
     {
       "path": "en/collections/series-persia-en/index.html",
-      "bytes": 8233,
-      "sha256": "1c4b7ffcfeb8ad0040e357d6951655a67f1a5b2841efb0ce37dfa1ce690688e6"
+      "bytes": 10973,
+      "sha256": "d9b93680dfda115c2fd82e9606e0ee49eccb0643f9a20a16d430107a6cf31f47"
     },
     {
       "path": "en/collections/series-phoenician-en/index.html",
-      "bytes": 8327,
-      "sha256": "6c05a440d4628d42c5ace67955c4d84c604a898aa1832e955a7654e134bf8378"
+      "bytes": 11067,
+      "sha256": "bb5cb4aee46d7665d3412aeb577af3bd5db797940f7a3c9a5426a94f342c17bc"
     },
     {
       "path": "en/collections/series-quanzhou-en/index.html",
-      "bytes": 8448,
-      "sha256": "ce18cf043dc555e25207e3418ec2cb0aebb5d2820ef2bb6afdff7c733580ab4e"
+      "bytes": 11188,
+      "sha256": "3d010b51e051bca73e371d24443d7a1ca4339683978264d5063916a55d0e8786"
     },
     {
       "path": "en/collections/series-rong-en/index.html",
-      "bytes": 11331,
-      "sha256": "89b3ffc4c0a5243ad12bb3d2a07ea73f4c0e1a5a92d98c5e7b61df892da98b15"
+      "bytes": 14071,
+      "sha256": "60c8c940dca71e89dbaff21893df08517f794b38e3a94869250f1ce118a65f40"
     },
     {
       "path": "en/collections/series-standard-oil-en/index.html",
-      "bytes": 11084,
-      "sha256": "78c5d39c683ffa3462c548e09c2656099ab5afb631b5fa3dd15876fcdecb8371"
+      "bytes": 13824,
+      "sha256": "9e7698e21c7488b1ecd4b9f69fec23776206ebce83c53725cdab51446afbf36a"
     },
     {
       "path": "en/collections/series-sugar-slavery-en/index.html",
-      "bytes": 8285,
-      "sha256": "acd15c5bc0952bf8d4b852e7005878b02416bccb24e5d1e567c9663371ab9dcd"
+      "bytes": 11025,
+      "sha256": "5c5c8b3239b90ef2181bbc749844a0b169748864dda453b0dd677255999cf459"
     },
     {
       "path": "en/collections/series-swahili-en/index.html",
-      "bytes": 8154,
-      "sha256": "8e1e96596ae723401095c8f876687999ac44cfc81546cb4a61b2b10011333cdd"
+      "bytes": 10894,
+      "sha256": "25b547dc4ff77fa0a774ef0f2ea526064f90c1be7d5414f0277b9dfa5371b2d0"
     },
     {
       "path": "en/collections/series-tata-en/index.html",
-      "bytes": 21018,
-      "sha256": "c475cbffe4b63ead4d54fce70d5dc856b779496ae1b1df5cfdc385422285e722"
+      "bytes": 23758,
+      "sha256": "3c23527c208ca367af84b7b188fb4a7715b7e1e51b4a7028ae15620074db3757"
     },
     {
       "path": "en/collections/series-tech-geopolitics-en/index.html",
-      "bytes": 8427,
-      "sha256": "72dc97256582f772cbe7de50ba07468da14dc5b5c5711628d5081691582ad67a"
+      "bytes": 11167,
+      "sha256": "3db415be25f0ba00c7f2fb51d47df8f735f66351c96b24ed15163162aa2f5581"
     },
     {
       "path": "en/collections/series-toyota-en/index.html",
-      "bytes": 8305,
-      "sha256": "5f6a1fc6a6f1b31f8a10a0ca3a8ee52c6db7bd978d13228a0df52a7a5cc773af"
+      "bytes": 11045,
+      "sha256": "8356eebb245ce385a112dd1775a14093950917b42bb555272a97294bff59aa74"
     },
     {
       "path": "en/collections/series-upi-en/index.html",
-      "bytes": 8345,
-      "sha256": "07f2a3cdd1182d642250488ab1dd6f5c27ee1330aaab69fb25f0a4e26b319b88"
+      "bytes": 11085,
+      "sha256": "ee4a2bc0ea6b816b26c6b1f18926a494ba0b7f7870f4f2c9bc371654acb849be"
     },
     {
       "path": "en/collections/theme-consumption-en/index.html",
-      "bytes": 17463,
-      "sha256": "d63438c6a5afcb6b2c66b4f36d6373ab07bd338c80c27b59f0d40932fdfe4ef5"
+      "bytes": 20203,
+      "sha256": "97766ba0094211c6a6b50f71d41f2ac745b846635508003d21977dc1fcb4f369"
     },
     {
       "path": "en/collections/theme-empire-en/index.html",
-      "bytes": 15910,
-      "sha256": "4f5828940d287da8280c6d4534df5cc21c674ac9514320bd5e4b9bb22a8cde26"
+      "bytes": 18650,
+      "sha256": "ae10b6c2a077989d2048fd9a377fb809640e37ad3554f3927a0c96bef212db1c"
     },
     {
       "path": "en/collections/theme-finance-en/index.html",
-      "bytes": 18997,
-      "sha256": "247eaf0e96e395dfffaa82a44748efebc6c484ade42c9d5f610d51b3986edb96"
+      "bytes": 21737,
+      "sha256": "0cefcc2594b53627863366627c915bccf159cc575a87fafe0c22cab91047f807"
     },
     {
       "path": "en/collections/theme-information-en/index.html",
-      "bytes": 14194,
-      "sha256": "1395c2b1c8f1f034b97330e0860acdb2f876b8c1e598810c8103f6d1da24aa50"
+      "bytes": 16934,
+      "sha256": "bf964a7a836f73d28a93b5b0d233d17fc30a6005499b2bcd4d6116feb9198a0a"
     },
     {
       "path": "en/collections/theme-labor-en/index.html",
-      "bytes": 32784,
-      "sha256": "e476c7ac73541155919f9713851eb8ab0a190c30c06db51966e0010ce0f01a9d"
+      "bytes": 35524,
+      "sha256": "18b62c95da2cf8fd4319bd1310a8428c82ae9cdf00089ac68c21acb0edd0c338"
     },
     {
       "path": "en/collections/theme-organization-en/index.html",
-      "bytes": 18453,
-      "sha256": "ed0216386aabc238308e43d29ab57f3e27d62a3aeeac6950681cfd7b58b96c52"
+      "bytes": 21193,
+      "sha256": "8fb03195b77953c35cb1dd538991e692ad9a353046a3b6a102880c6022e90039"
     },
     {
       "path": "en/collections/theme-production-en/index.html",
-      "bytes": 18667,
-      "sha256": "3253a0e2310c6f3245282d4f2b98566ac84ebacd92753419568957dac4d6bd18"
+      "bytes": 21407,
+      "sha256": "6889da79a41ed6928378e3f0a79b3a101fa33b6da9420c0739f18f2c5f659904"
     },
     {
       "path": "en/collections/theme-resources-en/index.html",
-      "bytes": 27780,
-      "sha256": "f765d515ac081c0c5094047c2ae051baaeb73d365a9c6663349b587a3f2cadcf"
+      "bytes": 30520,
+      "sha256": "ca39d5eacffe5eaf3c499fb54fd16c443954cc20696865a2f204ed0d79c70937"
     },
     {
       "path": "en/collections/theme-state-en/index.html",
-      "bytes": 22048,
-      "sha256": "c758a4c03ee643b49c332b79582f148b45d45d06abfcd3b568f2ea7c5b8c9966"
+      "bytes": 24788,
+      "sha256": "eb7cef46bed2384bca2710675a5072c69f295d5d97d7ce859aa902ac0984c745"
     },
     {
       "path": "en/collections/theme-technology-en/index.html",
-      "bytes": 14328,
-      "sha256": "637859d3a4f67a10681789dc2d747de98cd0289f38ca52b2d41e8956cf7cb9cf"
+      "bytes": 17068,
+      "sha256": "cfa4c7988d4a55789227d58ee8495dff8d1e5a152001f8d3e0b28de08169b2c2"
     },
     {
       "path": "en/collections/theme-trade-en/index.html",
-      "bytes": 27283,
-      "sha256": "e34d5f4af1a0717f8c591fed4e96141890f806bd8f01096a08f4a647f141fa21"
+      "bytes": 30023,
+      "sha256": "dd744d8ab74dd9b62e47ce61d0101566ba0881612352baeaeccec99088c4fcf9"
     },
     {
       "path": "en/collections/theme-transport-en/index.html",
-      "bytes": 17711,
-      "sha256": "d9d9db4105d89f2bbad13724b6cd86bcb89f586590d6b5f7e4c2447a27c366c0"
+      "bytes": 20451,
+      "sha256": "54fe1d23ab39b0f65fbf4475a35b1b6aa25646b9a22a9d15f7995ab4be80da6a"
     },
     {
       "path": "en/corrections/index.html",
-      "bytes": 8721,
-      "sha256": "e44771c281b7c383bc50890ce1c6172ef075d08f3e3ca0a864707324e9238918"
+      "bytes": 11461,
+      "sha256": "be16e36251ad98abcc9ff2cddd7a22e44f00d0fca3db0554789eb6e40bdc6219"
     },
     {
       "path": "en/countries/index.html",
-      "bytes": 9500,
-      "sha256": "c4c926e90cccbe8c2101211a61ff43bf1369397cee6d474d09d813915a3dd05f"
+      "bytes": 12240,
+      "sha256": "abd35a4057af6a2546c70105f616b0b1f738c88da0c6d2bf2745dc25a20a106d"
     },
     {
       "path": "en/entities/city/alexandria/index.html",
-      "bytes": 9937,
-      "sha256": "19f2acb6df1c30f3abacb6cf72022df686f2a5190d49cceb43c19dc89481d188"
+      "bytes": 12677,
+      "sha256": "9adba2a2814640bbc8a0dfc8ec16b2b14690e77c56ebd6d7546275afd8cfda11"
     },
     {
       "path": "en/entities/city/b2-ind-homestead-pa/index.html",
-      "bytes": 9939,
-      "sha256": "9a71b35464ded3ed389c0ed62a09c13849a7a69810d1e54873261ceb117dab5b"
+      "bytes": 12679,
+      "sha256": "a6ee525a3a19723463bc5ebd860045b3710f9e84a229fced5c7f1e31c0cbf58b"
     },
     {
       "path": "en/entities/city/b2-ind-jamshedpur/index.html",
-      "bytes": 14888,
-      "sha256": "6d5a768388a3bc836e44781cf4d161fd307dc49d9245e7d07198b940934b8312"
+      "bytes": 17628,
+      "sha256": "700b090d86dbb049b33eb065744c6d51bf34c6efe5358206caf67335dbf8b426"
     },
     {
       "path": "en/entities/city/b2-ind-pittsburgh/index.html",
-      "bytes": 9918,
-      "sha256": "4f24ca99a74975a9f0fd8b8a1fa10e017c7669576f257f73f424c6176f01254b"
+      "bytes": 12658,
+      "sha256": "088335c113b7526012d8f2fb3665d986494f1eae1b2d8a9ea64535a278435f5d"
     },
     {
       "path": "en/entities/city/b2-ind2-port-said-ismailia/index.html",
-      "bytes": 10101,
-      "sha256": "d0d35acae0ee6100cb0c85b7450c58830e28d76795309b896ea6a24a56ab335e"
+      "bytes": 12841,
+      "sha256": "54027a88eab8c1379f194c352654e61ef3822c0543cd5c483d7964674ca3e5b5"
     },
     {
       "path": "en/entities/city/b3i3-sa-jamshedpur/index.html",
-      "bytes": 10216,
-      "sha256": "2deed4293faabc0fe7f8f29d00b6c62282e5d0adc2d36de86430de772895c08c"
+      "bytes": 12956,
+      "sha256": "1489bf9fa2bd0fcb3d1c6c18af85fdf5cc203a9284bc04b0718bd94ba50a1499"
     },
     {
       "path": "en/entities/city/b3i3-sea-medan/index.html",
-      "bytes": 13494,
-      "sha256": "46a3f54e27bf54208f033dc07bbb2601c3e04b2c563c0ed4a5d4f2e3a060db8a"
+      "bytes": 16234,
+      "sha256": "5348357aa9a87cc555ab486bd72f3c47cbf231860214f395aa3aa21609453468"
     },
     {
       "path": "en/entities/city/b4i1-sac-jamshedpur/index.html",
-      "bytes": 10164,
-      "sha256": "1e8bacb3cc1a66f963011e97b4c25fe2ae0ce5f3a136395767ef20208b15c912"
+      "bytes": 12904,
+      "sha256": "e70a2f1b23e478f73e1fdad8537a281650ed85942bd7736e2f4a87d1864a04a5"
     },
     {
       "path": "en/entities/city/b6-moscow/index.html",
-      "bytes": 10571,
-      "sha256": "7309df16bd4d20eaa6d83cab6145a7a77d9fcb0dfb3be32c3094a4bc2e93bfb5"
+      "bytes": 13311,
+      "sha256": "e841ed68a46ba746f547897018192714891540966a24f742e9756ebe3d249728"
     },
     {
       "path": "en/entities/city/b6-odessa/index.html",
-      "bytes": 10527,
-      "sha256": "e78a839fefe5bffcf3e99c0c6265d5559783f1c0149147cd991146bbfc64f1bc"
+      "bytes": 13267,
+      "sha256": "2ba74c4e7a3ddb4a29d4293fe350a71e40eea337b0a3724a09a4553cf45d440d"
     },
     {
       "path": "en/entities/city/cleveland/index.html",
-      "bytes": 9595,
-      "sha256": "2a492864c15a966a98d94233a3f63af16cb6bb63cbc558d463b4f66e6a52923e"
+      "bytes": 12335,
+      "sha256": "846b986c627f5446c0368f265035ba58ea878425525225ce381ce299bae33098"
     },
     {
       "path": "en/entities/city/istanbul/index.html",
-      "bytes": 9914,
-      "sha256": "66abb3185122ce1dc5becf1f02e8b51d935d2d8a427c7151020160b020a156b3"
+      "bytes": 12654,
+      "sha256": "599bc41f4cb642f7a326897d4b991f706f3c0ab592b88729bf2a6d44899a8173"
     },
     {
       "path": "en/entities/city/izmir/index.html",
-      "bytes": 10222,
-      "sha256": "66279b2cc937150d42a16e766afe5e421049d6ed0f6ac46b0afb561a8053e934"
+      "bytes": 12962,
+      "sha256": "fd7db54e3e5c39666d85ee9f6cab5a01a469956903c930981e20f70ea0eb42fe"
     },
     {
       "path": "en/entities/city/jamshedpur/index.html",
-      "bytes": 9907,
-      "sha256": "800cd74c4a9b5a335ad673cc037d6e0e1a973d6780787d0311c003e0a126816c"
+      "bytes": 12647,
+      "sha256": "6041cce25df8def99ecf9d9766568583f7bafe1f783063868b49bef4e4c5a2c4"
     },
     {
       "path": "en/entities/city/meiji-nagano/index.html",
-      "bytes": 9999,
-      "sha256": "02cb9056144b0996a6875fd6e76bd6b4745fed75736882d3bc8a0334298e698a"
+      "bytes": 12739,
+      "sha256": "7965fc438f9104af6a216f75804e5e47653bb222a19c98e8ed8840cbe8d98088"
     },
     {
       "path": "en/entities/city/rong-shanghai/index.html",
-      "bytes": 11850,
-      "sha256": "fb125a463a5900a1b0e60520d0617283477e2eaa434ee31b1bacbfc22d355105"
+      "bytes": 14590,
+      "sha256": "5729b95c70d0a4ada31e066253cd0a0c4e3eaf5b7f4c5aa39bf37b387d2becfb"
     },
     {
       "path": "en/entities/city/rong-wuxi/index.html",
-      "bytes": 11690,
-      "sha256": "6a13efc6ee790f3a12de6d4a9b012b02fa719e069dbfecdb438ed708245815d6"
+      "bytes": 14430,
+      "sha256": "e964197d73f46e3f19b89451e9a36eb7a8ab9a29c7fcdb7d7e7a275c84684e05"
     },
     {
       "path": "en/entities/city/salonika/index.html",
-      "bytes": 12052,
-      "sha256": "7521c53c8792a6b2e496b5c9fcaafd3fb641cd8c2906bc9740221b7a26645637"
+      "bytes": 14792,
+      "sha256": "462a6a1bb24f72f3a54dc29ebe3d5701e3fc6f6471d16bad26e516165385cc83"
     },
     {
       "path": "en/entities/city/yokohama-port/index.html",
-      "bytes": 10081,
-      "sha256": "4ac2a2c27cd660d452e813d8ac51d52903f0e0818dc960c3215a4d16c9394366"
+      "bytes": 12821,
+      "sha256": "271630059fe9457b0a110651edbafe6fd7bc5b3693894dd396fa4be67918431a"
     },
     {
       "path": "en/entities/commodity/b2-ind-coal/index.html",
-      "bytes": 13148,
-      "sha256": "c7b809116af1be19d9977487780264a535bf60e264078f09ae037b91b9e5deb1"
+      "bytes": 15888,
+      "sha256": "ffadcfe3163d25fb1e08848231a202892ccbc7fb52fb805c9bfe647a86372673"
     },
     {
       "path": "en/entities/commodity/b2-ind-iron-ore/index.html",
-      "bytes": 13152,
-      "sha256": "8e11dcc0886dcbb604111f1b88c1d10990eed7189e348cc2e0416eb6f6becb7d"
+      "bytes": 15892,
+      "sha256": "fdf45bdbf2829a32b054c60d1837c3f311d27cd8a3a269a69949cb6a4cbf6431"
     },
     {
       "path": "en/entities/commodity/b2-ind-pig-iron/index.html",
-      "bytes": 11633,
-      "sha256": "c99bc810293e21eb39ac31b9198cf5bff19a748749ad31a7e7448e173887dea5"
+      "bytes": 14373,
+      "sha256": "ebf9b4c5d3cfe9bd38b5fda9c17e10bd9250a331d184ac3d32f08177a893fb3a"
     },
     {
       "path": "en/entities/commodity/b2-ind-steel-rails/index.html",
-      "bytes": 13254,
-      "sha256": "500433a9d218dd660a861e3a637eb8de0c1470313621017c8fc0875fc0de2c8b"
+      "bytes": 15994,
+      "sha256": "0f3282da90a004304f329b8623ef5782190bffbc21ab6bc94e6610014613f4c8"
     },
     {
       "path": "en/entities/commodity/b2-ind2-typewriter/index.html",
-      "bytes": 10306,
-      "sha256": "932cf8294bec19e40a0019bf4cf9da8644ad916288b89f4921196b18c304b512"
+      "bytes": 13046,
+      "sha256": "823a1a4eadba5b591ce22081a2db9905af3c6abba34fda608934b362511eb6bc"
     },
     {
       "path": "en/entities/commodity/b3-ind-can-canned-food/index.html",
-      "bytes": 10234,
-      "sha256": "7bda41f35dd3648a07bc500f5f6b9706051ba1f38c43d16d2b6cce49b5fdac60"
+      "bytes": 12974,
+      "sha256": "3d12584568a59e0d606355c2b542910f27c4dacfab6e046cb74fcd925db06c49"
     },
     {
       "path": "en/entities/commodity/b3-ind-can-tin-can/index.html",
-      "bytes": 10110,
-      "sha256": "881ce9b12dfa5c7c5576be9e47e6caa345d0ba4e42121f523d1d685d844dfa0b"
+      "bytes": 12850,
+      "sha256": "ef0250ec76b4a61c0a624f3f0cfd0fa07c5676bf60f2a72c5483f37face5e3e4"
     },
     {
       "path": "en/entities/commodity/b3-ind-gs-gold/index.html",
-      "bytes": 10075,
-      "sha256": "a8d0d11f8855bfd18a367c336f0eddcd8b22d63e19113c577d4ae9f239ba72d9"
+      "bytes": 12815,
+      "sha256": "f9b0895a6810456da12dcda5984d8c2e8092a153d83de1416118e2f57a4c895f"
     },
     {
       "path": "en/entities/commodity/b3-ind-gs-sterling/index.html",
-      "bytes": 10201,
-      "sha256": "04cfa25e41d58811d26776cf7d9adcfbef7ccdd68bf190ebaebdff85aa499f30"
+      "bytes": 12941,
+      "sha256": "d9723de49d1bb52174bd941711cdb30ddb4e32d129562de31eebf25c94e9829e"
     },
     {
       "path": "en/entities/commodity/b3-ind-wool-merino/index.html",
-      "bytes": 10113,
-      "sha256": "4402a7255475478aae98f7601af339414825b38cfdce5a3c9f34025766050b00"
+      "bytes": 12853,
+      "sha256": "5c9adf0cf21fff3251b8779c37a21d58b58e527f633ec434c7f0fa879778c042"
     },
     {
       "path": "en/entities/commodity/b3i3-sa-steel/index.html",
-      "bytes": 10172,
-      "sha256": "00c9711aa8c8ab5e9c07754e092a8bcc81dd327c590720b2bf94cc8b83c9aac2"
+      "bytes": 12912,
+      "sha256": "d55ccd998d4e422fe99b630862891dac0901d02f260c088cce91691a4baff452"
     },
     {
       "path": "en/entities/commodity/b3i3-sea-gulden/index.html",
-      "bytes": 10424,
-      "sha256": "c8e55c662c3801630d00d8535caecc757beeaf87ee08a6232c939e56618d7814"
+      "bytes": 13164,
+      "sha256": "30a96da6397406bf14c2f5b333bfed773112827a1e9264c5535981f1934b5390"
     },
     {
       "path": "en/entities/commodity/b3i3-sea-straits-dollar/index.html",
-      "bytes": 15630,
-      "sha256": "82908f6cb0af8415c555fab5223c749c0fb44cc0e9d4f851ce54f70f6a55c099"
+      "bytes": 18370,
+      "sha256": "6e86793bc2ff4c3e9af9cd487ec63e24f94993bfe46633b65c1124687e1a5283"
     },
     {
       "path": "en/entities/commodity/b3i3-sea-tobacco/index.html",
-      "bytes": 13649,
-      "sha256": "925b60200351977cd6222d553c30e13824f2044f78e00e3d3d9f407b0baf068a"
+      "bytes": 16389,
+      "sha256": "ca197891f88d49fd6a24daefaa7cf1ad6292cff36b953c5761401e55c45b1704"
     },
     {
       "path": "en/entities/commodity/b3i4-sea-deli-tobacco/index.html",
-      "bytes": 10655,
-      "sha256": "d5ab0fcc1c66ac135b41ef6d669bce262236f27bd2e569b6c47995e75ba98949"
+      "bytes": 13395,
+      "sha256": "fa9589c3edac314da1f44723c3896bbd93f98b33ec7057bde7f0299d01b656cc"
     },
     {
       "path": "en/entities/commodity/b4i1-sac-steel-rails/index.html",
-      "bytes": 10180,
-      "sha256": "7ec631099f1223340e919c9511db1fc8cacc251cc01a018fa9498177f75759ec"
+      "bytes": 12920,
+      "sha256": "bf65440a2a9cff08cec6deeba9e68a7d75fef0abae319100c53218a81d6acc71"
     },
     {
       "path": "en/entities/commodity/b4i1-sac-wrought-iron/index.html",
-      "bytes": 10129,
-      "sha256": "1d8aaf00aac9413c2703854548ad37a3848c9fe0e913630e751faf1d8763e9b6"
+      "bytes": 12869,
+      "sha256": "a3745411795d7dd72cd7d0f02d17ca7aa88aadab7ac3d398ae8528fa46a152c2"
     },
     {
       "path": "en/entities/commodity/b6-grain-export/index.html",
-      "bytes": 10663,
-      "sha256": "e98d461eec1912606ef7d9c49387fc67b9dbc405cd70c8925569a1aaa9b0da95"
+      "bytes": 13403,
+      "sha256": "a3d9e5b6dd505cc2343e53eff95adc96d3aca2e47cc848a0dbec1320052a60ea"
     },
     {
       "path": "en/entities/commodity/egypt-cotton/index.html",
-      "bytes": 10043,
-      "sha256": "4e357adcfc11b11cc52fadad616da7165f40fd743b06002bb9c1427bc3c6acf7"
+      "bytes": 12783,
+      "sha256": "8dacb9a2edc1264d29b576600ee4c07df068ece18b4e7596a07a6b1ce3ef58e6"
     },
     {
       "path": "en/entities/commodity/ford-model-t/index.html",
-      "bytes": 9984,
-      "sha256": "d6255cea0647e37e6669b779806da58ce8ff47fc3ad0d7710ee794bd3e1bd23c"
+      "bytes": 12724,
+      "sha256": "42eda373aaba4f97b754d8c8ab440f89b14246cc68a376df6d0d4d61abae15b5"
     },
     {
       "path": "en/entities/commodity/meiji-silk/index.html",
-      "bytes": 11631,
-      "sha256": "3058b067b8e1cbb149493201c7e5db8cb8659f195d9e3ecd3f85e1c4b13378a4"
+      "bytes": 14371,
+      "sha256": "2cd7e039afc0b96eeab295510b3f2223b9f87b1ceb7ed6a7d6a5271584ed2ca0"
     },
     {
       "path": "en/entities/commodity/ottoman-tobacco/index.html",
-      "bytes": 13915,
-      "sha256": "21ae8857eedfff30759f37e04c076ef290371768387ba3efbeaa0b08f7aafffc"
+      "bytes": 16655,
+      "sha256": "0a66f6e9c78163126dfe6531a3928caa4489334444540fb6c0c275b85ab45e0c"
     },
     {
       "path": "en/entities/commodity/petroleum/index.html",
-      "bytes": 9744,
-      "sha256": "d10f8e7d78a3419eedab09ea977b1c3c8456da7988f75e5d6995ef65a2f78907"
+      "bytes": 12484,
+      "sha256": "c881f5314650fc15edf311c5a1328ab915b3e07fecfb1669e7dbe28759524d23"
     },
     {
       "path": "en/entities/company/american-tobacco-company/index.html",
-      "bytes": 10419,
-      "sha256": "e5f5e8494ed678e4fb7c7510bb572f533be0661c08ee520e3f02ea1cb5d1e230"
+      "bytes": 13159,
+      "sha256": "14fb931eefb16e2e045c2b868468ea596fad65f60cb4b54b2df53ce13f7b1242"
     },
     {
       "path": "en/entities/company/b2-ind-bengal-nagpur-railway/index.html",
-      "bytes": 14865,
-      "sha256": "1c7e7c4d669ab28364a72464ad1aff2dd30e0b8170290ad7519b1264bd88f2aa"
+      "bytes": 17605,
+      "sha256": "e289d4438d6357b559e7b4a381af41500ea9fe6c6bfdfaafce18c42e1ee59f03"
     },
     {
       "path": "en/entities/company/b2-ind-carnegie-steel/index.html",
-      "bytes": 10121,
-      "sha256": "5e99efeaefb4f02d74d9eed7f79049025162ac44ff95c3f5dc8954a30a21193a"
+      "bytes": 12861,
+      "sha256": "513849736dde8991665f29819a25e6f1e1c5603d17017bd69bfa62f9fbcdac54"
     },
     {
       "path": "en/entities/company/b2-ind-east-indian-railway/index.html",
-      "bytes": 10298,
-      "sha256": "6e53f52ff6e79011cd5742dc8841fd7ea4846d04b4315937d257c66c6a234f77"
+      "bytes": 13038,
+      "sha256": "71bb82435b0b2c4a72c75ec3269b8839b5e416ade304a708e49b8dc37cb528d6"
     },
     {
       "path": "en/entities/company/b2-ind-great-indian-peninsula-railway/index.html",
-      "bytes": 11869,
-      "sha256": "da3c9d535079def6eadb70675781d5ab3af0060297b0ec23550fa45df474c70f"
+      "bytes": 14609,
+      "sha256": "36393eb8da19c3a9df5377a352e651fdde57f8bc940ebaf02887ce6bc0417991"
     },
     {
       "path": "en/entities/company/b2-ind-homestead-works/index.html",
-      "bytes": 10116,
-      "sha256": "1a7c281c504ec2170c9c93e63a31aceba9cd7e022ee2b822ad99319974d14764"
+      "bytes": 12856,
+      "sha256": "11e82a3f1e34b575aa054ce44cebf558a50e678f3805c9e616eaa3c708c47c8e"
     },
     {
       "path": "en/entities/company/b2-ind-pinkerton-agency/index.html",
-      "bytes": 10194,
-      "sha256": "11b2675d6aa6c9dc384644d56f6352b7e9676a5eae65650b00562f42ccdca59d"
+      "bytes": 12934,
+      "sha256": "b6c90f0c52588119db5aca99468496cbb0411ff95fa74e73381efee34b1f6847"
     },
     {
       "path": "en/entities/company/b2-ind-tata-iron-steel/index.html",
-      "bytes": 15011,
-      "sha256": "3337ac2706581bc33bcb39516790fdb575ac8b201511432b36f6c9e2ed7c067f"
+      "bytes": 17751,
+      "sha256": "5122b01bc5dd36de332f66d9f5404873d0ba5624a313077ab2280a7a3646e6f9"
     },
     {
       "path": "en/entities/company/b2-ind2-fuxin-flour/index.html",
-      "bytes": 10212,
-      "sha256": "4d8653648bb0ada669b49db86b1b82a61e10360338b2fa08cf136c47d2fc5b7c"
+      "bytes": 12952,
+      "sha256": "17adb04d1def745faaefb739438e4a4436711255c40af804f9fabb7e61b5e9f4"
     },
     {
       "path": "en/entities/company/b2-ind2-guangsheng-bank/index.html",
-      "bytes": 10340,
-      "sha256": "d9454d68ccd363f28790d0b9a3ea391f7e59d6bce2cc60b4f2aa4110330e11af"
+      "bytes": 13080,
+      "sha256": "58ac3e9805f98e942e79eba0a7fe0ab918ffaa38264cd24cc7d9759dbafe6ee8"
     },
     {
       "path": "en/entities/company/b2-ind2-maoxin-flour/index.html",
-      "bytes": 10191,
-      "sha256": "d0d7a8fa66cedda1910a834f2f38b92da382ad5827005cf827e1c4a607e70341"
+      "bytes": 12931,
+      "sha256": "b8a724a1b8133f500be1ebdeaef272dfdf8208ca9db5ad46083a97aaf6b7d013"
     },
     {
       "path": "en/entities/company/b2-ind2-remington/index.html",
-      "bytes": 10326,
-      "sha256": "7c1c74f7a5fedf6be174ccb030c4d3b9fa77f0f902d4c05300648fead37a86b0"
+      "bytes": 13066,
+      "sha256": "fb27433aa95f0907d618364210ee0cb7976fabe5d4bc327fcecd632445f47680"
     },
     {
       "path": "en/entities/company/b2-ind2-shenxin-mills/index.html",
-      "bytes": 10294,
-      "sha256": "3d92435a52a2501f19a90bcc0743e9aae9d039ebbbaceaca95e6baca36ee5366"
+      "bytes": 13034,
+      "sha256": "424ffd62c97abc195a8067502028c77b978a4d3ecb11bb8d09ddc373c3ce77a0"
     },
     {
       "path": "en/entities/company/b2-ind2-suez-company/index.html",
-      "bytes": 10365,
-      "sha256": "2cc2dbd59d3f81553b0f353db503b19f15055b9ec831b72b313828e8036db874"
+      "bytes": 13105,
+      "sha256": "4ebb9691e6ebce6d5e149dc832bc7e5acdf58351cc2b28139a2f4aa279192bb9"
     },
     {
       "path": "en/entities/company/b3-ind-wool-aaco/index.html",
-      "bytes": 10279,
-      "sha256": "15f904239e75064153b22e7d06ba2f024ad5d609becda4cceb0f0b0ee77eca9c"
+      "bytes": 13019,
+      "sha256": "9f2807fb179a13cb3348951b4000140e0a8917a4fe4f3d68bb5b7641454355b9"
     },
     {
       "path": "en/entities/company/b3i3-sa-tisco/index.html",
-      "bytes": 10428,
-      "sha256": "aaf6dd0a479bb857d82fff2e5b1e438efc6f293c85c8fd25efeb64848c6dec8a"
+      "bytes": 13168,
+      "sha256": "7b59d0f6d13dad69105991d00f862c44787cf0039da29a7fdfc9674ea0d0d9ef"
     },
     {
       "path": "en/entities/company/b3i3-sea-deli-bank/index.html",
-      "bytes": 10550,
-      "sha256": "6dc7b96b11c94971f3875d7630bad560e7808d9b4eac47763f701bdf8435b6f7"
+      "bytes": 13290,
+      "sha256": "ea392aebe57010b70bb3670cc615d34a62e958630a1b125bddc3c033c4c8446f"
     },
     {
       "path": "en/entities/company/b3i3-sea-deli-maatschappij/index.html",
-      "bytes": 13841,
-      "sha256": "afd73b3a8621898c7d94ab8877d522c1e91802642f4d93dace8e053df11b71e8"
+      "bytes": 16581,
+      "sha256": "8d5fc76e80a3a993a3762ea16cd66d95bcc226acacc9666510bb08e8a27c0389"
     },
     {
       "path": "en/entities/company/b3i4-sea-deli-maatschappij/index.html",
-      "bytes": 10674,
-      "sha256": "c9e80349eb57eff0acad4ec1b34577db7931dd5a7f149256ec16f386dbeebff3"
+      "bytes": 13414,
+      "sha256": "6dce833a71ddeafda43d91517928d23297900b07747280f2921b8d5fa77dda59"
     },
     {
       "path": "en/entities/company/b4-ind-tata-sons/index.html",
-      "bytes": 10465,
-      "sha256": "f237c4715f8bc6676a91ef3c308d8cdd485582e89a03bf6f3c2fb90a3c360ea6"
+      "bytes": 13205,
+      "sha256": "8c946627238ef1a307e1a02fad34496bc4b5ca25845aa4fe0b392451f91bc66b"
     },
     {
       "path": "en/entities/company/b4i1-sac-bengal-nagpur-railway/index.html",
-      "bytes": 10232,
-      "sha256": "6ce7f95a77b83aa631bf6db0969b606b053d056c1b588c6e5effeca731359b70"
+      "bytes": 12972,
+      "sha256": "8e39553f71539b6da09a68cada5f3921ed8fa0d5acc3ffda6341a2c12effc591"
     },
     {
       "path": "en/entities/company/b4i1-sac-tata-steel/index.html",
-      "bytes": 10201,
-      "sha256": "2e615b59f8bd5d67cc39c5f79dbd2828f5f079139fbce435b7b04025b8039c52"
+      "bytes": 12941,
+      "sha256": "24e5657a86a7c377ef9de64677fa267673f7b98c9e6f5017f91fca026d91d9ec"
     },
     {
       "path": "en/entities/company/b4i1-sac-tisco/index.html",
-      "bytes": 10286,
-      "sha256": "307884cc82be039fd343ced4392c574b6dcdc7923aa56d9412155a2096539597"
+      "bytes": 13026,
+      "sha256": "6e9aea91a49326a7cd59433a762c22d1ca04165f7cba04fa05b7c9ea0cdbf668"
     },
     {
       "path": "en/entities/company/b6-russian-railways/index.html",
-      "bytes": 10885,
-      "sha256": "0d5ad0479191032d46dcc99a348659ec3f40d5e749de268353d8037fcfe209b2"
+      "bytes": 13625,
+      "sha256": "783f597feadc13fcda70a1e21a0d91343c4768a00e8696ae25e4f6e1824e8cfa"
     },
     {
       "path": "en/entities/company/carnegie-steel/index.html",
-      "bytes": 10026,
-      "sha256": "c0db65ecef93889172768f6af6b0cf1559393a8da0e15aeb4e903ac240a36ee7"
+      "bytes": 12766,
+      "sha256": "d9744eead27cd54479cf4d8c85d7c6b7489fcc062fd9b42424f0e775269ac61f"
     },
     {
       "path": "en/entities/company/fuxin-flour/index.html",
-      "bytes": 10115,
-      "sha256": "31dc3c4ad6aa62c67e88d600df3c8307e38171cb9454fb408a97be5f96bf83ae"
+      "bytes": 12855,
+      "sha256": "cdc9707c3a35a1d04caead12febbc5f1896abe8292c8f4a8deb22f30f65e9f09"
     },
     {
       "path": "en/entities/company/great-western-railway/index.html",
-      "bytes": 9881,
-      "sha256": "10bcb37309a2e5f171c57048c998f3cb994cd15395ee76d1005165748f67cd1d"
+      "bytes": 12621,
+      "sha256": "78841aea5377ae46ffd029b49defa14653b6e8648c81523fbb70dcb45e547388"
     },
     {
       "path": "en/entities/company/maoxin-flour/index.html",
-      "bytes": 11741,
-      "sha256": "7454e1784b6a3d9fe95cb64c1d8e4145fe965a473b4ded629345ae9b04152362"
+      "bytes": 14481,
+      "sha256": "adabab30ac5f9e707d73bb345a0735e5b311a306999eac758d02891e1ddb03d3"
     },
     {
       "path": "en/entities/company/mitsubishi-shipping/index.html",
-      "bytes": 10347,
-      "sha256": "8a3d2ab2136defe113edd5fc5866cdf188d241734fe2998851b3d0906c52debd"
+      "bytes": 13087,
+      "sha256": "a5bca8954274daf5a8cf891d290a0d6d668f9404b7144e864ccc09254c85d2b9"
     },
     {
       "path": "en/entities/company/osaka-spinning/index.html",
-      "bytes": 11759,
-      "sha256": "68a0ce6d97e498590d84878d427b96d7eea2b58274ca440a6acc45f2c2c679df"
+      "bytes": 14499,
+      "sha256": "8e3e9a136e918370b6ec957fa46ebe70d84e1ac8ce8447ff4a5efb2a03861b78"
     },
     {
       "path": "en/entities/company/shenxin-textiles/index.html",
-      "bytes": 11880,
-      "sha256": "c60e6cf09da63e4f9f39b84aa63bbb9aebcd874f63d204e48b0a3a8fc215d1ad"
+      "bytes": 14620,
+      "sha256": "138050a05b9b0ad5aafbf3522e02133f545856393472970c874d2e195aeaf1cc"
     },
     {
       "path": "en/entities/company/southern-improvement/index.html",
-      "bytes": 9829,
-      "sha256": "ff54839365e05085713aad67bbb92052aea13435e216441c14c4bb455a302ade"
+      "bytes": 12569,
+      "sha256": "8ca62c7edf1e371b03b8e520e4fa29c72749acbdb362e950edc1c3502800e59b"
     },
     {
       "path": "en/entities/company/standard-oil/index.html",
-      "bytes": 11365,
-      "sha256": "65ce560cb55d97b3a9c24836ac6577b2eaca667b3c5056505601771819442a61"
+      "bytes": 14105,
+      "sha256": "4cb60f173ed1160740235fbc8f4f14f6b6c272b99fce3d9b156da16b84a45ac9"
     },
     {
       "path": "en/entities/company/tata-group/index.html",
-      "bytes": 9982,
-      "sha256": "460bd3704b7158b09f796823b0d42395357c323cce0445991adcd044a0e88b1c"
+      "bytes": 12722,
+      "sha256": "9fab5cea3d8351a4dd81dd1fd1272e3e320251685fce534656e85389ece63d69"
     },
     {
       "path": "en/entities/company/tata-iron-steel/index.html",
-      "bytes": 11680,
-      "sha256": "9c4b5b57cf8bc7c03a2a7cd3a439344f0068f56994e5f3b58c5d38f92d54070c"
+      "bytes": 14420,
+      "sha256": "c5a4872387e8e972d4351108d5be3efd64213b09e43d2f7b9fd4cf94af00281a"
     },
     {
       "path": "en/entities/company/tomioka-silk-mill/index.html",
-      "bytes": 11714,
-      "sha256": "71363c36ec3436b871f632e80453168b108db3de920bc404ebfc082cde7c5948"
+      "bytes": 14454,
+      "sha256": "d3189a330bf501daf2037740789d4c64af28a619f98bf3696421f4df59a4bf8e"
     },
     {
       "path": "en/entities/company/western-union/index.html",
-      "bytes": 9777,
-      "sha256": "dc4c1e7942557cb50cfc4fe08c3b5d9157c23c523eb1bb2e3da96b8810834593"
+      "bytes": 12517,
+      "sha256": "af4f53eca61f496dbecef1e8eb0444a7a3f0707b86d8c965491ea4aa6dad0cc5"
     },
     {
       "path": "en/entities/country/b3-ind-can-us/index.html",
-      "bytes": 10063,
-      "sha256": "09c273f52d8ceb021c03a545d500bc8f1afc7fe66ec6ea20a688d2a47cb4c590"
+      "bytes": 12803,
+      "sha256": "158dce78ef7ae09593e5196f2737aebd2f0cd0850344de5ece6f52b3dd5b5f11"
     },
     {
       "path": "en/entities/country/b3-ind-wool-nsw/index.html",
-      "bytes": 10154,
-      "sha256": "3240823ee6246b35ac38479bd16f0782819173b92596fd7f927169acffc0d959"
+      "bytes": 12894,
+      "sha256": "fb0f301ced05ede60f9a1d9ba9110cbcb628930bb818c1cb9cdb0a4dadf5f24a"
     },
     {
       "path": "en/entities/country/b6-russian-empire/index.html",
-      "bytes": 10719,
-      "sha256": "bd9a050944d26a67f1a1897015906a32aaded3272d6a04859b52838b735d3a60"
+      "bytes": 13459,
+      "sha256": "829bf882f842b4f686655f9174df79de04d1229cc2e6481b95ceefb58ccc07f3"
     },
     {
       "path": "en/entities/country/ottoman-empire/index.html",
-      "bytes": 13693,
-      "sha256": "c6efcc204075c44a28b60ebbaacf2aa7324a2752f678328489c7c1230b36a0aa"
+      "bytes": 16433,
+      "sha256": "0bb1724b79c28e347c11dd5809e15c74426a38b8b18afd9d71f100cd21596120"
     },
     {
       "path": "en/entities/country/pennsylvania-oil/index.html",
-      "bytes": 9725,
-      "sha256": "c18ec7d9e76d622f46051495283b10d52b240845e7fc7cb50eb42eac591be722"
+      "bytes": 12465,
+      "sha256": "5c477c7878053d0e1286f41b93c32c2f59f4b49955f1c9bde839ab6eb2b572c9"
     },
     {
       "path": "en/entities/crisis/b2-ind-homestead-strike/index.html",
-      "bytes": 10216,
-      "sha256": "fa0f7f5d7d740be20ba0861bbc69eb37fb9fa794b2c81c8768e079e5c7992916"
+      "bytes": 12956,
+      "sha256": "48b189ac94ea8b7ecc7125774a0aac51f44820eacd96ba563c63c680aa9136f6"
     },
     {
       "path": "en/entities/crisis/homestead-strike/index.html",
-      "bytes": 9861,
-      "sha256": "c7b3c348edc428d7a29f2b087f42f5532e18ae87cf5f32a030244e7fb7bb6c6e"
+      "bytes": 12601,
+      "sha256": "7337548cf14200903f1f6b2398294b9ebf98765b26a815e89ea4c2d1aef48540"
     },
     {
       "path": "en/entities/crisis/rong-wartime-relocation/index.html",
-      "bytes": 10439,
-      "sha256": "e1957d3500e16fd32df54d7af8da06a8c037e0a8a03bf81fb5522ed1716c7154"
+      "bytes": 13179,
+      "sha256": "9f34affc7550139ac423d365f8a6c6e1a7612e60d7a692f2b95937fe5635fc25"
     },
     {
       "path": "en/entities/crisis/standard-oil-case/index.html",
-      "bytes": 9773,
-      "sha256": "e32162e975e8062cf9bffd85a494b5f7aa754f66df8147435b016682aa1ba491"
+      "bytes": 12513,
+      "sha256": "d0f7edd1320fef63eff3323f8e077b2f7ab78b3d98383c1149c55e8a7fa78c3b"
     },
     {
       "path": "en/entities/family/b2-ind2-rong-family/index.html",
-      "bytes": 10106,
-      "sha256": "03e849807bfe930f8e06dbe8ec89f3cd141d48adac76dcf45344072d8d72132a"
+      "bytes": 12846,
+      "sha256": "d1d4e6a3eca271780fd6a5fc1a49ae1bfd1970a04d8ae53ed125a0b4af2c5f2f"
     },
     {
       "path": "en/entities/family/rong-family/index.html",
-      "bytes": 11641,
-      "sha256": "eb9ce78b4f25c898ebf4aba8367dd0bd9cef84b6b9e89d57e605a29d82d97881"
+      "bytes": 14381,
+      "sha256": "1f5bbc3e3074510f0a3584befac878e5145f006c88041b8b8f0629a1f7461352"
     },
     {
       "path": "en/entities/index.html",
-      "bytes": 57086,
-      "sha256": "f661d901736c2d819a7162e88c36ba9f5bc7ae0f0b0aa13811249fdd1e2f6793"
+      "bytes": 59826,
+      "sha256": "8e165ee88c8fba9e7fbb8d97ad5c51447878109bb8ab9d79d301def5189f80b4"
     },
     {
       "path": "en/entities/institution/amalgamated-association/index.html",
-      "bytes": 11909,
-      "sha256": "0da25bfe6e6a565268f6fa1347afc5a55d2d4fc68f414b73cc84cb104a99d64a"
+      "bytes": 14649,
+      "sha256": "5dd69ed867ec5204e5e7b0fc9e9ef134a12a5a9328680e495045a8d27e1466fa"
     },
     {
       "path": "en/entities/institution/b2-ind-amalgamated-association/index.html",
-      "bytes": 10400,
-      "sha256": "1971667a413417db9c83591a9f187c4398218223e4ec1c6007914afb607964ba"
+      "bytes": 13140,
+      "sha256": "a269e5dccb772eb6812f664842174b39480ba655c8d5be1382331a599319eec1"
     },
     {
       "path": "en/entities/institution/b2-ind-indian-railways/index.html",
-      "bytes": 15047,
-      "sha256": "d0b4f9f263e5be2f9722506cf47f28897ef1621f7ef3806fe254e3cf12f7e5a6"
+      "bytes": 17787,
+      "sha256": "9f00d67568269568d3145677f8e3b5225c08ed6b4fc6adfba790da45ff61dd5e"
     },
     {
       "path": "en/entities/institution/b2-ind-pennsylvania-national-guard/index.html",
-      "bytes": 10282,
-      "sha256": "14b8b1b7bec6d8ba6ea9eab69c7ba0563d25dd1b873fc1e01d11b255eeb59789"
+      "bytes": 13022,
+      "sha256": "479ad7399acc3f8439d2ea77a7f42314895011ff8ac9c013b602ce15f66c47ef"
     },
     {
       "path": "en/entities/institution/b2-ind-railway-board/index.html",
-      "bytes": 13366,
-      "sha256": "c3818abda65641b0119d15c987320818b97f6a679d111d147b51809abbfa828a"
+      "bytes": 16106,
+      "sha256": "00e6273fbefe0424af91fdedd0dc987e8acb70889856e06240b62eb1d89b1834"
     },
     {
       "path": "en/entities/institution/b2-ind2-constantinople-convention/index.html",
-      "bytes": 10394,
-      "sha256": "049f85ffca0ff138ee672989a4789297f03ee6b86fc9bf2e7edac40380dd9bae"
+      "bytes": 13134,
+      "sha256": "27a6e2bcbbbe66201d81edd50a6eed5fc0bccc3c343c51d53f88cfddf355b17f"
     },
     {
       "path": "en/entities/institution/b2-ind2-french-office-clerks/index.html",
-      "bytes": 10459,
-      "sha256": "97179982ab33b9a2948cb9efae9bd0cf402c27fae23cfdd556135a68d8ba2407"
+      "bytes": 13199,
+      "sha256": "75061e0b338ad73425f76481dd6f033aa311dfd839ccbf33f45b4b2382d00dbd"
     },
     {
       "path": "en/entities/institution/b2-ind2-post-office-women-clerks/index.html",
-      "bytes": 10478,
-      "sha256": "7b90552aaba75a0c2cc56dbc3d76ec91a5a9fa73e7386f379a041bc4671b70c4"
+      "bytes": 13218,
+      "sha256": "66bb2d40bdbfefe589db05db0d1dab16b08a92ed0a487ef823a4487dda7ed0fd"
     },
     {
       "path": "en/entities/institution/b2-ind2-rong-mill-labour/index.html",
-      "bytes": 10373,
-      "sha256": "34b0997fdf23af3490f8055e0f0a542ef923615f355da2fb994b21b20ca1aa88"
+      "bytes": 13113,
+      "sha256": "df8230e806b1bd3ccc46e44e40b713514ac207d770163943bf658ea3227067fa"
     },
     {
       "path": "en/entities/institution/b2-ind2-rong-wartime-foreign-name/index.html",
-      "bytes": 10438,
-      "sha256": "2bc8572d65a27bdc1e8ca88747c2f5d8c34bd9fdee913f51a70b5e53aa98f843"
+      "bytes": 13178,
+      "sha256": "c73d44f66d8eb081a7ee69e67cf551a569a118ebdf764c9f56f54f4c6613f959"
     },
     {
       "path": "en/entities/institution/b2-ind2-us-office-segmentation/index.html",
-      "bytes": 10378,
-      "sha256": "6b8229bfcc61453ab5674d3cbfd3ae7f1a9f9682c3f8ea708132515b3b560db0"
+      "bytes": 13118,
+      "sha256": "090010684529a8e33f10f1746c4ee6141e2afdda6125402aebb983cd5c6dc8ad"
     },
     {
       "path": "en/entities/institution/b3-ind-can-bureau-chemistry/index.html",
-      "bytes": 10166,
-      "sha256": "00b8ba77d14099d2b21f52345c42ec563585e1d2b0e5b3edf168ea9a9ccbfe69"
+      "bytes": 12906,
+      "sha256": "0a030c8583789caf3102d7a20104d7998316a393ebab0ce2aa8ddd4703fdf8c4"
     },
     {
       "path": "en/entities/institution/b3-ind-can-canners/index.html",
-      "bytes": 10323,
-      "sha256": "1e3161a6eaf839abee6819b6c938247df3b1964488dcef6468ee835c1a9799e4"
+      "bytes": 13063,
+      "sha256": "b27995cf3039a5fd41cd9c30652abfc07025ffbf81147622d19a61bdda72ccae"
     },
     {
       "path": "en/entities/institution/b3-ind-gs-bank-england/index.html",
-      "bytes": 10292,
-      "sha256": "f06a08efd09a2c3ae3af1dd14ac5ceba67148db2bb5c120a4787af9cc886a5bb"
+      "bytes": 13032,
+      "sha256": "7916af99914431177293b02f9d500540660cb9146da170ee933c9b3e81f8ac89"
     },
     {
       "path": "en/entities/institution/b3-ind-gs-classical-standard/index.html",
-      "bytes": 10428,
-      "sha256": "5d036efb79905bc477d46636e77c79f8c32be5a790b31b1698e441de6f370161"
+      "bytes": 13168,
+      "sha256": "da78c1765ccd3db29df2653ecb3e3f580685f096ae18f06f6aa65447e6aa43a7"
     },
     {
       "path": "en/entities/institution/b3-ind-gs-us-treasury/index.html",
-      "bytes": 10292,
-      "sha256": "b331e8240b8e760f848b2008fc6e359a069c1612b3ecb333f00a1563819cfd45"
+      "bytes": 13032,
+      "sha256": "60b2fc1b46b872c42c690288411770cac39d7d642c3ed97ec01dba0448d04786"
     },
     {
       "path": "en/entities/institution/b3-ind-wool-london-market/index.html",
-      "bytes": 10386,
-      "sha256": "16277f61f7bbe7ad62c42fd56ce5e6c1d13c89976d1460784bc74c43a582d315"
+      "bytes": 13126,
+      "sha256": "73bc1af8e2c11321815578649455ca5018ffb97158c3d0ae2267dc6087c8868b"
     },
     {
       "path": "en/entities/institution/b3i3-sa-indian-railways/index.html",
-      "bytes": 10468,
-      "sha256": "b51af1a3de4515954ecbdc4b2b98e29e78ed4cf15223371510f4a14614883664"
+      "bytes": 13208,
+      "sha256": "f9134a068df5962ccb741d5f43747341f411ab119457b086abd9de4aea72c402"
     },
     {
       "path": "en/entities/institution/b3i3-sea-coolie-ordinance/index.html",
-      "bytes": 15593,
-      "sha256": "b2472cfea0dd1cda3ea17232ca4771e0ff4cd332b53927d2ca2e7d5997740043"
+      "bytes": 18333,
+      "sha256": "8422bd9823141330a73f2a7db7a883f7982f9bb96955a1c9c8ddd2088d7da3e6"
     },
     {
       "path": "en/entities/institution/b3i3-sea-java-bank/index.html",
-      "bytes": 10378,
-      "sha256": "93ba714ef94615c2219abf7804c16a021941cedf3e9f6a9f5828afd0b94baa3b"
+      "bytes": 13118,
+      "sha256": "f265bc3125668e3c9bc176dc0eea844829cd46bff18e2e2c16d31c5c4dddaff3"
     },
     {
       "path": "en/entities/institution/b3i3-sea-kedei/index.html",
-      "bytes": 10413,
-      "sha256": "519185c590c19af0a5478eb162ed8bf291710616b58a4b2961eff29b9a2299a4"
+      "bytes": 13153,
+      "sha256": "abe545c0e0f04e3f0cd7d145eec667f4470ff6d8ab5ae641b3c09016d1feb5c5"
     },
     {
       "path": "en/entities/institution/b3i4-sea-coolie-ordonnantie/index.html",
-      "bytes": 11005,
-      "sha256": "a50577f77ea9acaaa4f1ee3ed6d06a31a50e6a75cdf15d8527e41ed4fb10c96d"
+      "bytes": 13745,
+      "sha256": "b2395cb910083d927c54da3bd15abb6990a930fda7100f457052cde231ad5135"
     },
     {
       "path": "en/entities/institution/b3i4-sea-deli-research-institute/index.html",
-      "bytes": 10844,
-      "sha256": "eb5160050c5e248403369dc1fc9a593b4c18d6346c3942fc3b9384310e491747"
+      "bytes": 13584,
+      "sha256": "161d8eb307a863355bbbd38bd1b2dc3e928f7ed180e72c708b5e71fbf65d9cbc"
     },
     {
       "path": "en/entities/institution/b3i4-sea-dpv/index.html",
-      "bytes": 10772,
-      "sha256": "ecce686e9e62c29986086d779ee173f0e88bcdccf88cbbc6e4ca665ea1ee1203"
+      "bytes": 13512,
+      "sha256": "2cafabbedbae3b9e11c99d73c6cad341456ff3455f4382dfc11752178c0fd8f9"
     },
     {
       "path": "en/entities/institution/b4-ind-indian-railways/index.html",
-      "bytes": 10567,
-      "sha256": "f68f45df0a2d457a6f4c7f47a96fba91b75bbcb114902383ab11d3e6a661f362"
+      "bytes": 13307,
+      "sha256": "29491fe34eacc14513223a793e583743cfb088714b5a002979719a55668c9e04"
     },
     {
       "path": "en/entities/institution/b4i1-sac-indian-railway-board/index.html",
-      "bytes": 10287,
-      "sha256": "52cac59341483a7ccddd1cd716ece5a6bc87329f32115532ea7352bdcea66cf1"
+      "bytes": 13027,
+      "sha256": "3126d87a7cd4bf3aa776429e4ac66b3ce3e014284b0133f9614da87815ebdeb2"
     },
     {
       "path": "en/entities/institution/b4i1-sac-indian-tariff-board/index.html",
-      "bytes": 10354,
-      "sha256": "dfe0b0527d7046eebcbaf2fda791d7a5ddee6b15a09455d28555e2b336989e3a"
+      "bytes": 13094,
+      "sha256": "5828d66c44ca0a817ff652134708dffe085b18bb9a6c6957c48cf9b92a6b1d01"
     },
     {
       "path": "en/entities/institution/b6-peasants/index.html",
-      "bytes": 10852,
-      "sha256": "89e19a2bc33aa94bf839b079ad33276f7706ecd7fa2a039609d3f0c5bddd8dad"
+      "bytes": 13592,
+      "sha256": "4af1abeb49c28c0cddebbfa831412d22095cdc3c78f1b7cee809c25cedfe38ee"
     },
     {
       "path": "en/entities/institution/cibali-tobacco-factory/index.html",
-      "bytes": 14164,
-      "sha256": "1590a3174897ee93d42caa15483fa3ee203e1cc9f688fded46137083e777f59e"
+      "bytes": 16904,
+      "sha256": "1f61e4280335985e7d53fc328eb993a11411175076e94c830b8baee790ccf25e"
     },
     {
       "path": "en/entities/institution/cibali-tobacco-workers/index.html",
-      "bytes": 10567,
-      "sha256": "ce38a53834ce92e89bc81894345d4d58460d7b1ec4ea8d50b96f88dd82f7c7aa"
+      "bytes": 13307,
+      "sha256": "4fdca5e35ca8da09c27900e0e9cd9597ba469db0a56bc78fe7106f140f4b9036"
     },
     {
       "path": "en/entities/institution/electric-telegraph/index.html",
-      "bytes": 9906,
-      "sha256": "22a2167f8c737fd998a53f0d9a15c881d85eec137962ee8061b732cf490e141c"
+      "bytes": 12646,
+      "sha256": "d3f4e7a3c3ed959dbc741aaeac51bcf602f6547ad6e459712c66ecd025d4d704"
     },
     {
       "path": "en/entities/institution/greenwich-observatory/index.html",
-      "bytes": 9936,
-      "sha256": "71a33160981090b2aab7d839450c1528a5d83c8922fb85dd08252f34046af01c"
+      "bytes": 12676,
+      "sha256": "4f8c1a9309c63af6c1b5dbe64b2b47ab932ff00695c95f86dac572a107a53d65"
     },
     {
       "path": "en/entities/institution/highland-park-plant/index.html",
-      "bytes": 10077,
-      "sha256": "1d91ce56e2e4e96ccd8abaf651268274659f7036dab8435c2ccdb818ce4f40de"
+      "bytes": 12817,
+      "sha256": "354d8084761b4f37cd8a642b6c558a3bb1fef314597e7fd27587e3b840b53ae7"
     },
     {
       "path": "en/entities/institution/international-labour-organization/index.html",
-      "bytes": 10384,
-      "sha256": "bc738bcc980a9e7a588607f76c3d57c3dcb1d6f24ba492318002b2cefc8d677a"
+      "bytes": 13124,
+      "sha256": "6a08c7cd2bce73d5dead7d5b7ae920a9e6745a094d4d84052d9c5bc90dbbdc90"
     },
     {
       "path": "en/entities/institution/meiji-factory-act/index.html",
-      "bytes": 10195,
-      "sha256": "ab90544397fc6963b418224c5c87ee69c02b3c5ec4f7a91634a2c1f49ccbb133"
+      "bytes": 12935,
+      "sha256": "2574e18985cd7339be8eb716d727c82dee4f1680baedc74ad40af5473aade803"
     },
     {
       "path": "en/entities/institution/meiji-female-instructors/index.html",
-      "bytes": 10366,
-      "sha256": "803df9e88ffa7ebc55c9d22c5c8e0fd1c5f016ee489556afcff6b029c0b77fad"
+      "bytes": 13106,
+      "sha256": "0527e095393d73d0889c1bb47ca845167473d27f9b90c247cc8411adfe59e2f0"
     },
     {
       "path": "en/entities/institution/meiji-government/index.html",
-      "bytes": 11757,
-      "sha256": "842bc26be1a0dc8fac331e8362511167012a2f3b2d0dac8ff98a287892b2f0d7"
+      "bytes": 14497,
+      "sha256": "6b839f9956ae2e30b70385356758169f6fca45a8e5968b6bd8dd7086b75ea200"
     },
     {
       "path": "en/entities/institution/ottoman-bank/index.html",
-      "bytes": 12189,
-      "sha256": "131a7834fdaa9f109b148723c65c7aa78794f711b0bf1eecb64c2f54fd64dcf5"
+      "bytes": 14929,
+      "sha256": "00462e3eb03a8f22a9b75c87111f1dafb3c1853ab145fdae4a2af75a283b4c8d"
     },
     {
       "path": "en/entities/institution/ottoman-public-debt-administration/index.html",
-      "bytes": 14264,
-      "sha256": "e6371a418621c8fa74c87007907089843e71d7bb54354665784e3abb31116f00"
+      "bytes": 17004,
+      "sha256": "14c883b1d312a9ba1814b95ceeecf2418db2e7c8517bedd9003b4abcce02d4ba"
     },
     {
       "path": "en/entities/institution/railroad-industry/index.html",
-      "bytes": 9786,
-      "sha256": "8ed74f9adb449f4bb8459b2456b884632d110e0949ba24350344008803247efb"
+      "bytes": 12526,
+      "sha256": "b924f48b9b767e7dd64ba1f99565152e948d3e26d91c0c778d5cb5fb348cde92"
     },
     {
       "path": "en/entities/institution/regie-company/index.html",
-      "bytes": 14362,
-      "sha256": "e84b567a463222a055d893e8e4f9f71bb9e8a17241ac15f342f29b772b07e278"
+      "bytes": 17102,
+      "sha256": "720f8af767bbe5e391386eda843ddf88a7f9ff089a3ee01b8add0b0c91dcaa93"
     },
     {
       "path": "en/entities/institution/rong-business-group/index.html",
-      "bytes": 10391,
-      "sha256": "2d0ab19f716e5c1bd41b4532f9932bed22c8dd331c4481dbd4268031e3f21f75"
+      "bytes": 13131,
+      "sha256": "5d262bf8236285dda5d98de3876b939b8114e33f9afa160386527d28eeee0506"
     },
     {
       "path": "en/entities/institution/sherman-act/index.html",
-      "bytes": 9790,
-      "sha256": "07f6d6e1dac1e5ad697aadbc12ca064a2df075ea5854be99d82cf018591dbe62"
+      "bytes": 12530,
+      "sha256": "fae0581d0536f57944fa1a2193fbdce2bf773bc0b3c8a25c1e0405ade6e847c9"
     },
     {
       "path": "en/entities/institution/standard-oil-trust/index.html",
-      "bytes": 9815,
-      "sha256": "fe708c9df0f2a89c5a4444b2be9cd4f7673dbe577d50fb778085622bcb9992c7"
+      "bytes": 12555,
+      "sha256": "89aa257f89bdd80757cba7cc1af3d0b2856a4945fb2dfc8851d45fa64073e3b7"
     },
     {
       "path": "en/entities/institution/standard-time/index.html",
-      "bytes": 9833,
-      "sha256": "a4d5b0a4ccdcb4bcc3c4096d8a62804a71d23cad93de31b4356678bc77785825"
+      "bytes": 12573,
+      "sha256": "dcf6ddb36cc36dd32f5b442bb26a31cf20a97a57cc3aa2639d59ed7bc4441103"
     },
     {
       "path": "en/entities/person/andrew-carnegie/index.html",
-      "bytes": 9878,
-      "sha256": "2ae4c9231e63bfc191d0009f4b083227a67ee12e122cfae29343a361e1230c5e"
+      "bytes": 12618,
+      "sha256": "204aff311ce0c332a86968cf52faff78b4eed1b52695b55748182e5add1a8ebc"
     },
     {
       "path": "en/entities/person/b2-ind-alexander-berkman/index.html",
-      "bytes": 10099,
-      "sha256": "6ae68464983109a0b879a59875d64b923faded34c96a941d84c97200b2fec6df"
+      "bytes": 12839,
+      "sha256": "07f2e4800c304c6403f0f8cbed962bd3ef53ff0db0c3adbfbd72c24ebdd9e8f4"
     },
     {
       "path": "en/entities/person/b2-ind-andrew-carnegie/index.html",
-      "bytes": 10077,
-      "sha256": "bad6fd1a13ecbaaa121d62c2551efb612ddc8106bbe4fe832bd76a8ce98c58e9"
+      "bytes": 12817,
+      "sha256": "2ceaed3f009f910f2356d6ceadbbaa698f871027f56c56608107f16777f3ee5c"
     },
     {
       "path": "en/entities/person/b2-ind-dorabji-tata/index.html",
-      "bytes": 11614,
-      "sha256": "54c525122411384e7e316873a38b008eaacfc50a86afcf23f355fca4d5895dfa"
+      "bytes": 14354,
+      "sha256": "5557e1ca3823fbcd113f39ba7e9e3962f1beb931c42ca6ebb079ff895436a7f7"
     },
     {
       "path": "en/entities/person/b2-ind-henry-frick/index.html",
-      "bytes": 10002,
-      "sha256": "68c9b02a134a572890f7fe8e7a2ad338fb483625122bc9ae2d76dbe9b024e5a4"
+      "bytes": 12742,
+      "sha256": "b71abb761af85a03e9c0e233b9c71249e26907e24ce7f04f028cf833c2c88e99"
     },
     {
       "path": "en/entities/person/b2-ind-jamsetji-tata/index.html",
-      "bytes": 11815,
-      "sha256": "49f38315f5a8f137a8536bf9c274dd48c982f86013506a4fa1d022d2465c333d"
+      "bytes": 14555,
+      "sha256": "8f5ead487a5338f7253b237c00abc9bf998dccb132bf8a7826371bb06463cc73"
     },
     {
       "path": "en/entities/person/b2-ind2-lesseps/index.html",
-      "bytes": 10173,
-      "sha256": "256e1f2fce3c9421226e1d6d6dd6343524a953d164a09c76487572d95b6ec7a2"
+      "bytes": 12913,
+      "sha256": "910a36acd55fb98f3309750e9e8ff6b5d3bc3add7059c7bf6ddced9988cce073"
     },
     {
       "path": "en/entities/person/b2-ind2-rong-desheng/index.html",
-      "bytes": 10221,
-      "sha256": "924ca59345be6a5fa6fde106c1d4e594036501c649f501aed074bb97fabccb17"
+      "bytes": 12961,
+      "sha256": "c9e0cbe88dc19832b7484e7d567cbd6095599be80baa45893972c89581b4769c"
     },
     {
       "path": "en/entities/person/b2-ind2-rong-zongjing/index.html",
-      "bytes": 10198,
-      "sha256": "7ed0ba8c1ac58475bfed0edf37023863fb0a25259f38c938467261d6d9ad8d8a"
+      "bytes": 12938,
+      "sha256": "ac0dd4694aafd0ab1885fabf20f870633145ea8c9c74625b8f38f2df7707881e"
     },
     {
       "path": "en/entities/person/b3-ind-wool-macarthur/index.html",
-      "bytes": 10185,
-      "sha256": "3a45771bd9330c3cf6216d88c1bd2663c4cb6b5be29029536b8813d4687224c6"
+      "bytes": 12925,
+      "sha256": "74a82aa835078e128d43a07eb4239ef4e3ff8c6d8c4bb35bf951dda990e6caf3"
     },
     {
       "path": "en/entities/person/b4i1-sac-dorabji-tata/index.html",
-      "bytes": 10138,
-      "sha256": "6e6b0df1b61f241c53a53ce150d11f53cb5c2d9ea123659dbd39b8baac505408"
+      "bytes": 12878,
+      "sha256": "10c7c24aeeb0a9fa2f28e341a88eba67e271a4bbfce1e8d7e5a84cfe93923344"
     },
     {
       "path": "en/entities/person/b4i1-sac-jamsetji-tata/index.html",
-      "bytes": 10155,
-      "sha256": "ec91def8adbbcdc37d8417a518c0fc2fba1809f2157e724c0080c2fa2b0c9b6d"
+      "bytes": 12895,
+      "sha256": "ac04e4092b517f50f6d8057a9e83d134ac1bd72db1a8c2c0544a10a9d76b7046"
     },
     {
       "path": "en/entities/person/b6-alexander-ii/index.html",
-      "bytes": 10535,
-      "sha256": "a5f6bec67e65de789e80c6d3c4934367723f813cf29a9608a96e27e6c1803499"
+      "bytes": 13275,
+      "sha256": "c527a8b2686281306caeb1cc2b7782288f0f245d14c90ad7020bcb78e8d2e5c7"
     },
     {
       "path": "en/entities/person/charles-wheatstone/index.html",
-      "bytes": 9821,
-      "sha256": "1416145ed6313eea48a28b5a7315d09238c03390c747ba1308df39677bb4115f"
+      "bytes": 12561,
+      "sha256": "eb4284f57fbf3dc08c4406fcd7b88d647ae550023efc729e21a7498fd0529e72"
     },
     {
       "path": "en/entities/person/dorabji-tata/index.html",
-      "bytes": 11516,
-      "sha256": "072644fa0d4d0f3d2d90bbb1482279d6aaa5b059c7bdd3d686c6ddb342663682"
+      "bytes": 14256,
+      "sha256": "340f7fab966174ecb8d8a1fa5df4f7aed700ae760ab106c862cdf87fd134d690"
     },
     {
       "path": "en/entities/person/eiichi-shibusawa/index.html",
-      "bytes": 10027,
-      "sha256": "6cb835b592613148720a0af63f3c2f86b4e0addc6021821c55e5ff2a7f7fc303"
+      "bytes": 12767,
+      "sha256": "1c330f3f02059a8fb2501cc827fde71fe7d76e791e6a9389e04ea39aba2b4b33"
     },
     {
       "path": "en/entities/person/henry-clay-frick/index.html",
-      "bytes": 9895,
-      "sha256": "60c46d64bed3b53b407b4b0fd3f1c692cf8082a9c30a8d61b9dc076ffcd95f36"
+      "bytes": 12635,
+      "sha256": "02326d12c9982f45f2220175f878d3465b6d056818107debdcf8fa58d7506335"
     },
     {
       "path": "en/entities/person/henry-ford/index.html",
-      "bytes": 9879,
-      "sha256": "ae0a0666aad5cc7f1f7a043d6d4289e030de23bdddf37419acd6722f3a9ce1c2"
+      "bytes": 12619,
+      "sha256": "b5484958e9edeb9aa6a2a52214c0a1cfc41834b4745ebc7864320740e73697f2"
     },
     {
       "path": "en/entities/person/ida-tarbell/index.html",
-      "bytes": 11187,
-      "sha256": "72f9311fadecb8a64c710cec4d4654ca1f5aecf3337ced02e9297f5406af980a"
+      "bytes": 13927,
+      "sha256": "42fd42f5bc61ee9fc8bb09e38ce7221d0f1969baad66df5ccb2ede14e615b2a9"
     },
     {
       "path": "en/entities/person/jamsetji-tata/index.html",
-      "bytes": 11573,
-      "sha256": "c29aa31ee46b2860657c9d139cd9a649004592aa95d83e4741c2c6730895330d"
+      "bytes": 14313,
+      "sha256": "132cdec223614e8e8281140e0be33050d546e3ec868d6503c98679f78288d1ce"
     },
     {
       "path": "en/entities/person/john-d-rockefeller/index.html",
-      "bytes": 9965,
-      "sha256": "553b420f37654f4f30253470454f2a88097a8d61b4f1732d78addf2bb9971c08"
+      "bytes": 12705,
+      "sha256": "0609d22e1d747b07f46473cd8b897954eb33ef9c38553b9a062da6652592d2f1"
     },
     {
       "path": "en/entities/person/john-rockefeller/index.html",
-      "bytes": 9683,
-      "sha256": "5c90e9c128a7db9854dc266b8ad83d9d1d3b7ecee243a46a736ded696f88e171"
+      "bytes": 12423,
+      "sha256": "faf3bc7e515526fc1b22ce5cdda7ca840e8e2f4019a952bb971cc9410fa3490e"
     },
     {
       "path": "en/entities/person/meiji-wada-eiko/index.html",
-      "bytes": 10132,
-      "sha256": "a7097f824a846a90b9b1697cb0e373d9c41d5f37f21a36dfa7879e8346667981"
+      "bytes": 12872,
+      "sha256": "a37f7dc242243c143c652cb6855787637a242e413f73d591139199e541c1130a"
     },
     {
       "path": "en/entities/person/muhammad-ali/index.html",
-      "bytes": 10075,
-      "sha256": "75757713eb95368813b2754c17397316c479b27ccf6983df121e7b59b8cdd482"
+      "bytes": 12815,
+      "sha256": "e2271b227617ba4d2c499a9d4932220de3b8084e10d564a5556f659c63feeaa8"
     },
     {
       "path": "en/entities/person/paul-brunat/index.html",
-      "bytes": 9990,
-      "sha256": "489d6f89cfe3162ce8cc2c0ceb2024670c4e448da2e87555494fa2f508b37770"
+      "bytes": 12730,
+      "sha256": "daf9cafb8ff96f331e5bbc5220318bbce79c63015819376a68e857251f05f19b"
     },
     {
       "path": "en/entities/person/rong-desheng/index.html",
-      "bytes": 10011,
-      "sha256": "bdaf0c1d8c60932f0c48329eb01693206c5cef0cfea2f0ee3691488f011e9b2e"
+      "bytes": 12751,
+      "sha256": "9bbf398fd415e0d3de9af0b45bb09abd05bdc6d588c4c2c0662d4428e8aa5987"
     },
     {
       "path": "en/entities/person/rong-zongjing/index.html",
-      "bytes": 10028,
-      "sha256": "d5bcfc40658d48be52fb6fd10d26dc152a7b7679d303bf2a615e7c5d854cf2e2"
+      "bytes": 12768,
+      "sha256": "556873f8bbc1f86cde84d2cadf179f98df519ebb56d9d73d023fe9ec1394ceac"
     },
     {
       "path": "en/entities/person/sugiura-yojo/index.html",
-      "bytes": 10301,
-      "sha256": "c6da18ffed6873bf69797f6b70a6fd779f7e732b00a80d07679b5920f4a386b3"
+      "bytes": 13041,
+      "sha256": "8f344ea5120207a718d1730379b7f05c3d21879328bd5df88a20d5a4ccdc8ed9"
     },
     {
       "path": "en/entities/person/william-cooke/index.html",
-      "bytes": 9752,
-      "sha256": "f5e8a121da3e0e9dbbe8d6bf3414bf8ed72454939c9a3386d54aaa83737c5954"
+      "bytes": 12492,
+      "sha256": "0b8d12ad49ac4a54f1683d82e4531024be627f2c1ef4855255ad14f0ae6a805d"
     },
     {
       "path": "en/entities/trade-route/b2-ind-bombay-thane-line/index.html",
-      "bytes": 10273,
-      "sha256": "0cd0abccb126b5c406dad4441a3d72087ea1dcd77ce4eb2f5d50cac12b1d6baf"
+      "bytes": 13013,
+      "sha256": "7804705ad3deaf49600a6a3c2c21269bd0f342998281a8474f38da6761cb2f34"
     },
     {
       "path": "en/entities/trade-route/b2-ind-monongahela-river/index.html",
-      "bytes": 10053,
-      "sha256": "c7f0252d8403194aa6f400c5c180ab91df0bf168c4a96e1d936e333238ac6b06"
+      "bytes": 12793,
+      "sha256": "e6869c94027d16ce17cf430788189fcc44b8be8aac57f45420c75cae156c4e77"
     },
     {
       "path": "en/entities/trade-route/b2-ind2-suez-canal-route/index.html",
-      "bytes": 10295,
-      "sha256": "9530de9d952790763584d3aaf422f60a7ac4a1b37ac2a163a86b5d3120e6edfb"
+      "bytes": 13035,
+      "sha256": "5c443afec4c5d5e41c1b58ecaf6fcd4c9d7fd125183dd4a0c9359e410b6c7f28"
     },
     {
       "path": "en/entities/trade-route/b2-ind2-wuxi-shanghai-network/index.html",
-      "bytes": 10517,
-      "sha256": "d28ee41760c90b9c48f007242dc4c6e463105f3b8c5cd623a9d5923dff396b79"
+      "bytes": 13257,
+      "sha256": "668829cea61f8000f72ba6a1307b3c0ddc0ece9f88c235274b74e9e9b4fd514c"
     },
     {
       "path": "en/entities/trade-route/b6-trans-siberian/index.html",
-      "bytes": 10703,
-      "sha256": "e9b9e7d85455649c9ac56bc268a6ec40601689285770c4edcafbf1604c1843cb"
+      "bytes": 13443,
+      "sha256": "cac2dc126ea72e96b651ba28d41489de42186343cd7acae7c9fee212023ead44"
     },
     {
       "path": "en/entities/trade-route/cotton-route/index.html",
-      "bytes": 10203,
-      "sha256": "d312339b53d1e30c6c933f2c381e63b425238193ae7240558dd5d9af0266ccf8"
+      "bytes": 12943,
+      "sha256": "829a0301cdebf02c358ee4200264a17568d33489bc684066b1ff0e18637b9ae0"
     },
     {
       "path": "en/entities/trade-route/levantine-tobacco-trade/index.html",
-      "bytes": 10529,
-      "sha256": "6750a745a20b2269bb05dd81ecf50c215f341b085fadb1ea54bbb2437ac4d29b"
+      "bytes": 13269,
+      "sha256": "961bc0f6603be3dbd1c64516fc315ba89a3ded2ad6a668560a258741a0421dee"
     },
     {
       "path": "en/entities/trade-route/railway-network/index.html",
-      "bytes": 9844,
-      "sha256": "ff303c41dcedb1f0ed16029e7416793f4c299fd14af09a8d8a81976deadf6580"
+      "bytes": 12584,
+      "sha256": "7155f3ead02c5be7ad0a527a152011a5c6f773c5bad8a0a36ac51be359d97d8a"
     },
     {
       "path": "en/eras/industrial/index.html",
-      "bytes": 61919,
-      "sha256": "e76075d15f4280623669ec40f52f33a60d5d4ac54ef120673843403d01c695b5"
+      "bytes": 64659,
+      "sha256": "9378dcd84188783f13996b048c0b23ce59c0c971942241f41433cf04ca361335"
     },
     {
       "path": "en/explore/index.html",
-      "bytes": 36478,
-      "sha256": "217f1936f702d534b540416d0cad7d0b24c87534c8a337fb4afb5210d53dff62"
+      "bytes": 39218,
+      "sha256": "ab99adce316fa4968535cab0edacb9fd1f9f6a28eee8dd63aee54822b178ea4a"
     },
     {
       "path": "en/glossary/index.html",
-      "bytes": 12849,
-      "sha256": "d1172c887a92a5b3570069ab6e07f8cb5e0032dceab69a5090a5712d0b91c5a1"
+      "bytes": 15589,
+      "sha256": "5b977fbfca20c231a000500ba12596a66883f44c80cf910baab98241dd08cc6c"
     },
     {
       "path": "en/images/index.html",
-      "bytes": 373119,
-      "sha256": "c5246ec9115e6fd40df97bd537b011b492c997a8a05160ceb058afe73e891794"
+      "bytes": 375859,
+      "sha256": "e4d0dfdb6d632a2081b2982697640bad15784f68a0a2590669694e2783fdba7e"
     },
     {
       "path": "en/index.html",
-      "bytes": 28988,
-      "sha256": "ebd3135534494778513e99eb172adb52d3f520dc9df60f512fdf0bab77b7d3b7"
+      "bytes": 31728,
+      "sha256": "0c9e952fe23219a184f056ca1ae0c29ba89d2ad79aedcdefef6675ed37f4582c"
     },
     {
       "path": "en/series/deli/index.html",
-      "bytes": 13703,
-      "sha256": "03f049c4c24347cfad8eff09305d06a53f81ccc8f2a791517b5fd2a3d4e800f4"
+      "bytes": 16443,
+      "sha256": "0b03c1c506349c9fb5d0811b5617af56fddebdfed3529bdf5069e30a87e4fd7c"
     },
     {
       "path": "en/series/index.html",
-      "bytes": 11039,
-      "sha256": "0e3e609b60f32a3516bf6d71fd7fb5c11e66bec8dcda5a21f3dd990939dc25be"
+      "bytes": 13779,
+      "sha256": "a9af7c0eeefe9191f3e957731f36ba43700eeee45290b63ce4fc7e1c43d24a85"
     },
     {
       "path": "en/series/ottoman-tobacco/index.html",
-      "bytes": 12382,
-      "sha256": "967e19da89fb9196b86cd5fd00b5d171d781726fe4b8e832ff058e4b50a4ffaa"
+      "bytes": 15122,
+      "sha256": "d03b5244f67594602b6db6ae969b1c3822d5b52a6209229dae098728d00331ad"
     },
     {
       "path": "en/series/rong/index.html",
-      "bytes": 10976,
-      "sha256": "741711b8ce5115cc37ed67fcf340a019b5f01ca9de54ab5e874ea19f23fe6165"
+      "bytes": 13716,
+      "sha256": "1ad1510fa7b6764f66ed55d95b470b358f4f95d71b435ef3d26ac9c336e5e2bb"
     },
     {
       "path": "en/series/standard-oil/index.html",
-      "bytes": 10789,
-      "sha256": "705d8e13d3c8f10108fe98c187af33fbe8fd9f20681fff65b17a2d8bb03d48f9"
+      "bytes": 13529,
+      "sha256": "483a0f76164ac17917f83bd97bd8ffac038a80788137faad7017492f4829cc5e"
     },
     {
       "path": "en/series/tata/index.html",
-      "bytes": 15326,
-      "sha256": "c64c2d388aa50052ab0ffdf00bc714895547f824a360435f6ca50f4223f1d8a9"
+      "bytes": 18066,
+      "sha256": "eafce63063395803d2781362aff2a9db2257cc81ce79fc3224f1e98dec3c9bea"
     },
     {
       "path": "en/stories/australian-wool-en/index.html",
-      "bytes": 35344,
-      "sha256": "2548f60efb9690f078471e4c270c6faea5ca024ed85fff0d4b58b3a45568f0dc"
+      "bytes": 38084,
+      "sha256": "4c650eea2476067512a7b247d99157db3214555eb0a1481de40cd12e876a3d4b"
     },
     {
       "path": "en/stories/canned-food-en/index.html",
-      "bytes": 40821,
-      "sha256": "1924b92e98082a84e520688e4fc3a20c8b1247431b0cd3ee26ffb689d0fb4735"
+      "bytes": 43561,
+      "sha256": "e1f073d098f83fa98021e2167e14bd0c190053d12be9f982666ac3891c744d38"
     },
     {
       "path": "en/stories/gold-standard-en/index.html",
-      "bytes": 41695,
-      "sha256": "9a2af199f951a5bbbc2d75f861b2ca805dab552380464aa7d86de56cb707190d"
+      "bytes": 44435,
+      "sha256": "f7e86af8b9519d09e11e74ba8215f2244bce5ad34e662eb1ad62dcccfd1b0d00"
     },
     {
       "path": "en/stories/homestead-strike-en/index.html",
-      "bytes": 59352,
-      "sha256": "cc517ca49dd84577e1d6a1df70a8164c4c5ee74e70103d73ce0b8386c3756c59"
+      "bytes": 62092,
+      "sha256": "c65f3037c83c5a3668e8fbd581232adfca432b55f3d005b69a98908160f1d739"
     },
     {
       "path": "en/stories/industrial-carnegie-steel-en/index.html",
-      "bytes": 39774,
-      "sha256": "b42860d6a42e8657764eb3a384afec8cc2b326c93f36219c7492dd5a1fec2220"
+      "bytes": 42514,
+      "sha256": "88149e0118ab012de5b7454eb79f0cbcb0708428d4c48faef85b1eaa4aab17fc"
     },
     {
       "path": "en/stories/industrial-central-west-asia-labor-en/index.html",
-      "bytes": 50507,
-      "sha256": "6d71f4a07d4b0ed03c124d24d6ce8daf0e81c2931c9d6340a2a75cc52b6d99cd"
+      "bytes": 53247,
+      "sha256": "109f03e7bcc36ce5cd31c4a18db28b9d8686499abcdc782c1c3996ef41670d00"
     },
     {
       "path": "en/stories/industrial-central-west-asia-state-en/index.html",
-      "bytes": 50541,
-      "sha256": "1e426c87220dd44402d59ddc6357b881389ee2724736c567dec8a58d16b8d009"
+      "bytes": 53281,
+      "sha256": "f95b3f853cdf01e5f02e91873f07e55e796a6b7921ba521cba088b3d027fe7ba"
     },
     {
       "path": "en/stories/industrial-central-west-asia-trade-en/index.html",
-      "bytes": 62189,
-      "sha256": "8c16b20a6fc57d747a1739087b518b93cc69f396709ed95379d00c9275e277d4"
+      "bytes": 64929,
+      "sha256": "8ac52246ac02605144dd16a3ec9031dbf8268dc6778b90191fce8621096f604d"
     },
     {
       "path": "en/stories/industrial-east-asia-transport-en/index.html",
-      "bytes": 60259,
-      "sha256": "5d1493863bc8f79d9cd837597d5666fdc037cc14a11005a26b8d9502ca83035c"
+      "bytes": 62999,
+      "sha256": "a2fed4a851ac50458633cc2196e0b990b0d62f7fa80d540869abb09ffe48ea12"
     },
     {
       "path": "en/stories/industrial-egypt-cotton-world-market-en/index.html",
-      "bytes": 47726,
-      "sha256": "dcd1e7a9c59cef344106879349e09ab0d82d3f9a75bfbbbb63cb63e2d3c1b0e5"
+      "bytes": 50466,
+      "sha256": "00240119a61a17b372f6bebfa023846f802a908c094f6317e8328c4eaa3babbb"
     },
     {
       "path": "en/stories/industrial-ford-model-t-assembly-line-en/index.html",
-      "bytes": 34227,
-      "sha256": "5c7d43b71e145a317794efabf6171f18b6fc414ac3a558dfad7e483c3fa73c91"
+      "bytes": 36967,
+      "sha256": "0d6c13a377a9250b219d1de3f2bc8a1771f0aa94db3df7c52c4f2130a32fe8f2"
     },
     {
       "path": "en/stories/industrial-industrial-labor-workers-organizations-en/index.html",
-      "bytes": 52917,
-      "sha256": "847aebab4dc8cabcd2417099ec131f459e5d6daab23c706bad2be49f28a80b04"
+      "bytes": 55657,
+      "sha256": "d08becca7813f9bae05ae38c19c12fd0ace0491ef7cf9046b3b93edb2f486793"
     },
     {
       "path": "en/stories/industrial-meiji-japan-industrialization-en/index.html",
-      "bytes": 54461,
-      "sha256": "cd44433fae02acad22a56659be1a8ea4ea1c36ecc80d98cf6ce852bdcdcaea1c"
+      "bytes": 57201,
+      "sha256": "34bfe886006df10b9eace0d4e03724c1fa49b1f57e62f3730082b4708839a6ea"
     },
     {
       "path": "en/stories/industrial-rong-brothers-chinese-industry-en/index.html",
-      "bytes": 55005,
-      "sha256": "8a61a60c2f7c9509c3e809bfa784cf630e170e5dd00bb743c791cf348fbee870"
+      "bytes": 57745,
+      "sha256": "6e5d621d343dd45feca09bf152484593a89fe27e5a9cf81c51918e09588c60f0"
     },
     {
       "path": "en/stories/industrial-south-asia-consumption-en/index.html",
-      "bytes": 97923,
-      "sha256": "3a59baf34a09aeb87cf515fa4ca2346c6201a9c4700c724bb4fb24b2d71c30a7"
+      "bytes": 100663,
+      "sha256": "385f8fd4793fa8d9534977b326dcc8ce7bcd5e2339c8ef78f1e06fca1616a88c"
     },
     {
       "path": "en/stories/industrial-south-asia-empire-en/index.html",
-      "bytes": 40747,
-      "sha256": "a2de581b1e5b34c793ca155cf850190f326d11275436e2b7c37649b38ff8f5ad"
+      "bytes": 43487,
+      "sha256": "57b4fbcb17758c4b95cc4f1d4e6ba83dddb6f773f0572bc53a4956d9e2463726"
     },
     {
       "path": "en/stories/industrial-south-asia-information-en/index.html",
-      "bytes": 44683,
-      "sha256": "e15337f50ec12a0d645efbb383f71c4d4b2d9d5ae7e1303cae4e1f4a1d98916e"
+      "bytes": 47423,
+      "sha256": "97add7fce25ff72045e7af2f931f0640ef6937d7242e8924b04a51a918428ed6"
     },
     {
       "path": "en/stories/industrial-south-asia-organization-en/index.html",
-      "bytes": 41186,
-      "sha256": "6a3df250b5d9c795a9b9967665afbaae7360a0f830b563757bad1ccaeea080f7"
+      "bytes": 43926,
+      "sha256": "297fec0a485764bb4b5f5072f5f9f61bf3dd7000b04350137af9b760cdb3dd73"
     },
     {
       "path": "en/stories/industrial-south-asia-technology-en/index.html",
-      "bytes": 40075,
-      "sha256": "a056d5dbd75f6b6ff4d84c9207ed8069e80deecb9af42f6e4ef192e1e1ce8e05"
+      "bytes": 42815,
+      "sha256": "1068322868cc8b9292cbce2701c05d58dede406c8a8553c84209412740859e45"
     },
     {
       "path": "en/stories/industrial-south-asia-transport-en/index.html",
-      "bytes": 88537,
-      "sha256": "c0fd9c71223b9fe388f97f5319c0888693cd0082284237506c3bc674ae721187"
+      "bytes": 91277,
+      "sha256": "e5d294d44913b66e5ece500a3fe6f7d4f6b0cf7e0ae320addaeae892bbd10620"
     },
     {
       "path": "en/stories/industrial-southeast-asia-consumption-en/index.html",
-      "bytes": 42908,
-      "sha256": "ef42ce795cff2a6ec75adf9c7b144fb52f494d46cff146aa273cca951f31f169"
+      "bytes": 45648,
+      "sha256": "1f119eb76aac4633d55407bc7acf62c6ddb13b9b767f09bac7e9a5beffd1ae39"
     },
     {
       "path": "en/stories/industrial-southeast-asia-finance-en/index.html",
-      "bytes": 43018,
-      "sha256": "43b966cd84ca477e0fe988db6f24608abd6aabe5eef6f0b3e0669e07d0c16363"
+      "bytes": 45758,
+      "sha256": "e62f10e8ac0959cf5d4182140a0b9e39c9c20991547c4ab0ec28ad2bbbb204dc"
     },
     {
       "path": "en/stories/industrial-southeast-asia-production-en/index.html",
-      "bytes": 61272,
-      "sha256": "8f07e43f14813a7b13a901f306937f2026f8487372ed9c47c17f23ded327192f"
+      "bytes": 64012,
+      "sha256": "8fc622e9b1ef76c6bbb6c91ebe1b77625c0fd17c9beaabd73bb811de1162c6c9"
     },
     {
       "path": "en/stories/industrial-southeast-asia-trade-en/index.html",
-      "bytes": 46780,
-      "sha256": "bb63dfe800d5f5f2ea5608e0ea890d0eb4994dbaba803e59a5adb7431b4e4acb"
+      "bytes": 49520,
+      "sha256": "f2d574b7c3c58f76e5f08519dd714e1b951b386fcda73575022bdb5d042b328e"
     },
     {
       "path": "en/stories/industrial-southeast-asia-transport-en/index.html",
-      "bytes": 44864,
-      "sha256": "004e62e4170f02a0abddc20fc468f8555588a96f7b1dac65680ae2e4f2c26d82"
+      "bytes": 47604,
+      "sha256": "409751e5f13084c6618788d638cb4d81b9db9fc06fca6ae97bc34b6d44f17942"
     },
     {
       "path": "en/stories/industrial-standard-oil-monopoly-en/index.html",
-      "bytes": 76857,
-      "sha256": "37bef2a479c81223a648306a98aeabf385929e6e2d28e260d7a0faceae051f0b"
+      "bytes": 79597,
+      "sha256": "5238bbb223e2ef272ed183224f034d9d91e5f3dcc57a9a538f6263957893012e"
     },
     {
       "path": "en/stories/industrial-tata-indian-national-industry-en/index.html",
-      "bytes": 37401,
-      "sha256": "c74e85d00caf584bc4db99ef3226c1f301e359674325c23a42b3895c0ec8d823"
+      "bytes": 40141,
+      "sha256": "9442092faffa8ff367c3dc050fabbb67315ea7121482a6545c1a279d93c3f1ce"
     },
     {
       "path": "en/stories/railway-telegraph-en/index.html",
-      "bytes": 38571,
-      "sha256": "f9160bc67728dd1061542f4b05d2e03a7a1b5294ab9c91088bb5f19479775cc3"
+      "bytes": 41311,
+      "sha256": "235d8f0bd03b76f8e99963bf7782de7d7b3ca183059efff53485bb970f7d7932"
     },
     {
       "path": "en/stories/rong-brothers-en/index.html",
-      "bytes": 56318,
-      "sha256": "d206d961289e37d136651823562ec10165013aab7622aace862ddbfa349510d4"
+      "bytes": 59058,
+      "sha256": "8aa4c026bc45f50503ec26ab7f1a8722c55ca28bd4ed82fdf38ba2375232a72d"
     },
     {
       "path": "en/stories/russian-railway-serfdom-en/index.html",
-      "bytes": 42980,
-      "sha256": "24e1f43589ed2675a34a605829cbf642d469fa700424e60df7a193b1c126eee2"
+      "bytes": 45720,
+      "sha256": "294df0cbee704dca1cb08df7e258b07a964a16edaa5d8d9602ac66bf5a48cd31"
     },
     {
       "path": "en/stories/standard-oil-en/index.html",
-      "bytes": 52129,
-      "sha256": "691cb19dd29faa15903e729a99f98daaf48fe8aa0d904be0ebbf9311dc8f0044"
+      "bytes": 54869,
+      "sha256": "ace6610e334d9dcb3c4ceb41229a7c66b8f9e2c7a7667b847dcd13e843d6600e"
     },
     {
       "path": "en/stories/suez-canal-en/index.html",
-      "bytes": 32069,
-      "sha256": "8b8476ea9d2a8f148793e9c835d6513f93c03a87c2988066a5c432f9ff8ce53e"
+      "bytes": 34809,
+      "sha256": "23a84a483921956278aa173ee0c529f18494bb0f6a0aceea8a983d20b132db4a"
     },
     {
       "path": "en/stories/tata-steel-en/index.html",
-      "bytes": 62440,
-      "sha256": "8761958f4bc026a30f84ec79cff454a640b6bd31ec4291ea7e584587052be9bd"
+      "bytes": 65180,
+      "sha256": "fd0175f2f3c90cee2e291bd6ce4358f9aef1b851ef558fce6beecdd88651bd01"
     },
     {
       "path": "en/stories/women-clerks-en/index.html",
-      "bytes": 37029,
-      "sha256": "a3c2db63aaaf000bc4021e96971c76ab6255850d2be914609a3689b25eb11f4c"
+      "bytes": 39769,
+      "sha256": "2a896411f5671076abf134ebedd3ae030dac69c0b1d7581af3b8134baa74c6af"
     },
     {
       "path": "en/world/index.html",
-      "bytes": 12019,
-      "sha256": "f1ea50a3582f21c6d51302c8015a3c0ca4fbe8f9055abb671bb29345a6373756"
+      "bytes": 14759,
+      "sha256": "d69635553a854fd9a255365490a90c64ed3639d89da8d9293072e3712ed66132"
     },
     {
       "path": "entities/city/alexandria/index.html",
-      "bytes": 9797,
-      "sha256": "c080d89bc286fa03db6b7afcf6a3db622dfc769c1471ef9de4b71190df5481ae"
+      "bytes": 12421,
+      "sha256": "e365f5332e1cf55a417a409c7967da40654a820c0fd4818d34bda12f8e2e1fb3"
     },
     {
       "path": "entities/city/b2-ind-homestead-pa/index.html",
-      "bytes": 9802,
-      "sha256": "0b5b29477763163af8c8560cd2d04a5ed6043ca8f16b0608dcbd63e8259f960b"
+      "bytes": 12426,
+      "sha256": "116715832034c65326d0a1480681650f2497b3de10579021dd61ca7a7bfd8135"
     },
     {
       "path": "entities/city/b2-ind-jamshedpur/index.html",
-      "bytes": 14379,
-      "sha256": "fc26c38cb7823360a6fcae02bdf2b60364e05aefcb79858892c864b856e6398e"
+      "bytes": 17003,
+      "sha256": "df683e4c2d3abc0df94d17b2f8c35681e679e237854bfc388130208c65541b7b"
     },
     {
       "path": "entities/city/b2-ind-pittsburgh/index.html",
-      "bytes": 9779,
-      "sha256": "66f90ef01593f48a493323f53c9f4a7630e6f0cd0e4e1262a0dda907d74b7467"
+      "bytes": 12403,
+      "sha256": "5e363cee9f78c7418a18447e411ddeb8b89e4d8e5f4620b2468a1681a840567f"
     },
     {
       "path": "entities/city/b2-ind2-port-said-ismailia/index.html",
-      "bytes": 9999,
-      "sha256": "aa1454cb2ebd422712384c4b6c42e2981c48514ca589a3c43e18a9a464b40bb8"
+      "bytes": 12623,
+      "sha256": "8b46435f58e06807f3c2dc0f970a271b5beb6b4400c4873ec76520dcb4c921b0"
     },
     {
       "path": "entities/city/b3i3-sa-jamshedpur/index.html",
-      "bytes": 9983,
-      "sha256": "eea3de46f0ac31812d008ddb0f353e2cc4d6f56ca488135d42ffc898492561ee"
+      "bytes": 12607,
+      "sha256": "189d7e0a760a3781036f9f81c0feb5a36f6490e5eae5617049adc5cf8c5952d5"
     },
     {
       "path": "entities/city/b3i3-sea-medan/index.html",
-      "bytes": 13074,
-      "sha256": "d2650781a48c464e06b237d3b474ef14557eceb6567f307d1cccf41635a01f9c"
+      "bytes": 15698,
+      "sha256": "f58d307a68304759345a48dbdd12acbc4c7baecf74985d723894da5fac1e131e"
     },
     {
       "path": "entities/city/b4i1-sac-jamshedpur/index.html",
-      "bytes": 10118,
-      "sha256": "83ff639c8c4b4d3e251f6a2b5ba756659611aee737d8a4d08381b1d52b41ad7b"
+      "bytes": 12742,
+      "sha256": "732b8aba51b2e45b3eed6a047240b166aaceb137d2a848053453e4ad34a23663"
     },
     {
       "path": "entities/city/b6-moscow/index.html",
-      "bytes": 10202,
-      "sha256": "c497b2e92a085f1434b333f23ad38661a52b836d573760d12cfe680b2e182253"
+      "bytes": 12826,
+      "sha256": "916e7c7290dc17e05d477fc0d0a8503d85449163edb7cc0f81cc608b52ee32d7"
     },
     {
       "path": "entities/city/b6-odessa/index.html",
-      "bytes": 10170,
-      "sha256": "b7102c141d3eebe52f26343d18aa225c836ad1306279431e30f7615f897cad4e"
+      "bytes": 12794,
+      "sha256": "97b366210161060d722b1c44900e1b6b3df41e8903dfd666a4ffa1eec1d792d0"
     },
     {
       "path": "entities/city/cleveland/index.html",
-      "bytes": 9392,
-      "sha256": "76b96cdf839433fa4cd10d7d01ada7ef5dfa3b154b410a7954e45ea0856a911a"
+      "bytes": 12016,
+      "sha256": "25868b01ae887d8c95c413c1b2becec19497a84b487f3f8563084d2f99862017"
     },
     {
       "path": "entities/city/istanbul/index.html",
-      "bytes": 9869,
-      "sha256": "e2bebde1479b3c09ba1525d2cea97609e0956ae68726a2cf69b3b085e0f8241f"
+      "bytes": 12493,
+      "sha256": "691f52093a18da53f38ceb81698a4740ecc06c92bf7ab3a978030fb8d1953f1d"
     },
     {
       "path": "entities/city/izmir/index.html",
-      "bytes": 10060,
-      "sha256": "da127f8900a40811f701dbd22b9acdc80748a51b795ee462d9494af109abdfc6"
+      "bytes": 12684,
+      "sha256": "b037a1a9ebfc09f65e75298b1033e50a87be47a281305d40d10c390d2da35e6b"
     },
     {
       "path": "entities/city/jamshedpur/index.html",
-      "bytes": 9820,
-      "sha256": "c51f612c9420699528288b791baf0f81b7b08651d73a3a9a9527b9d6c65ef18d"
+      "bytes": 12444,
+      "sha256": "be42b8d11043dfbe325a7ba432e388071bf5200f92c84d5c4fa4fbe4aba868ad"
     },
     {
       "path": "entities/city/meiji-nagano/index.html",
-      "bytes": 9804,
-      "sha256": "392edf808ccdc3f199374a8f82fdd32ccc887d1b9309eaafe32800c23fdc9ec9"
+      "bytes": 12428,
+      "sha256": "b5d4d64d20751dd38e96b401d259ecbf8ef0b9aacdaebb20fa2796640c84dff5"
     },
     {
       "path": "entities/city/rong-shanghai/index.html",
-      "bytes": 11444,
-      "sha256": "14a2be3126e7f485ca8f3b7a61711fab754421a2b2558d7f9c7aa359be081d49"
+      "bytes": 14068,
+      "sha256": "51b6cbbbb835e7e6f1dca565413b5915c74be797b710584d9653e0e47146cdd8"
     },
     {
       "path": "entities/city/rong-wuxi/index.html",
-      "bytes": 11364,
-      "sha256": "9e24483a5a51bbff09e001215c5bf5ca2e16f3a11726cc7a18bbd8d05528cb95"
+      "bytes": 13988,
+      "sha256": "df00d94cbda879b206d6f535072127feabf3d415fc55cf55749045e9105d63f0"
     },
     {
       "path": "entities/city/salonika/index.html",
-      "bytes": 11702,
-      "sha256": "214452e2e8f070380e8515c34f78397b92f399e98faf4388a29ad78fbc1be8ee"
+      "bytes": 14326,
+      "sha256": "f05958a8d76ebe1e391eeeacbaa56799be21d87e4d215709f2188ec21c9a58ab"
     },
     {
       "path": "entities/city/yokohama-port/index.html",
-      "bytes": 9952,
-      "sha256": "d58bbcdbe60c6753c8cb3c7370b0dfc63b079338a16a3a6a83fbdaeb3d4b3b0b"
+      "bytes": 12576,
+      "sha256": "e91b3bdc1e12d9d88eb07a4bd336bd66f772ccc04c1bf8be46b870d5a17e554e"
     },
     {
       "path": "entities/commodity/b2-ind-coal/index.html",
-      "bytes": 12720,
-      "sha256": "8ee7de0284cbdbe301027314e93b03a538cad72256c99f88a6330c3ae6574219"
+      "bytes": 15344,
+      "sha256": "42735340ebeb116b51640bab7208a78d14785c8769bb1b8d9751c47384eb05e9"
     },
     {
       "path": "entities/commodity/b2-ind-iron-ore/index.html",
-      "bytes": 12727,
-      "sha256": "d6da7f363ce9862481cda6e6f862efc812144bf568e0893ce097f4fdd98bac87"
+      "bytes": 15351,
+      "sha256": "2b08a12719764beaf3062ad81eea0799700178d52c4976244d6c890769a03da6"
     },
     {
       "path": "entities/commodity/b2-ind-pig-iron/index.html",
-      "bytes": 11275,
-      "sha256": "9969f375e02ede561f45d44b5086e9bfcd0ccaaacc3ead0957d61527a602fa22"
+      "bytes": 13899,
+      "sha256": "4e9201e5c6cd1ee584d6cca426022cfb20fdd0e35fce2779f20bd62cfb3ab2f9"
     },
     {
       "path": "entities/commodity/b2-ind-steel-rails/index.html",
-      "bytes": 12809,
-      "sha256": "4b4ca99757f18699c7b29d43410aa09f38bbee7970d9175df4a5a51aba3fefed"
+      "bytes": 15433,
+      "sha256": "21850b1780c6b0b3e96671895306cfebbb0d7af7d447e978c94da8311d6822fe"
     },
     {
       "path": "entities/commodity/b2-ind2-typewriter/index.html",
-      "bytes": 9964,
-      "sha256": "4552fcfdc5ed612b85a7668553d9beaabb33b416e931d80235bd25e269cd2d28"
+      "bytes": 12588,
+      "sha256": "aefc1a4fb407a6c2f1803b76e8413827f1c3535120118803d9df5164278a0532"
     },
     {
       "path": "entities/commodity/b3-ind-can-canned-food/index.html",
-      "bytes": 10000,
-      "sha256": "05953d4961f7bfb5a50f3e4113edecd5344ed3ad71c178b6c4fbfee3387398df"
+      "bytes": 12624,
+      "sha256": "95698abfc33d01a5480f97efccaa821f08c49ef19ab7d9c9b2d3e1b7409dd026"
     },
     {
       "path": "entities/commodity/b3-ind-can-tin-can/index.html",
-      "bytes": 9979,
-      "sha256": "215fdf26d712300085ef39af084be395885be3fb0b8cb4dbd76adb07af2365bc"
+      "bytes": 12603,
+      "sha256": "1de3d2cce35821520f2edd3f50640282b2215bc5aaeecd16a1ce28e1721164ff"
     },
     {
       "path": "entities/commodity/b3-ind-gs-gold/index.html",
-      "bytes": 9896,
-      "sha256": "0ccd2a31e766550ac8b60b7de61ae0149ce4146fafccf2d39db3c6a5657a816b"
+      "bytes": 12520,
+      "sha256": "2cf8ab09d9f3cde42a42f6cb8090af8f03553b67c08bd09175c4a686af4ed865"
     },
     {
       "path": "entities/commodity/b3-ind-gs-sterling/index.html",
-      "bytes": 9900,
-      "sha256": "762c12cbdfd5c8a8fd6c41991d0c67ff13a7f93686a2b5a4f93ce055364e7dd7"
+      "bytes": 12524,
+      "sha256": "23f93325d959c31fd768c68ebfda5c571be0e223b7109d508425b90da6a0648e"
     },
     {
       "path": "entities/commodity/b3-ind-wool-merino/index.html",
-      "bytes": 9967,
-      "sha256": "538b48c932189b0e1cc53fb9f332f30b0f41db6ecfa99891c882d1ef9ffa4d1a"
+      "bytes": 12591,
+      "sha256": "bd8d68007fc8b4673f195a9e523e810e9e27d9cd96d559ae17eabcea974c6893"
     },
     {
       "path": "entities/commodity/b3i3-sa-steel/index.html",
-      "bytes": 9884,
-      "sha256": "ee77b29eb69d0b4a133dfc2775bc57fa895d632992d33ddbc9ca9909106ca767"
+      "bytes": 12508,
+      "sha256": "c03416d6da919088d32d499d73d0fefb309cae439657ac1036d9094f834da57e"
     },
     {
       "path": "entities/commodity/b3i3-sea-gulden/index.html",
-      "bytes": 10055,
-      "sha256": "51865def3f7ecdd325be9753b2c3445deaacd8d5c6a878e975bba8dbee1929e4"
+      "bytes": 12679,
+      "sha256": "a8e90f8b198f0ecef4f11d3c05a480baf6145ed764c037451261be5f1eb3f43f"
     },
     {
       "path": "entities/commodity/b3i3-sea-straits-dollar/index.html",
-      "bytes": 14975,
-      "sha256": "beb6f6acc04f4dd021bdf2225a557361deef888ab9c7b55bb1ab0d8e953a181e"
+      "bytes": 17599,
+      "sha256": "04a558f747df024eac440d8d8a5136e3c2ea46c57421c24bda286edfca2ccb59"
     },
     {
       "path": "entities/commodity/b3i3-sea-tobacco/index.html",
-      "bytes": 13234,
-      "sha256": "36007df596f51a637f7209198ed4d3256ae2634f05ebc0bdaef27ed7b029744f"
+      "bytes": 15858,
+      "sha256": "0fd47e608c44f2f769f588628a69ea330b4ae00d97fbdc73c5dc841615e11b79"
     },
     {
       "path": "entities/commodity/b3i4-sea-deli-tobacco/index.html",
-      "bytes": 10363,
-      "sha256": "eab8ac70224c4ca9c5c010664f61c1d6bdfbfdd2dbf3b15407bb99aee9a324ff"
+      "bytes": 12987,
+      "sha256": "d4df4882052667f7761322a674d16c09f48025d6eeda1d5ea5416e029e05be94"
     },
     {
       "path": "entities/commodity/b4i1-sac-steel-rails/index.html",
-      "bytes": 9898,
-      "sha256": "d5cc12379a3c2ee245949695b8828808f0800cb5523232686a5eda86516bde78"
+      "bytes": 12522,
+      "sha256": "e8caa54347ebd1d95a7544fcfdb2744cf7752fea055af4be4b3e61df9ef0e040"
     },
     {
       "path": "entities/commodity/b4i1-sac-wrought-iron/index.html",
-      "bytes": 10062,
-      "sha256": "fc8cecd6a581dc740673087465c991e0b1a1c6567ab557403d7f58ed10f72f93"
+      "bytes": 12686,
+      "sha256": "fd7e45fbce154418f084c1ed33f56b0b450331282093ccf8c41e1fd9956f1e57"
     },
     {
       "path": "entities/commodity/b6-grain-export/index.html",
-      "bytes": 10327,
-      "sha256": "0fbbc294831e0e01d3077a24c7abdd516cf642cb01b1edc4828f348db9733e33"
+      "bytes": 12951,
+      "sha256": "36de5b32e1dc0ea3dfab68d1fcd237150cd0d88278c9f9bfbd4bb5c33cffa092"
     },
     {
       "path": "entities/commodity/egypt-cotton/index.html",
-      "bytes": 9826,
-      "sha256": "2c50342e8f237dd396727a3acb04229b931120a87a6296af428628d6f2047994"
+      "bytes": 12450,
+      "sha256": "65b052ff3bf09130069c2b6640239d7911edccde7e3ecc4d54162f2aa0090457"
     },
     {
       "path": "entities/commodity/ford-model-t/index.html",
-      "bytes": 9844,
-      "sha256": "52e5114a122bee49e4c6c7da2426f3b23887e16ec5f36ae0a181d1b4433e9292"
+      "bytes": 12468,
+      "sha256": "b7c712082f6c7add26863ea520eef4f120ad402e42050ae7416f5950a090c13f"
     },
     {
       "path": "entities/commodity/meiji-silk/index.html",
-      "bytes": 11330,
-      "sha256": "3a45deea5f6c8d8fee4b1fcc7f31719f20749fb284d287b034058669366706a5"
+      "bytes": 13954,
+      "sha256": "0c1ccf998074f7d97496d20ec55dcf153553960a638b60840882df1ce7897849"
     },
     {
       "path": "entities/commodity/ottoman-tobacco/index.html",
-      "bytes": 13530,
-      "sha256": "19f888ea96d191b831c92a49606754510b12b106382caac4aae3f0b9546c2c52"
+      "bytes": 16154,
+      "sha256": "124e548cc45fcd218a8f38ad9f08fe087a682a2695ba0e913edb398476a7b3cf"
     },
     {
       "path": "entities/commodity/petroleum/index.html",
-      "bytes": 9510,
-      "sha256": "18c5b0bca776a25221bdcffb5d26bca5d7805344db7fbd8b01ef08f4a022573b"
+      "bytes": 12134,
+      "sha256": "1dc5e4bcc295e8e714fc5dd93d37634e8ab002c4b1597dd834c5255d366c90d0"
     },
     {
       "path": "entities/company/american-tobacco-company/index.html",
-      "bytes": 10183,
-      "sha256": "50310e5be5eb4c0fd6a0311845988d8eb5f6ee42726e101a0d736edfcb926aa7"
+      "bytes": 12807,
+      "sha256": "6eb710b2a1200529182c34acef492c449ac4403fa4a3cffe2e83c96301b35c04"
     },
     {
       "path": "entities/company/b2-ind-bengal-nagpur-railway/index.html",
-      "bytes": 14442,
-      "sha256": "a67cff44bb7aa75db3249b435caeadd4a188e6c9fe91a60abf4fdb2843dc9f1c"
+      "bytes": 17066,
+      "sha256": "a34d7f0354834362c67212d028df69457b2e6ca8c9f597535797af3b4f73d7ba"
     },
     {
       "path": "entities/company/b2-ind-carnegie-steel/index.html",
-      "bytes": 9935,
-      "sha256": "a9674edaf6182bb1b9dc695f1cbdb5f87aee27110fa2f3a8ca8842b6416326f7"
+      "bytes": 12559,
+      "sha256": "b403418ac913445fddfdacb7dc1d992dbce7c372962922bcfac645a3c3b8b656"
     },
     {
       "path": "entities/company/b2-ind-east-indian-railway/index.html",
-      "bytes": 9960,
-      "sha256": "e2d98de60c26dd5f0c20dc7ff145d56714d02a7db8a4b193853ee8c8000a38d4"
+      "bytes": 12584,
+      "sha256": "d83b1853317d32bca784959862032d9525e07cdb36961c61b053e07a56b96e9a"
     },
     {
       "path": "entities/company/b2-ind-great-indian-peninsula-railway/index.html",
-      "bytes": 11478,
-      "sha256": "21cfff4c636e28a4132242974cffc2fc51f8c2246df920731065cffa5b737052"
+      "bytes": 14102,
+      "sha256": "e021febb4a1a5a28d5935cbe8b657d9c1ccc095b32044d809574859f762e0a47"
     },
     {
       "path": "entities/company/b2-ind-homestead-works/index.html",
-      "bytes": 9943,
-      "sha256": "9e6306421368a00c8d37a0c9be485edc2a56cd79f45e2f2868f5f48998360d67"
+      "bytes": 12567,
+      "sha256": "43c0a2426cfd05dcc7dce3c2aef5a756344a7d88a1ffe48899717b648aebf53d"
     },
     {
       "path": "entities/company/b2-ind-pinkerton-agency/index.html",
-      "bytes": 9920,
-      "sha256": "ab5a281aeeddd533fb89d37635878453ae17e4e56930b7479785adb10fb05077"
+      "bytes": 12544,
+      "sha256": "711ed41b6a124681130da18f3fcf6fb0a5d62135f2b071629eda95d36547a529"
     },
     {
       "path": "entities/company/b2-ind-tata-iron-steel/index.html",
-      "bytes": 14402,
-      "sha256": "c7f4dc472813a5771938b40095f2a1f2a1da15e14017a1c66d526ab303cada22"
+      "bytes": 17026,
+      "sha256": "86918d7eefec1f19845ce9a67d6a51d8d4df8f0b0c5cb0269fc0417b47bf6610"
     },
     {
       "path": "entities/company/b2-ind2-fuxin-flour/index.html",
-      "bytes": 9903,
-      "sha256": "3bc619c0c038137079de24becb370b0569431b131b44aa7d35d40bddf63282a5"
+      "bytes": 12527,
+      "sha256": "9c64ae82d2f7e2bbf08fd6ca50f01c4bc4ede91f19cd9a0d62b718482076d1e6"
     },
     {
       "path": "entities/company/b2-ind2-guangsheng-bank/index.html",
-      "bytes": 10009,
-      "sha256": "5e696c97ec3199f0605a9e3f9edee6bae379c8f1d80b22e86562fa6810d817b4"
+      "bytes": 12633,
+      "sha256": "25242272dc2b90ca023467d52b0da322f45e776b40eb48785a5ae1a02d760c49"
     },
     {
       "path": "entities/company/b2-ind2-maoxin-flour/index.html",
-      "bytes": 9832,
-      "sha256": "973066af84012f36f99d63b216bfd3085c2b3d4b9dc68eaf7558ab79c089b49c"
+      "bytes": 12456,
+      "sha256": "799633de0473defaf81b6664a72cdebb25476b6593165acd532d546a372b6413"
     },
     {
       "path": "entities/company/b2-ind2-remington/index.html",
-      "bytes": 9996,
-      "sha256": "6c8f91b40daf57d52392b737c42174809ba4d4aa02b6d0ffa53077da9b88ada3"
+      "bytes": 12620,
+      "sha256": "7debcba975e1ff24816b32f7507ddeae6e9acd135980edd19e3e0c6cb8b5391e"
     },
     {
       "path": "entities/company/b2-ind2-shenxin-mills/index.html",
-      "bytes": 10003,
-      "sha256": "2510a1a87b4ec46a44474fa9e6886c825ded3dd5bddfbaabbdea978eda35a907"
+      "bytes": 12627,
+      "sha256": "6ea4781cba031255a3444d11f5eda14d129d5f1fcd6c38bc052b9871a68b311c"
     },
     {
       "path": "entities/company/b2-ind2-suez-company/index.html",
-      "bytes": 9977,
-      "sha256": "fb2b2bb5f43ae9d688a353d7df639531583072cec4275b8dcc53d4351abd1703"
+      "bytes": 12601,
+      "sha256": "129d5ff32a7ea67831a4e9d4867501a6c62ac5d1b56d716a0efd2cf58a4642a5"
     },
     {
       "path": "entities/company/b3-ind-wool-aaco/index.html",
-      "bytes": 10052,
-      "sha256": "9f0f572c23733780bd9ab84c64f51f0f98dfe7c4ecc312265566152e1e149629"
+      "bytes": 12676,
+      "sha256": "9a7e8e41ee4581cb089331b32f1f93167e09b0903d3d47cc906a1e7c28c49ec7"
     },
     {
       "path": "entities/company/b3i3-sa-tisco/index.html",
-      "bytes": 10146,
-      "sha256": "391b94025908da6ad89f2b83b797a75f1b9e141cba8ae1d86f1ae3588ffb1d69"
+      "bytes": 12770,
+      "sha256": "a700644b902f1e18f1e24a6ef219647ea8f0feab117a4c274c784a8701244434"
     },
     {
       "path": "entities/company/b3i3-sea-deli-bank/index.html",
-      "bytes": 10075,
-      "sha256": "f0b0372f87470f258bede45172064d328fee41fb2aa6e822a3d94e354517c5a2"
+      "bytes": 12699,
+      "sha256": "631a2bd6d637b41dd53f4da97775456cbab2560d32fde73ac662c27c8ba33c96"
     },
     {
       "path": "entities/company/b3i3-sea-deli-maatschappij/index.html",
-      "bytes": 13345,
-      "sha256": "5cf7901a15f1d2a06a8485ac554e5483c22cc28868880a07faf57e9d67780d66"
+      "bytes": 15969,
+      "sha256": "3fd95886e6921f882ee111cf98633c8c3c0d0fc8def263ee1ecff3a8df7ee321"
     },
     {
       "path": "entities/company/b3i4-sea-deli-maatschappij/index.html",
-      "bytes": 10451,
-      "sha256": "6464f3a5208f0d626ad446f3f32e7f1ff2e583e4c70dfffbafd62f75aa94ef90"
+      "bytes": 13075,
+      "sha256": "73a0b558bbd918b9747018b808c7335b222f952382ef0748eee2d526768bb028"
     },
     {
       "path": "entities/company/b4-ind-tata-sons/index.html",
-      "bytes": 10249,
-      "sha256": "d6de2b676dbb82f362bf76f9434b437f1607edf312234c7ea95416f6f6e31dde"
+      "bytes": 12873,
+      "sha256": "2a8be462f83dbda9d29636451f29cb47383fd14c8da7dcde276d805f72f066dc"
     },
     {
       "path": "entities/company/b4i1-sac-bengal-nagpur-railway/index.html",
-      "bytes": 10130,
-      "sha256": "87f4c898d2414691e54190e4de2565b6c0dcebb4db07bed11bc426dbbcc7a173"
+      "bytes": 12754,
+      "sha256": "5bafcd3cea3d2016d4739c3a405708d1ec44b1576920adea7c26daa137810186"
     },
     {
       "path": "entities/company/b4i1-sac-tata-steel/index.html",
-      "bytes": 10084,
-      "sha256": "410baecb863ef69390f791d9fcd4bbefc1bde3bf1f1131d4e1f45e00b9018325"
+      "bytes": 12708,
+      "sha256": "de8952bf386a4a4c8c0019aaa88a20f7970cdace9e8bbb45f5331c36cfb241c2"
     },
     {
       "path": "entities/company/b4i1-sac-tisco/index.html",
-      "bytes": 10065,
-      "sha256": "9d3950ba2ae4c62c71ebe51eb49fa96bb87bfc6edc8eaa8bd12768fd6dd2a02a"
+      "bytes": 12689,
+      "sha256": "746f7d0f00ca9875af1cd0a44547b0d5070949a7ad9c6743b3b7992063ac8e67"
     },
     {
       "path": "entities/company/b6-russian-railways/index.html",
-      "bytes": 10435,
-      "sha256": "f4bcaadca06fb0594367d8cb7d3515ee0057a49ca1de0937ce3495a5f2861e29"
+      "bytes": 13059,
+      "sha256": "74c544d93c853485e0d58ee03722784617d223bdc3372c3c2e5fc2605bf3c9db"
     },
     {
       "path": "entities/company/carnegie-steel/index.html",
-      "bytes": 9883,
-      "sha256": "f12afbd25e4e759b349e2ef9c78421dd98a6645268275bb954519ae914d17abf"
+      "bytes": 12507,
+      "sha256": "eb05dc40449637f047a3facd768550af988454cd7d105be354e6779002a817c3"
     },
     {
       "path": "entities/company/fuxin-flour/index.html",
-      "bytes": 9894,
-      "sha256": "97681790df14432f34a6c3168156ed326fa75def7e4d10ecf879ae81009ab997"
+      "bytes": 12518,
+      "sha256": "b37f7f62d77c0e9d729b6e6c4bb4346a991f22ecd439c910b88d4a0f7e931985"
     },
     {
       "path": "entities/company/great-western-railway/index.html",
-      "bytes": 9620,
-      "sha256": "649966e9fd031adaf4f2b5d1c9974609096f96fb8454a87a036727422b0179ea"
+      "bytes": 12244,
+      "sha256": "9411bd5ca6f1be794ffcebbba1eb9808a2667f91b42996b8ef8941957c278ae9"
     },
     {
       "path": "entities/company/maoxin-flour/index.html",
-      "bytes": 11436,
-      "sha256": "4cac0ca2b6ab0c64cd1ef37c90ae59c211938055b4f2bb49bfad71c3615a1033"
+      "bytes": 14060,
+      "sha256": "d740da35c2af1bf5c4f4b7885202ff01170e43efd9836f2de6f0fe2177b4fff3"
     },
     {
       "path": "entities/company/mitsubishi-shipping/index.html",
-      "bytes": 10166,
-      "sha256": "ea5672623ce7161c8df493922e8a98cd46aaaca96ded7f180880c388d6df1848"
+      "bytes": 12790,
+      "sha256": "0e7e1690f75219d2c848822e0bd7c264f161cecdcf5d4834d44a3e68cf301b97"
     },
     {
       "path": "entities/company/osaka-spinning/index.html",
-      "bytes": 11430,
-      "sha256": "fcd402a8b2b18042cc5017c6bfc9729c3a248e47e76d9000297b56be746dfd85"
+      "bytes": 14054,
+      "sha256": "776bf6a70e741a3b97ac00d13769900ddbd459cc5d2685046dc1e9afe7944aaf"
     },
     {
       "path": "entities/company/shenxin-textiles/index.html",
-      "bytes": 11548,
-      "sha256": "7d9f64bcc8cc04ec27700979c91b10ea71dcda3b9d2205c5ed34c39b9cf8e453"
+      "bytes": 14172,
+      "sha256": "d8289f9951ea608afe45cd9b01f594e7107124dece6b1e0d3ed361f6dd47ab23"
     },
     {
       "path": "entities/company/southern-improvement/index.html",
-      "bytes": 9558,
-      "sha256": "4bfa13fe5cdd157180d677f34f17aa8d9653725a9da33aec648b2390aaba1ad2"
+      "bytes": 12182,
+      "sha256": "fdadf618d0862e7af44e82bb78f2ddd7fea3fe8b6a74d585f335c6e80fa2d019"
     },
     {
       "path": "entities/company/standard-oil/index.html",
-      "bytes": 11242,
-      "sha256": "02704050b67096e934ea3351b0cac7c6b129dc8bc250e6fc22837565638cb84d"
+      "bytes": 13866,
+      "sha256": "f378268593a3a440e93492232bfea05716bd7f89413488f0d9b1781ad92e8a34"
     },
     {
       "path": "entities/company/tata-group/index.html",
-      "bytes": 9785,
-      "sha256": "94d16186cdf7833dcccfda15f738f729f194167a2ae55ca14f80012f2d50f68f"
+      "bytes": 12409,
+      "sha256": "b24a03f5601b4a21e1bc19fd6ce0e7632d8f3b668a65eea88ec7de7c4132b93d"
     },
     {
       "path": "entities/company/tata-iron-steel/index.html",
-      "bytes": 11383,
-      "sha256": "5093bd5707a68e2c9b6110b809f268a386f4e35aaf628ac9f741e95dd5d2075b"
+      "bytes": 14007,
+      "sha256": "e12285b0b77adfc2075b3c5ecfea08258c8d8dc0aac4ef896c8356a338c41964"
     },
     {
       "path": "entities/company/tomioka-silk-mill/index.html",
-      "bytes": 11403,
-      "sha256": "ff9aed6c854424585c432f44698e0da261ae44b92762c7443e1367051e73de9d"
+      "bytes": 14027,
+      "sha256": "d4a292da92ee19bf8d8cd70dc2925abfd46db0992b1398e7b6479f6185ed6dbe"
     },
     {
       "path": "entities/company/western-union/index.html",
-      "bytes": 9549,
-      "sha256": "87d773e8d54f6ba8c80032a96f08158c08a3bcec33b6badf7a0142eba15b601d"
+      "bytes": 12173,
+      "sha256": "df79543e747d0193e5d3701c469eac1c0834995d333bbd8c0b884bd893d8bcdf"
     },
     {
       "path": "entities/country/b3-ind-can-us/index.html",
-      "bytes": 9824,
-      "sha256": "2002ff4faaedc01b1c1c3a60e63f6303db72ee5f1c591205b68912984fb92856"
+      "bytes": 12448,
+      "sha256": "fc6e03388c971f5fbba5ba6f31de255b76127f8a6cca88e2b39a81b75ad8a93a"
     },
     {
       "path": "entities/country/b3-ind-wool-nsw/index.html",
-      "bytes": 10010,
-      "sha256": "b71105bd830678fb3dfe71ae18fe864c307c550adacdab6aa7c6c00d35a334c9"
+      "bytes": 12634,
+      "sha256": "36a577a0a72a75e04e4b7e9115d5cc41476403da1da500c4737099103567567b"
     },
     {
       "path": "entities/country/b6-russian-empire/index.html",
-      "bytes": 10338,
-      "sha256": "4026368cbb81684ffe651d0ac32b1c631be5a6e9f1e818f962586ec352b9de97"
+      "bytes": 12962,
+      "sha256": "85a2da890461296b9af9975abadfab2a371cc547d12bc5d13ea48d1fb6905f13"
     },
     {
       "path": "entities/country/ottoman-empire/index.html",
-      "bytes": 13344,
-      "sha256": "8803ac7c7a9c9990c3aad16fb58b37a772695ef56304be699eddd4dc8cedf92b"
+      "bytes": 15968,
+      "sha256": "bae70685bd2ea67f2263fcc67f77a78b04f3a1150bcbaa5ff569475324579370"
     },
     {
       "path": "entities/country/pennsylvania-oil/index.html",
-      "bytes": 9491,
-      "sha256": "28818ac45009ffbf05e6a5e16180457464dedfa15802329f6885d4117b57976d"
+      "bytes": 12115,
+      "sha256": "6bc72b64b685282f936615b3f38357d7e0754557d2ffc3f9d2568b00549f122a"
     },
     {
       "path": "entities/crisis/b2-ind-homestead-strike/index.html",
-      "bytes": 10037,
-      "sha256": "cbea903f2ee3ecf4d268b76ea3668dc6e9126bbd19d6d52d576a6ef0a27f2da5"
+      "bytes": 12661,
+      "sha256": "77e7a728a0f1d50a2e88aeba2d296e264108dd06b6d64aefc5af4268c174a2cf"
     },
     {
       "path": "entities/crisis/homestead-strike/index.html",
-      "bytes": 9773,
-      "sha256": "9ce59bcf43face544d986da27f7d376bb5f7b0c51216e8acf13d37295d76330d"
+      "bytes": 12397,
+      "sha256": "7828cef0bba9e9a4a79103e0aad769c803f44000fe626a23c1e30fd99fabeb81"
     },
     {
       "path": "entities/crisis/rong-wartime-relocation/index.html",
-      "bytes": 10092,
-      "sha256": "c2a0b594c9fe3f81160e2e7042a53670a1e94409593dc073fb68909650882e34"
+      "bytes": 12716,
+      "sha256": "9178574840717cc5caf6b62cd48b892bb4ff6e66a0719d3f47b700b845c83edd"
     },
     {
       "path": "entities/crisis/standard-oil-case/index.html",
-      "bytes": 9629,
-      "sha256": "789658d385b5d8b882ecd1062bbdf1359c0b7da018d7ccd3c52395e0db684322"
+      "bytes": 12253,
+      "sha256": "a0bb78e76d589ee0320ff746b527d34a1a0c862351b7e35b12040ec7f9bb68c5"
     },
     {
       "path": "entities/family/b2-ind2-rong-family/index.html",
-      "bytes": 9799,
-      "sha256": "01c76608d37c360137a65f89d1195e375386b70d6435f9cdc60ac223b63db13a"
+      "bytes": 12423,
+      "sha256": "f63ffc180885e61449a4cd8fd73ccb95425628615973b0c2f32329882834dae5"
     },
     {
       "path": "entities/family/rong-family/index.html",
-      "bytes": 11328,
-      "sha256": "f4744d0d8ddc48d02a337beb48be5f0b2c6c34e7bcc13b37d473047a6428f0a0"
+      "bytes": 13952,
+      "sha256": "2cebdff1c32acf424aa8821fc02c40d449f9d230fca7a600534513a6904ac40d"
     },
     {
       "path": "entities/index.html",
-      "bytes": 53928,
-      "sha256": "777b49af2626c04ebdbde9b2beced316c902b79e8d17b1d418a88bd5acb47d2f"
+      "bytes": 56552,
+      "sha256": "3e0b2bec3995432578e148829f97e00b2422f693dd63045401b649a9e5ec1539"
     },
     {
       "path": "entities/institution/amalgamated-association/index.html",
-      "bytes": 11496,
-      "sha256": "3dc27b91082c9338c5c6607555e57d8955b587ec9792eb33e5e6861b489b48d6"
+      "bytes": 14120,
+      "sha256": "4913dd3fc4754b6bd157caba150a27d24ec531fc358608572d645e3d2b5518c3"
     },
     {
       "path": "entities/institution/b2-ind-amalgamated-association/index.html",
-      "bytes": 10026,
-      "sha256": "a4e5372407f577c73987063b8b4a3bacd05b56ac098c20c73bfd40533d604c3a"
+      "bytes": 12650,
+      "sha256": "ce4fc378367d79f2818dcf2ead9afe3adb478467d12db02ad1567567ab0e725b"
     },
     {
       "path": "entities/institution/b2-ind-indian-railways/index.html",
-      "bytes": 14424,
-      "sha256": "42d32196c0b9d83948e9c993c1cd0f2d5341904ea9382128a33699d584a5411f"
+      "bytes": 17048,
+      "sha256": "bc51185ad56947602db7afc3f6bb65250293d4abe9038347c05ad3bdcf56e1e1"
     },
     {
       "path": "entities/institution/b2-ind-pennsylvania-national-guard/index.html",
-      "bytes": 10008,
-      "sha256": "ae01681c48bbad689b1a1d0ba933128780d24c5117c4af9038daa850a397031f"
+      "bytes": 12632,
+      "sha256": "79a29121c6ca02cfcf1887bfde3eab380fca543d8e19d4748042d54951af995d"
     },
     {
       "path": "entities/institution/b2-ind-railway-board/index.html",
-      "bytes": 12981,
-      "sha256": "b88cb50f24b6f4f6796c77e47747ae767f9bf540b640f101927da26380b6fb0e"
+      "bytes": 15605,
+      "sha256": "efe582f9314422c5a10637fcaa998e8e4c012953e5b6e740eab3531f0d3d51d2"
     },
     {
       "path": "entities/institution/b2-ind2-constantinople-convention/index.html",
-      "bytes": 10149,
-      "sha256": "585ee9eba1bd9ab77300d6c3a9b04c14a7b2354ad2a11fe5af02683d54201f1d"
+      "bytes": 12773,
+      "sha256": "a2cf77ef7a1e19f2659ebb192fa565a4cc20c65fc5d43485686329eafaeb3b97"
     },
     {
       "path": "entities/institution/b2-ind2-french-office-clerks/index.html",
-      "bytes": 10184,
-      "sha256": "7c7724e8e08d1fd203c2546918335f91d6a9a82146d6320b448bb2f019777f16"
+      "bytes": 12808,
+      "sha256": "b5442f46c06d96e4320c078de094885ab42e0511d0c968570fd4f107d51a3779"
     },
     {
       "path": "entities/institution/b2-ind2-post-office-women-clerks/index.html",
-      "bytes": 10074,
-      "sha256": "59f31af4ad36e583a04afb64d0dba5157ddd5f6d700db147692740c263ae1a1d"
+      "bytes": 12698,
+      "sha256": "7b240744d9e2cf8822783070b6c43a4f886a8e885e0e20e4a9d10cdbfce7ec4d"
     },
     {
       "path": "entities/institution/b2-ind2-rong-mill-labour/index.html",
-      "bytes": 10059,
-      "sha256": "1ab43040026f35da149b9523975eb7cb526e18c5d705589527eec31e1181dd1a"
+      "bytes": 12683,
+      "sha256": "0f3f87b90f63beae457b6728ee60eae8fc01173134dc6d16f67d2b7e38e46714"
     },
     {
       "path": "entities/institution/b2-ind2-rong-wartime-foreign-name/index.html",
-      "bytes": 10119,
-      "sha256": "a7ad087d0279ef4ad3c31f1598f3d8b0ff58108412ad988133d9f44455845f73"
+      "bytes": 12743,
+      "sha256": "60a25bba2742b517b84ff17371253e1fb416ed291851028154f5ac290e70b2a3"
     },
     {
       "path": "entities/institution/b2-ind2-us-office-segmentation/index.html",
-      "bytes": 10113,
-      "sha256": "be398e1e8c64ad37de3bfd4a529d0f0e4d0f12959a128550aab6b4231fb58f54"
+      "bytes": 12737,
+      "sha256": "07b816f12936d5f937d3951e0ed5ccbe7d18ba59aff8185a7b8bd9f1aaceccd9"
     },
     {
       "path": "entities/institution/b3-ind-can-bureau-chemistry/index.html",
-      "bytes": 10002,
-      "sha256": "c526b623b3e706ba8d5701520318b4c4bdccffbc158dddb5484302e2135b4525"
+      "bytes": 12626,
+      "sha256": "05ad4e6cab55a44aa18750774ebee08843b1d08aee9c29a3c07b9596948edeab"
     },
     {
       "path": "entities/institution/b3-ind-can-canners/index.html",
-      "bytes": 10066,
-      "sha256": "bd8cbb7088a145224aff99771a6598031cdb65b5376aac91d49cbaafd6443765"
+      "bytes": 12690,
+      "sha256": "44ffde5c33aa7ff5251d986304184b5e558edfadac874dc043b59816e16504db"
     },
     {
       "path": "entities/institution/b3-ind-gs-bank-england/index.html",
-      "bytes": 9925,
-      "sha256": "586dc2669b1e203d61e70a1adf02bc8893aa5b87819a3a58e4938655e02c9ecf"
+      "bytes": 12549,
+      "sha256": "efb3931fc7b5dcaea083e2ae21fe6cab3b4a194d36957911656731c890dcc96d"
     },
     {
       "path": "entities/institution/b3-ind-gs-classical-standard/index.html",
-      "bytes": 10005,
-      "sha256": "711fcff00c4fb90658fdc440be0bbb17749ff140ee94ed7d16b3e231a5d90332"
+      "bytes": 12629,
+      "sha256": "5cfef4880cfa5f7255839db14ac975c458875dbf49b6636f6996520dcd529774"
     },
     {
       "path": "entities/institution/b3-ind-gs-us-treasury/index.html",
-      "bytes": 9909,
-      "sha256": "d614f94e0c1e316a3b9531dae57181f41a9c4713e4bdab8a0933d9c392c081c2"
+      "bytes": 12533,
+      "sha256": "33bb32c6912a10af50d91f34f63d93d3460b60602c814de78aa1cd5f546585ce"
     },
     {
       "path": "entities/institution/b3-ind-wool-london-market/index.html",
-      "bytes": 10220,
-      "sha256": "ae61bf864bf3610c3bab7c8916184645abacd2fd04e47f1c5162a1d0553787ea"
+      "bytes": 12844,
+      "sha256": "15febc06ee16ced860b0d2d449e6444d5dd31010801351ea4ce38924502e99e6"
     },
     {
       "path": "entities/institution/b3i3-sa-indian-railways/index.html",
-      "bytes": 10121,
-      "sha256": "e35511438ca78b31fe1ad5fd596456e074dfa2168943dba0cad08f015ea39d05"
+      "bytes": 12745,
+      "sha256": "e25aa09cc8620cb89ca51ca179f94694338c855770f872549341d2c1337a3f73"
     },
     {
       "path": "entities/institution/b3i3-sea-coolie-ordinance/index.html",
-      "bytes": 14980,
-      "sha256": "4194186cfe421c0d2d63904abf2aab4e79a31b432fbe29d0429262dc381abca1"
+      "bytes": 17604,
+      "sha256": "650a63de0f7fce9af53a387c1bcccd40616148fb61f6964293667248928089b0"
     },
     {
       "path": "entities/institution/b3i3-sea-java-bank/index.html",
-      "bytes": 10106,
-      "sha256": "6603c0a7ac06877d0cf27a8a11d3fcd7e94f9b0dc0f5346f606f4eec70a31017"
+      "bytes": 12730,
+      "sha256": "b19e44f15aac40091c0f1e1b46997849806c2b5ef96f537450f43cd9e56801a1"
     },
     {
       "path": "entities/institution/b3i3-sea-kedei/index.html",
-      "bytes": 10076,
-      "sha256": "766acce732178eefc8ea573427a9d09965fbebc0ab6a6ea0adbdab31152c4cea"
+      "bytes": 12700,
+      "sha256": "4e67a1a17466e8a20bc9f52d13121814bebc0ad7d74ea0d90a7402d39b293829"
     },
     {
       "path": "entities/institution/b3i4-sea-coolie-ordonnantie/index.html",
-      "bytes": 10615,
-      "sha256": "0c3a1bd45a45c88da711162b0be6e46e9dd3bb4e9d53c407d98b557c9b9865a4"
+      "bytes": 13239,
+      "sha256": "6fcf37971b750ce19fbc35ac503b903e4371c05ebd678d8552f3f5e6f22a4475"
     },
     {
       "path": "entities/institution/b3i4-sea-deli-research-institute/index.html",
-      "bytes": 10462,
-      "sha256": "f39ac78c8ef63dada6a60498b9b4924f79d4e19c0984697be0c758a2a56417a2"
+      "bytes": 13086,
+      "sha256": "bfbfcf55220611459dac0b98edaff8fdd912e585752f19087d4b0d4c7e8ecd60"
     },
     {
       "path": "entities/institution/b3i4-sea-dpv/index.html",
-      "bytes": 10259,
-      "sha256": "7ebe9b13afb8e05e8aa8678088c1ba40e66e8b14542bacb334bb1f344b22cdc7"
+      "bytes": 12883,
+      "sha256": "5016c4bc5cf69f426509a0ba79a085156d3ef0f80333da33c1bfd44c4f9ffb3b"
     },
     {
       "path": "entities/institution/b4-ind-indian-railways/index.html",
-      "bytes": 10293,
-      "sha256": "ab1f74356bc914e601eb58374c6fcf2689db503c0c502f70e77f64d7daff1dbe"
+      "bytes": 12917,
+      "sha256": "5a07cac85d603ead959f2e3fe555ac5ca5153e0a2d859ae1a26189b163bc7642"
     },
     {
       "path": "entities/institution/b4i1-sac-indian-railway-board/index.html",
-      "bytes": 10093,
-      "sha256": "3288d5e64d4db4419c41a3093f00ade22ebd8f20b494500e7a21637576bcc6af"
+      "bytes": 12717,
+      "sha256": "fc8fceb5319d717e3fd95b6c238aa07566dcdc75fbc86a25bfea48e6c0f7ac90"
     },
     {
       "path": "entities/institution/b4i1-sac-indian-tariff-board/index.html",
-      "bytes": 10153,
-      "sha256": "ffbf37c6edba78f21f8d6b875fc48d877bc1716f29751266b6d244185b36b469"
+      "bytes": 12777,
+      "sha256": "21c26f4c661b023d7f3255a3a96dd5458d8e304c7753321c824867bdd259332b"
     },
     {
       "path": "entities/institution/b6-peasants/index.html",
-      "bytes": 10238,
-      "sha256": "e6497ce61376c909a316566d95b0d6caf938eeb9f91d8a14e93ed9fe6e6b8d56"
+      "bytes": 12862,
+      "sha256": "68b6816d655e672e1d37ed7b1623a66654853cd4bfe9a711ea1a9cdb27f25a81"
     },
     {
       "path": "entities/institution/cibali-tobacco-factory/index.html",
-      "bytes": 13578,
-      "sha256": "7b7338215e7c424775abdbd61cf281e5565cac9a97073afc7898a3baf5392963"
+      "bytes": 16202,
+      "sha256": "77e68ebe67d08de6532dafc9ee893794299eac23945f2e3f59a106ef06bd00ba"
     },
     {
       "path": "entities/institution/cibali-tobacco-workers/index.html",
-      "bytes": 10273,
-      "sha256": "8bee2dfff7426f4fa94c89052ac30408d3555d5250d003c112951dc203104d21"
+      "bytes": 12897,
+      "sha256": "af498f47a5baab87a58fa6db3c2eb1b9cb78e14b2dfd07d9477a87070e7bef2f"
     },
     {
       "path": "entities/institution/electric-telegraph/index.html",
-      "bytes": 9567,
-      "sha256": "2b0c54984e76c7084c721010c4c41f5568552408710b5aa1a7868443a1659edf"
+      "bytes": 12191,
+      "sha256": "53b71daf94388177ab94676ee6d69c7dad0472210153f6cd29596ec46fad9f94"
     },
     {
       "path": "entities/institution/greenwich-observatory/index.html",
-      "bytes": 9660,
-      "sha256": "1707c1ba4a40416f0a28cf23a83afcb41f3c11a88cd1e2c1062225ddc7172017"
+      "bytes": 12284,
+      "sha256": "0a9b8d381ef082f0957d21f340a3c83a4eba1cc434ff4eb6383e6ae4c26d93dc"
     },
     {
       "path": "entities/institution/highland-park-plant/index.html",
-      "bytes": 9945,
-      "sha256": "48da3a3939a7771710229b824fa4da60524f26d7d21e4657e3fac26b3f4b2686"
+      "bytes": 12569,
+      "sha256": "bf3111f8312702e2876ddac082a89680b27f18657402912ac6ccb0729a586a10"
     },
     {
       "path": "entities/institution/international-labour-organization/index.html",
-      "bytes": 10108,
-      "sha256": "2fb8f7ff270277e28f5755da6cf4804cfc95a06863be86a8f8d4de4ba9fe2844"
+      "bytes": 12732,
+      "sha256": "39021ca19f2a583b57b444432b6de53c2e6286f3a6c830ae175024bb279b3397"
     },
     {
       "path": "entities/institution/meiji-factory-act/index.html",
-      "bytes": 9938,
-      "sha256": "5bdd1e71d30a0c124955f008a875d4d9b1fab789ebb48270c6b222ff3783f53c"
+      "bytes": 12562,
+      "sha256": "5d826d8bb36090d72f8a9cc8cf25286ca218df1608ffeee690ccce2a6991e4ad"
     },
     {
       "path": "entities/institution/meiji-female-instructors/index.html",
-      "bytes": 9986,
-      "sha256": "a8b142fe7c8b396ea49af5538ae551d969d3d268639abd94ff46803977ae02f8"
+      "bytes": 12610,
+      "sha256": "0058b1823d1720ed11192e920a142a1b41f4f7b4e4de0472e9b8e5febe8e60b9"
     },
     {
       "path": "entities/institution/meiji-government/index.html",
-      "bytes": 11424,
-      "sha256": "9f3c7c684b77fe7cc2cd9b19ee1cd483a7a26bf4ee2ea0b1bff3281bea37ce70"
+      "bytes": 14048,
+      "sha256": "2436662fffc04c2a0c00bc6c8cd793a89f5c192d7fdb77d9981d820f55322339"
     },
     {
       "path": "entities/institution/ottoman-bank/index.html",
-      "bytes": 11740,
-      "sha256": "59b06df9ea21c92b6fc49088d67726974b056c707fb8d4e8d8514ee88be7289f"
+      "bytes": 14364,
+      "sha256": "37ac7dc70efc8c9eb0157ddceb8b123dfd939a9513bb445ca62fd2022a9a775d"
     },
     {
       "path": "entities/institution/ottoman-public-debt-administration/index.html",
-      "bytes": 13705,
-      "sha256": "61d024018e240771c34a94b3b4565e0405dfa890c4fc190de8b94580db176bf1"
+      "bytes": 16329,
+      "sha256": "c9cfc93ef376434e0cadcf4fb50dd1ec35c7972adf5a18e82b10e630df9e54d6"
     },
     {
       "path": "entities/institution/railroad-industry/index.html",
-      "bytes": 9635,
-      "sha256": "920be10e0b75722783273471c65f85b3d5005bf3fb1d8731eb1bddb08fbe33e6"
+      "bytes": 12259,
+      "sha256": "debaf22ff3c143e0868447eecab33a77e0eedcad966dfe7309140f478e981392"
     },
     {
       "path": "entities/institution/regie-company/index.html",
-      "bytes": 13618,
-      "sha256": "e56ee12ebd50672c3320a7b2fcb159d72ae38e435e540e2804a878eb508c03d6"
+      "bytes": 16242,
+      "sha256": "335891d06ea4926d93446e35acf5415c13c8d4d06e4651f99afb25fddeedaf8e"
     },
     {
       "path": "entities/institution/rong-business-group/index.html",
-      "bytes": 10046,
-      "sha256": "fe94016a8a1f6f2bb01ab760eaf11262f2b7cb8dd0cd8e9ae49784413ecb1010"
+      "bytes": 12670,
+      "sha256": "36e2dcefa5e088826a940822044472cf1726c04240bdff4ac0c7040d1bc5f629"
     },
     {
       "path": "entities/institution/sherman-act/index.html",
-      "bytes": 9606,
-      "sha256": "c764126443cdcfb54d293d188c585cd1be3bda66fe59c086c43716b0e9f9a4cb"
+      "bytes": 12230,
+      "sha256": "2165d6f23160e52ca50b380a8f9fb67368922f586c360e5fb19491994929646b"
     },
     {
       "path": "entities/institution/standard-oil-trust/index.html",
-      "bytes": 9653,
-      "sha256": "aeb8e649f287d6a949718f017509234e0c46526a7f8f3096c112df46a72c00de"
+      "bytes": 12277,
+      "sha256": "1c7959cd1f0eb0b94276d0edc6b6917246aef50bb5355723eb9db32b5365d6f5"
     },
     {
       "path": "entities/institution/standard-time/index.html",
-      "bytes": 9593,
-      "sha256": "0466e3819ec4a30ed3e9275cfae806dcbdf4ee45a43a803c6feecee853571190"
+      "bytes": 12217,
+      "sha256": "1fec2b436d15b5780ed32c8a1a93714a342942455343e6deb0fcc16a71912b3f"
     },
     {
       "path": "entities/person/andrew-carnegie/index.html",
-      "bytes": 9790,
-      "sha256": "42072a5c7e90f94bd8550253e2d496d5fca2d3cc819edc1e0c3b40abcf89efc1"
+      "bytes": 12414,
+      "sha256": "6b8925ea6deabb18ffb48bbe670fc26efda90039761cf70dc9c25a60667a714f"
     },
     {
       "path": "entities/person/b2-ind-alexander-berkman/index.html",
-      "bytes": 9853,
-      "sha256": "ab16eb0f09facec9d01106bd29848216415a38ea86f99f8a079f34d52e110e66"
+      "bytes": 12477,
+      "sha256": "16761fcb6ccc75ff8eedbbc20eed10241e6c995bc182eba419b4f82c77955ae5"
     },
     {
       "path": "entities/person/b2-ind-andrew-carnegie/index.html",
-      "bytes": 9974,
-      "sha256": "823678bb00466d394fdd49c3fa0bd1226acfd61a1ecc1b27609783800ac43771"
+      "bytes": 12598,
+      "sha256": "8335664fc7d886be17b4f9f0dd46f01c04ed2688bf7abdb4c97b605d120290bf"
     },
     {
       "path": "entities/person/b2-ind-dorabji-tata/index.html",
-      "bytes": 11293,
-      "sha256": "72616fe92ae6e548087294e0dfb3ac9cedbcaa00ff5594541e6114402a927167"
+      "bytes": 13917,
+      "sha256": "4bb6ab23fc67267b39009080f717d3211d2ad419fda083b0e20d366a8c1068c2"
     },
     {
       "path": "entities/person/b2-ind-henry-frick/index.html",
-      "bytes": 9911,
-      "sha256": "81a908e8a48990800e37ad1ada91012587b73bbb824202e7d3ce697f2d9aa6e7"
+      "bytes": 12535,
+      "sha256": "d1de61177a5ddc71fc42e1be2ba457a58f7050a46072f093e080a5e4b4cdb8c7"
     },
     {
       "path": "entities/person/b2-ind-jamsetji-tata/index.html",
-      "bytes": 11452,
-      "sha256": "4f1fcfe35bcbb290abafd267d3f4d5f77c09e6a405e4f82f1505f0ab2ff35895"
+      "bytes": 14076,
+      "sha256": "6953a1c287356f7ba4f173441c1213d0b9d3a1deee8b7a90ed8e4d0eff032f24"
     },
     {
       "path": "entities/person/b2-ind2-lesseps/index.html",
-      "bytes": 9937,
-      "sha256": "7000da4a21586d07c52737b5e003335cb30f8f392741178f29a2c18c1392ea36"
+      "bytes": 12561,
+      "sha256": "709cb30cf4431e838a53b87152d4c20992d4966cdd3d456698f95b044e1a5806"
     },
     {
       "path": "entities/person/b2-ind2-rong-desheng/index.html",
-      "bytes": 9894,
-      "sha256": "0ca03a93ba0f54e1d0f5a9ab32b94bcfcc41522125bafc5dcae5544364e096fd"
+      "bytes": 12518,
+      "sha256": "73dbc3408f5c7e35d61f3c9f276bbc40cb84fb5af25fd2668a78e3cb1890b92c"
     },
     {
       "path": "entities/person/b2-ind2-rong-zongjing/index.html",
-      "bytes": 9890,
-      "sha256": "6897e6e6116b1aae0eba70fc4b4142c8dd027efbd31d679542cc688a33ae4679"
+      "bytes": 12514,
+      "sha256": "8f9ff91492327f571e0465d2e3002c2d20b10404eb6bcdbf5c3ccb593f505e05"
     },
     {
       "path": "entities/person/b3-ind-wool-macarthur/index.html",
-      "bytes": 10024,
-      "sha256": "06d14111f531e20d251ce694799824fd974fb0d42ed6fa6174b3ebf0c8fd7a1e"
+      "bytes": 12648,
+      "sha256": "89ecf10a81af0ab691a2285d0742b169af75324335c9792bc41cd3350e664603"
     },
     {
       "path": "entities/person/b4i1-sac-dorabji-tata/index.html",
-      "bytes": 10026,
-      "sha256": "477caa3960a9f289204eff57e29e1c9ad12809216f37238c5d817a48c742e1a8"
+      "bytes": 12650,
+      "sha256": "6b49b7c8634bb3c796bb6b673cb072f8d82da9e7cd23456390b2a9802a4097b2"
     },
     {
       "path": "entities/person/b4i1-sac-jamsetji-tata/index.html",
-      "bytes": 9999,
-      "sha256": "ee6c361d26e9340df0c6ca40589b27270158d6100e7f01ba0f4c403676ca11e6"
+      "bytes": 12623,
+      "sha256": "fbd94b81251a8992e901aea07fc722025adea132a306de5f2e84dac2f0093072"
     },
     {
       "path": "entities/person/b6-alexander-ii/index.html",
-      "bytes": 10175,
-      "sha256": "616b624691b17370ed4cd7f5d9e254eec920b7f3b24fd00e5fe0f5149b23cdc4"
+      "bytes": 12799,
+      "sha256": "a43a6f71868b805f05098fb0d0e97d2214ab6147ebd0ce910d511751044f9c3b"
     },
     {
       "path": "entities/person/charles-wheatstone/index.html",
-      "bytes": 9561,
-      "sha256": "3ee0e4132045fcfa434730d412b4d3f3102e2703a12e96e37e29bd6e8a46254d"
+      "bytes": 12185,
+      "sha256": "f558729b3b1033171fc5c5db1743206cb0827bd293b52b73c74b792feee5b9ee"
     },
     {
       "path": "entities/person/dorabji-tata/index.html",
-      "bytes": 11373,
-      "sha256": "a8e3cf888dd32fdca73488791b899b59772dd3a8b30130a44e4e2f58987ba937"
+      "bytes": 13997,
+      "sha256": "5c77a997e56698f6cfb1898bf4610a78e7b85d356ce4d73c5a53e2ed06a23b33"
     },
     {
       "path": "entities/person/eiichi-shibusawa/index.html",
-      "bytes": 9810,
-      "sha256": "ab36973b89e3d0624e27cdc8eb147bef8d246795afafc3ddcf8a28ef0c198e5f"
+      "bytes": 12434,
+      "sha256": "933c668f301265154dc62d7dd3a0b4990c4e64bc6a5b7d5aec28a857759931df"
     },
     {
       "path": "entities/person/henry-clay-frick/index.html",
-      "bytes": 9843,
-      "sha256": "dbe2a265338382505398ad0d90a593542d79279487974512ebe3db5a76f4a40d"
+      "bytes": 12467,
+      "sha256": "da3df72e39b3f1016564485a4ca1211f888d4f351514546bb52aa1bd1f7333fc"
     },
     {
       "path": "entities/person/henry-ford/index.html",
-      "bytes": 9729,
-      "sha256": "994fd57b09b26f7a226757496ab3bcf78bd2c0e299d00bc116ce9ee1a1c6494e"
+      "bytes": 12353,
+      "sha256": "eb12e29b3d525f1678afb7a9744581c4c7425e65f26a4c796619b4bd02c31444"
     },
     {
       "path": "entities/person/ida-tarbell/index.html",
-      "bytes": 11099,
-      "sha256": "5fb3865cad33eefc38dc77ccd30c788774622fbfdfedca8949d6ebb07676ad37"
+      "bytes": 13723,
+      "sha256": "1a98262975722ddc96f8ec5045b2b1f6d2cd73e4afe37bdee9c27a4640b7b7e4"
     },
     {
       "path": "entities/person/jamsetji-tata/index.html",
-      "bytes": 11408,
-      "sha256": "67b1ba1108e0e017004625fada9d57afa48c472531f90d205ade02674d070dcb"
+      "bytes": 14032,
+      "sha256": "70156735367bea2747412ac9205953e0eb53a492290fd635f080327853bd33cd"
     },
     {
       "path": "entities/person/john-d-rockefeller/index.html",
-      "bytes": 9905,
-      "sha256": "b2b677c662db8b72895520fee40c6df5b3f0feb6222b46ee43921edbdce30232"
+      "bytes": 12529,
+      "sha256": "331ce30094abea8365ac7c57f33e4de141c8ceeacbf677f4bb8f7e6b7ac229c5"
     },
     {
       "path": "entities/person/john-rockefeller/index.html",
-      "bytes": 9531,
-      "sha256": "7242d10ff013c16cef3cb004b7364a13d8030f5d59f14b05869ab3036d44399f"
+      "bytes": 12155,
+      "sha256": "e05a8d27ec7fde57c81b5462e4393aba03822f3bcf7f10f337f728722bf5f35b"
     },
     {
       "path": "entities/person/meiji-wada-eiko/index.html",
-      "bytes": 9898,
-      "sha256": "59178b7bc69eaeb891e2824c3be7df5e8d0e16a0054a44eab610e194f78c9588"
+      "bytes": 12522,
+      "sha256": "e33b4e7996866c81c4efd95fcf4ec908fb7aa9ec458c2e4965c4247211598ef5"
     },
     {
       "path": "entities/person/muhammad-ali/index.html",
-      "bytes": 9996,
-      "sha256": "7cbe8367cf346e60120a10c436fe741df9241fc253c69aef74976eeb23aef1a0"
+      "bytes": 12620,
+      "sha256": "4d427ad4c9f1e8c0275993a9a39c8c9c82129602e3b44374b62005e1d5e656ef"
     },
     {
       "path": "entities/person/paul-brunat/index.html",
-      "bytes": 9863,
-      "sha256": "bfafb0ac530b610ecea51d9b79361c374412e65e9f8368ab055c17fc3c1e13e5"
+      "bytes": 12487,
+      "sha256": "42b29ee56e0569bf82c0d82ae6fe71f7d486792181f6b7f0b8d05a57cbe65ee3"
     },
     {
       "path": "entities/person/rong-desheng/index.html",
-      "bytes": 9809,
-      "sha256": "88cb6ffb9f2ae57aa8dba117199e45b4517db6a159b13f7b13fa90bf346bc916"
+      "bytes": 12433,
+      "sha256": "b581f3b033a11be7ab9c6abb99d35d684f72d9c96855c96a76ce27f8f2960a12"
     },
     {
       "path": "entities/person/rong-zongjing/index.html",
-      "bytes": 9817,
-      "sha256": "2ea386a2719ea4640add3cc1f1492ec540358a40d50eca3dda5639294386520a"
+      "bytes": 12441,
+      "sha256": "268eeb6c48b90992e830edf1aceb4c43ae6c6fb05a91d9afabc90e5e6c3d1e7f"
     },
     {
       "path": "entities/person/sugiura-yojo/index.html",
-      "bytes": 10099,
-      "sha256": "e4c05aa19da43a4cac6d9d31caf4cb1ae2bf310ecb664cbec0eca7afe4a83974"
+      "bytes": 12723,
+      "sha256": "7313d3eb7b5a511be81ce71b187ffa93823d9cbab0fe3fb544f83aa8cc097c72"
     },
     {
       "path": "entities/person/william-cooke/index.html",
-      "bytes": 9515,
-      "sha256": "f954f08101e084da3d97ee508940deb33bd71d8bf11a14eae51eb2bb0743dc3d"
+      "bytes": 12139,
+      "sha256": "b68229c1591b81d269fc72dcb2cb5613ce6a3fe53cb950345c69ee542ab833fd"
     },
     {
       "path": "entities/trade-route/b2-ind-bombay-thane-line/index.html",
-      "bytes": 10011,
-      "sha256": "6d811868e64d3df28bac1147a310a98a49046b661abc719941a56cb699e6668a"
+      "bytes": 12635,
+      "sha256": "e3a4070467befccc7a96e34b01e289f09a0efd6f154136c82309275316cca0dd"
     },
     {
       "path": "entities/trade-route/b2-ind-monongahela-river/index.html",
-      "bytes": 9918,
-      "sha256": "6278930e68d197f526dd7e7a3cc108b6cc43276c0cd20d1b314b22ea2c36c371"
+      "bytes": 12542,
+      "sha256": "1b8706f40bd6d3d2456a9414160687d06567143c7d90ec6f6bbb83f04948d6af"
     },
     {
       "path": "entities/trade-route/b2-ind2-suez-canal-route/index.html",
-      "bytes": 10031,
-      "sha256": "deee6b3057164b412120521f3cef57132586fc279cb021acf9c5e2bafdebfd19"
+      "bytes": 12655,
+      "sha256": "58b238d923cea17bc7ba8e2fcbff02849cbd2c03dc8d54fb41311a5b9006974a"
     },
     {
       "path": "entities/trade-route/b2-ind2-wuxi-shanghai-network/index.html",
-      "bytes": 10090,
-      "sha256": "a290e83a72a8df79aa873a13d8054794994b9fbac655b2e5217b022d5634594b"
+      "bytes": 12714,
+      "sha256": "fda6f57a6e0ab9465ac9b200a8738326ee4767fa4b5ec15717973fcf83e865ea"
     },
     {
       "path": "entities/trade-route/b6-trans-siberian/index.html",
-      "bytes": 10372,
-      "sha256": "89130a74c5bc99989f7c7e1d8ef144182ea97d66e063b5506c27ee10475badd8"
+      "bytes": 12996,
+      "sha256": "5cc33542ac682a82551c5d08493034479a4aadcbe523c39593f3ea894c1a9eb7"
     },
     {
       "path": "entities/trade-route/cotton-route/index.html",
-      "bytes": 9917,
-      "sha256": "ac1a5ab233dc713416171becc3abe2482d4e2c4fff5aa0d6e29075a9d1984d7d"
+      "bytes": 12541,
+      "sha256": "eda6cc21949ac661909191488751af3165595aae45a20de77b1e3fcef3997372"
     },
     {
       "path": "entities/trade-route/levantine-tobacco-trade/index.html",
-      "bytes": 10314,
-      "sha256": "4d9bc0b52cc0e83b9c37f3f73de97a6312facac13be26fe815ff52ce26ae0127"
+      "bytes": 12938,
+      "sha256": "fd46762ec10510c075bee123af9d273732f607ba76f384d1b83dc098dd936f26"
     },
     {
       "path": "entities/trade-route/railway-network/index.html",
-      "bytes": 9600,
-      "sha256": "3425c63bb1bccbcc982301813065842dc8240a9a29902805a069c18ada154e7b"
+      "bytes": 12224,
+      "sha256": "8bea6db5bc34f85f2eff845240c0d34f70cf0c261be223fec5f9d9ead94152ad"
     },
     {
       "path": "eras/industrial/index.html",
-      "bytes": 59129,
-      "sha256": "f088fec62a86e2a17aa60d1b87ce4bd9939dffcb0e862322fcfa6bffe357ffe9"
+      "bytes": 61753,
+      "sha256": "1986a29cd984a754efc71c27f2d8fbead4655e05886791b75574f43d6d7497e4"
     },
     {
       "path": "explore/index.html",
-      "bytes": 34139,
-      "sha256": "d116139a94d789ecd8b4b5a55611ac0471fc44c34f9e30dcc014fed401906563"
+      "bytes": 36763,
+      "sha256": "ca4658ab2c861acd510bb8d7ba84fc644d0c8e233dcf6803ee0ace5ccc2cff6e"
     },
     {
       "path": "favicon.svg",
@@ -4217,8 +4217,8 @@
     },
     {
       "path": "glossary/index.html",
-      "bytes": 12707,
-      "sha256": "5feeade03aaf4316ddc7532de4bd24edbf6fa078118849033b832d3fe99398a0"
+      "bytes": 15331,
+      "sha256": "568b0b45d7debf362c133424a61b21ce596497f6e4bcac999aaf30a250bd33ba"
     },
     {
       "path": "icons/apple-touch-icon.png",
@@ -4247,13 +4247,13 @@
     },
     {
       "path": "images/index.html",
-      "bytes": 347052,
-      "sha256": "d9be9c8e84f63b18470dff24fc8a93f653aaf0d17ac3fc34e5470ee74cf1c815"
+      "bytes": 349676,
+      "sha256": "88bc9f35b4b4f7f276b2ab22be7537deef1b10b5c59bd24e09edcd8aa7aeffae"
     },
     {
       "path": "index.html",
-      "bytes": 28799,
-      "sha256": "171d1022390d1f2414cbeee72d9dec9daed75d9a7c09c6d586a1c4b9e2f1640a"
+      "bytes": 31423,
+      "sha256": "9703faa899091c74fb389d3d21da30dcc5698ee9c9556aec91c7b66c677843aa"
     },
     {
       "path": "manifest.webmanifest",
@@ -4287,33 +4287,33 @@
     },
     {
       "path": "series/deli/index.html",
-      "bytes": 13057,
-      "sha256": "e6d2456e835b6a78c0b5445e6696015a3e5bfb3fc3f80e90f9b4e923095183be"
+      "bytes": 15681,
+      "sha256": "ab4d0f0e444fe3df1abf3968af1160f7cc9c38803d7ee93429ce77b88b60172a"
     },
     {
       "path": "series/index.html",
-      "bytes": 10734,
-      "sha256": "fcb7347c0741bf0a32a4d47155aac66c8d62c2bdd49d7a6c06cd8ab777f89a25"
+      "bytes": 13358,
+      "sha256": "849a569ef4f15559c9031dedb63b92ceb4301908fceb7b632fce8a29f2d1bfc2"
     },
     {
       "path": "series/ottoman-tobacco/index.html",
-      "bytes": 11923,
-      "sha256": "f97c64164a0da1133b90f476ba91f430dfabc005bc44937c151b71a37b133769"
+      "bytes": 14547,
+      "sha256": "e7f223ab661f55cdcc8ff9177441eb2b41874436b9de029f419739691f5d42e2"
     },
     {
       "path": "series/rong/index.html",
-      "bytes": 10553,
-      "sha256": "0ba8c0d208d67a43f03b006a186592f1ad0f032cf5162f5018379a4204766bd0"
+      "bytes": 13177,
+      "sha256": "6d43426475c0ffb4f4dc59b4c949ad5225a416a33df72d21f01d3f87e9e81649"
     },
     {
       "path": "series/standard-oil/index.html",
-      "bytes": 10476,
-      "sha256": "f08f078db15943845d4a205a6fe4c277f62c62b24d2a2cd206aac3819d526f5e"
+      "bytes": 13100,
+      "sha256": "fd200565494d12a3441f31601e190574a77f57668aeeec65f225ff741a29d3ae"
     },
     {
       "path": "series/tata/index.html",
-      "bytes": 14627,
-      "sha256": "a73572db13ff7ab337b970be9b697bf714cfac512064fba893e1617e13bdecf2"
+      "bytes": 17251,
+      "sha256": "8265dbc42ebcc8035b7908188038a370849239960d22e87722b42b1ecc33c09b"
     },
     {
       "path": "sitemap.xml",
@@ -4322,173 +4322,173 @@
     },
     {
       "path": "stories/australian-wool-zh/index.html",
-      "bytes": 33999,
-      "sha256": "0adbf1805210c75399d5431c063a0b83e1ec2e4b85c1ed95926de0bac0a52582"
+      "bytes": 36623,
+      "sha256": "59fe70f07ac9b7f2c4516c7cd5c227ba2f3b2dd0ed93616f6a522b462121f373"
     },
     {
       "path": "stories/canned-food-zh/index.html",
-      "bytes": 38465,
-      "sha256": "7c714ed60ad74457787026b74d1d30ab1eb90efb1ad495de964b30e38adcc4ed"
+      "bytes": 41089,
+      "sha256": "1d83dbb78762e127e7e68afedf58ec1b260c2aa7f3e7354a114a9a2d68c4c97a"
     },
     {
       "path": "stories/gold-standard-zh/index.html",
-      "bytes": 38785,
-      "sha256": "e541dc06cc8afdb440f482b0a443eb03d55af32c9571f14e2edd3eb5da539bf4"
+      "bytes": 41409,
+      "sha256": "1176c5c0791cadf36f1eb8c81683c1f254c917efba5a3039de3a567449d5bab4"
     },
     {
       "path": "stories/homestead-strike-zh/index.html",
-      "bytes": 55416,
-      "sha256": "81597b05cd572a6791e28652cca984172ce38068fdcac94427d578828bd34393"
+      "bytes": 58040,
+      "sha256": "417709056a7155ca3c3e8845bd6d8674d95cd7006133e48c48f6c87688cd129e"
     },
     {
       "path": "stories/industrial-carnegie-steel-zh/index.html",
-      "bytes": 38795,
-      "sha256": "bf5a18d1c6d0751fd84e968e9c56e067c044bf24be9096be3b426160013d3b7d"
+      "bytes": 41419,
+      "sha256": "0caba2a006f1811e719a073ac90cf4d45de61eb88f57a95705aa7ef6437316d4"
     },
     {
       "path": "stories/industrial-central-west-asia-labor-zh/index.html",
-      "bytes": 48162,
-      "sha256": "19532188fb91a0017da2b3273034efc04b877eecdb06bc57e190274375e22253"
+      "bytes": 50786,
+      "sha256": "9be11d8353575bdc88d9dec540335edf5335515131171475e82af8e28390fcb6"
     },
     {
       "path": "stories/industrial-central-west-asia-state-zh/index.html",
-      "bytes": 47784,
-      "sha256": "ca5797a5359c9d1be02a8bbeb59910ed54d9e50e09b6576c247697b4947ad3cb"
+      "bytes": 50408,
+      "sha256": "f2a39a4a2248e6e395f434c266fcfbeda464ce00780cdf501723924cc32e6b67"
     },
     {
       "path": "stories/industrial-central-west-asia-trade-zh/index.html",
-      "bytes": 59678,
-      "sha256": "74e8d7e5845e062c6513930f952bf321ce3ba1a0de2fc25ac89e0083a9219925"
+      "bytes": 62302,
+      "sha256": "c3a54d9eea7ae0f00fed1b39f0fac7678124c485c84d261bdfe6902bd3aeff5d"
     },
     {
       "path": "stories/industrial-east-asia-transport-zh/index.html",
-      "bytes": 54600,
-      "sha256": "6c227d6d8bf1c511a89592656d5cb34e0a155907d7abf80a1061199a82e2045c"
+      "bytes": 57224,
+      "sha256": "428a48d74be952b10074611c00d3c63b97f9244ee7376e58e735c754a0eb8c2a"
     },
     {
       "path": "stories/industrial-egypt-cotton-world-market-zh/index.html",
-      "bytes": 46616,
-      "sha256": "85dc8f3606189acaa87bf764bcdb450d6e3f1be0d8a144e82e213204a49c5f7f"
+      "bytes": 49240,
+      "sha256": "4e056878b85a308bfae14c1927e5610de1d2d7c1f9d26c0a1c9b2fb59480a7bb"
     },
     {
       "path": "stories/industrial-ford-model-t-assembly-line-zh/index.html",
-      "bytes": 33304,
-      "sha256": "0f6f5f90f564ce56adde6ba907e2f1a1673c5021ca52f43e9905c4a2e5f404fb"
+      "bytes": 35928,
+      "sha256": "c0588932ada5caadc077d98b022217f3c245d6c025b02bf9696eb09a5ba98fe7"
     },
     {
       "path": "stories/industrial-industrial-labor-workers-organizations-zh/index.html",
-      "bytes": 52000,
-      "sha256": "dfd0c8bc60ca037831dbc3115c59f6596bccae114f43c8e247b607b1e7744861"
+      "bytes": 54624,
+      "sha256": "2ca7ddd47ff9b461c95ac78ac6f39f03ffb064e9f99c9c8e124a267a45d28971"
     },
     {
       "path": "stories/industrial-meiji-japan-industrialization-zh/index.html",
-      "bytes": 52854,
-      "sha256": "cd46e7ab3682701c9193501bb0664b2f6337521864423a96bfc297c2f9e14413"
+      "bytes": 55478,
+      "sha256": "e7dd285999419a185d47b8d85fd0c354d31d3e15b69632fb7b82769f55e928a5"
     },
     {
       "path": "stories/industrial-rong-brothers-chinese-industry-zh/index.html",
-      "bytes": 52792,
-      "sha256": "a51e6c5cad691b6cde3a065927b1ff66dd3229b4072a1463ae76a0597cc210cf"
+      "bytes": 55416,
+      "sha256": "58d0c0d98af4d5ba24e3d5352529b2058485ab15fd8a56ed8990ce5de522b511"
     },
     {
       "path": "stories/industrial-south-asia-consumption-zh/index.html",
-      "bytes": 94505,
-      "sha256": "0832328ed6ca25dabd222ed002644f292784e0998402a7747f13fb32f3f871df"
+      "bytes": 97129,
+      "sha256": "ac2af3af56e8b46eeebcd818e0c2735a7bb958b9f192f27763f1754a147ea113"
     },
     {
       "path": "stories/industrial-south-asia-empire-zh/index.html",
-      "bytes": 38262,
-      "sha256": "bc3e4d4002567b13ae63a8c1655cd0be83f8f1875e5fda586d79616359e49963"
+      "bytes": 40886,
+      "sha256": "ee39db982f43f82965a9a2bdd2479e5a007cae4eb57ddf4f0ea8d6b0d9f52d46"
     },
     {
       "path": "stories/industrial-south-asia-information-zh/index.html",
-      "bytes": 41543,
-      "sha256": "09a5e17005d00e31bb7cd80912f5568000d55b39cdef962e7d3a302e93beaf85"
+      "bytes": 44167,
+      "sha256": "9b8bea6c704de0ad4bf28943d8a640c20d820e86fd046c1a47588ad4c86a69e6"
     },
     {
       "path": "stories/industrial-south-asia-organization-zh/index.html",
-      "bytes": 38224,
-      "sha256": "4b332b91bad0d5a6c89a3331e73edaf836c00a58cc8bee91bf8f2620e412318b"
+      "bytes": 40848,
+      "sha256": "18238d99ad2b7a8ec7864c0e626de20c374eb11acb5a0c42fb73f714223fa095"
     },
     {
       "path": "stories/industrial-south-asia-technology-zh/index.html",
-      "bytes": 37296,
-      "sha256": "6b0334b49ab30bf187a2e208c5c9b32b9a1376a9a48230b487cb094367c3c828"
+      "bytes": 39920,
+      "sha256": "e23595a7d9164e63fd2ab94fdf11688473117d9920cde44a5884e2d61ba5a4d8"
     },
     {
       "path": "stories/industrial-south-asia-transport-zh/index.html",
-      "bytes": 80462,
-      "sha256": "1be3157bf0d2e8dbce703b102f7fb04c6e9b226ab7476e8d13a178000865a6a9"
+      "bytes": 83086,
+      "sha256": "46b4e3a5b124e965c87d8a38c8bf1cfe884cfb2c9c2212df2442028695eed5e8"
     },
     {
       "path": "stories/industrial-southeast-asia-consumption-zh/index.html",
-      "bytes": 40385,
-      "sha256": "bfb30206ae16bb61841cc730d56a58eae8e4be5d00abeb21c95910821ff3ae3e"
+      "bytes": 43009,
+      "sha256": "6160b0e0b2e8ab268b7834ab781ad2a1da8894d6a1cbc6f6702d934f201e32f4"
     },
     {
       "path": "stories/industrial-southeast-asia-finance-zh/index.html",
-      "bytes": 39852,
-      "sha256": "632833db170bc1d5a18dc3629c25e4c086799b16961320d7e727ac455f0e8049"
+      "bytes": 42476,
+      "sha256": "ddc0a8e5690fd1e63c368a07991f3d0eccf6740236e6d573589e92999479ceeb"
     },
     {
       "path": "stories/industrial-southeast-asia-production-zh/index.html",
-      "bytes": 55884,
-      "sha256": "2bbbef2c66bf880d0b87765bceddd0aa74ff6a4cf035fe051ecaa2c7bde4480b"
+      "bytes": 58508,
+      "sha256": "3549e721419fbdf4dbfd05fca9cf57a23ec5f93c577793ecc2887d684bac0b18"
     },
     {
       "path": "stories/industrial-southeast-asia-trade-zh/index.html",
-      "bytes": 43468,
-      "sha256": "c5649f5adc50b0c0b5aedb215c2a20324fd2122e600aa692bbec6b4c8cb4ce01"
+      "bytes": 46092,
+      "sha256": "1154ae5cf6d3a683e979c2b2a37d2478a6030828a0baf46982164fa746bdd8e9"
     },
     {
       "path": "stories/industrial-southeast-asia-transport-zh/index.html",
-      "bytes": 42465,
-      "sha256": "992f03e1958923495d96dce2972d6bd2e6d5a5ba20fb6d74146d3afaa4cdc16f"
+      "bytes": 45089,
+      "sha256": "99f4ebf29a3ed315b4e46b6848d746246445a85dc59be2516d73f21e5c7f898c"
     },
     {
       "path": "stories/industrial-standard-oil-monopoly-zh/index.html",
-      "bytes": 77258,
-      "sha256": "e7dfd3e74342c8f0403b12e4d0799957ba0937f72a6a9de6b32a2ddbc469ddb6"
+      "bytes": 79882,
+      "sha256": "cd4147a82deb216cf56f426b46d4212c1fe41cd5a2ba98f1ae1a93cffcb5ba4e"
     },
     {
       "path": "stories/industrial-tata-indian-national-industry-zh/index.html",
-      "bytes": 37106,
-      "sha256": "4571ef5597c5136180c96bff8ce77cf7487fc9152571e9e3a6c7998995964a50"
+      "bytes": 39730,
+      "sha256": "0b6b1e37e88506f0c99586571ba62ea29abeb6301b50538170912a51e7663f15"
     },
     {
       "path": "stories/railway-telegraph-zh/index.html",
-      "bytes": 37429,
-      "sha256": "80c359bf07fae44a5f02da0592c8228b0dc06ffec209b55dbe66a36350518a27"
+      "bytes": 40053,
+      "sha256": "bb2b81cf0c574bf5b290dd20a4dfd000ad75389702c1183c0578ef319da7a52b"
     },
     {
       "path": "stories/rong-brothers-zh/index.html",
-      "bytes": 53640,
-      "sha256": "546b9e9d3ad236b36606ac3903309f8d725da4ea64c7ac8a848b6d4a63d29e3f"
+      "bytes": 56264,
+      "sha256": "1a3275d23dabda8653c04731df49b308663b68c514c9033e7c9c1014a82c5740"
     },
     {
       "path": "stories/russian-railway-serfdom-zh/index.html",
-      "bytes": 42644,
-      "sha256": "60eb4d8a52824884842a0d5de66b66c5ef9a52b575aeb1e55cf41f4f89e45619"
+      "bytes": 45268,
+      "sha256": "8ea0df36d22ff2a1b20b8769304d7deb3557b76ae3c4f16cd1cb9967e4e5933d"
     },
     {
       "path": "stories/standard-oil-zh/index.html",
-      "bytes": 50522,
-      "sha256": "dead9ece4376328d46d5afedf139be9f1f6431aa36206885ead0ac0305aa02ea"
+      "bytes": 53146,
+      "sha256": "4c31a6b4b76366e7460b36529387a606698dac956b29d363c48fa5bef7827605"
     },
     {
       "path": "stories/suez-canal-zh/index.html",
-      "bytes": 30527,
-      "sha256": "85a8eb7afb61b82cd638f005f5664d7c0fb30f5bcd197905f93175b8a36993e2"
+      "bytes": 33151,
+      "sha256": "766723a2a7a9fe4ac204af0563e5b3bc38dc3bdde91cbe1d0aae730d37dd0b90"
     },
     {
       "path": "stories/tata-steel-zh/index.html",
-      "bytes": 57896,
-      "sha256": "69b7f10b39e78d9b3785f256f03c16952e2ba7c7ede004196b6f3068e2143d0b"
+      "bytes": 60520,
+      "sha256": "11e2f7b80fa8d98b4a07b6109c75742791737710dba2fda4d6f03e998cc42378"
     },
     {
       "path": "stories/women-clerks-zh/index.html",
-      "bytes": 35414,
-      "sha256": "52ffad6001fe70294a877c4f9fc8406691b021ca2b933667b7bc660b28e38d5d"
+      "bytes": 38038,
+      "sha256": "d6881972bf5b1544c841e01cddc62a73dc6c88e29361b17ce2e2f71aa1e6d62c"
     },
     {
       "path": "sw.js",
@@ -4497,18 +4497,18 @@
     },
     {
       "path": "world/index.html",
-      "bytes": 11806,
-      "sha256": "d64cd9a595237c3c4bacd8c438eb8df841d02cd73783011fdb015e379ea3350b"
+      "bytes": 14430,
+      "sha256": "c401c4240296f3b839da1c1c5c7e058eef40ef7650f785efb0994cbef0a262f0"
     },
     {
-      "path": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.YGHWGoSQ.js",
-      "bytes": 8179,
-      "sha256": "8ad43a3c417e306297ecdfd74536d14c3f4ca7b58963c90d29d7e7d8b0dda22d"
+      "path": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.Cluz4eAR.js",
+      "bytes": 8399,
+      "sha256": "3522a84a10c7053b0528a017ac6a006c809f1f3c0be54d152ec4ec372fbf0806"
     },
     {
-      "path": "_astro/index.CkhoTEEn.css",
-      "bytes": 39487,
-      "sha256": "803b72cb038fc375b1bc96ae6e73e04b21d37af957f218a32c106ec6d76902f1"
+      "path": "_astro/index.BH3WHVQ7.css",
+      "bytes": 42414,
+      "sha256": "9335f8467a890b5c85c11aabf919c18374106da77aa7b76f57a4a605ad68733d"
     }
   ]
 }
