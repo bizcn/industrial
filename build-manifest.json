@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T03:59:44.441Z",
+  "generatedAt": "2026-12-04T04:52:48.437Z",
   "pages": 548,
   "indexablePages": 548,
   "searchDocuments": 466,
@@ -3212,8 +3212,8 @@
     },
     {
       "path": "en/stories/industrial-ford-model-t-assembly-line-en/index.html",
-      "bytes": 36403,
-      "sha256": "c903e66e1bfa0300182c5b97bb48c9c68a82c26adcf45dd4fa5535e39134aec4"
+      "bytes": 36262,
+      "sha256": "45a904ba3f9d9926f91702a25fdd3ea11e553000f151291aaa465832b5535b38"
     },
     {
       "path": "en/stories/industrial-industrial-labor-workers-organizations-en/index.html",
@@ -3297,8 +3297,8 @@
     },
     {
       "path": "en/stories/railway-telegraph-en/index.html",
-      "bytes": 40747,
-      "sha256": "c3fc8bbed79789aee73e1c954a240a5a4ff1a83f59bf4855cc7b504ad18cc5bc"
+      "bytes": 40755,
+      "sha256": "ec48f35909124ed4b160812426f817df1e52397fc8120a13c32a4e19139f20ce"
     },
     {
       "path": "en/stories/rong-brothers-en/index.html",
@@ -3312,8 +3312,8 @@
     },
     {
       "path": "en/stories/standard-oil-en/index.html",
-      "bytes": 54305,
-      "sha256": "ca724d9356c07686eaab3b9a9df20c04f89ea26535fcb65cd5a6a78b22b6b90b"
+      "bytes": 54313,
+      "sha256": "188418fe96e689342700d85744470f899dbeb9906d896d1f517b4f6e6c797088"
     },
     {
       "path": "en/stories/suez-canal-en/index.html",
@@ -4372,8 +4372,8 @@
     },
     {
       "path": "stories/industrial-ford-model-t-assembly-line-zh/index.html",
-      "bytes": 35349,
-      "sha256": "8534bd98b37f58bf01cfa22e6b1684c04c8dd04de55e6f86c871dacb98580ea0"
+      "bytes": 35218,
+      "sha256": "108c1bfcd6c595be290d5c7d6064488662795c84cf600d0aa8386f2f0044caad"
     },
     {
       "path": "stories/industrial-industrial-labor-workers-organizations-zh/index.html",
@@ -4457,8 +4457,8 @@
     },
     {
       "path": "stories/railway-telegraph-zh/index.html",
-      "bytes": 39474,
-      "sha256": "752b21628f0d7a8537fcea3dcd1833d2c24f6dc7eddc7840e1587f22761f7cd3"
+      "bytes": 39479,
+      "sha256": "3432e5badb3a85985c7010c0868a4af570208b07c47a3098ab77db31f7937471"
     },
     {
       "path": "stories/rong-brothers-zh/index.html",
@@ -4472,8 +4472,8 @@
     },
     {
       "path": "stories/standard-oil-zh/index.html",
-      "bytes": 52567,
-      "sha256": "51715c8dc3cf2e1847b497f99039f1162228a6b7d7f1d1f8fa99e4e147458d10"
+      "bytes": 52572,
+      "sha256": "55dd6570addbf06bcaba63dff8952b6b3ef07c8b408077a8fe99c5af7dd51e7a"
     },
     {
       "path": "stories/suez-canal-zh/index.html",
@@ -4493,7 +4493,7 @@
     {
       "path": "sw.js",
       "bytes": 2750,
-      "sha256": "3aff97f9e53dd175b1dc366422c52f13cfbe5452f0839048f77d497e438a1bf4"
+      "sha256": "aa60077a1f919fff55104d47ddacc226622eb04159e9ca0dfecab8574b31607f"
     },
     {
       "path": "world/index.html",
