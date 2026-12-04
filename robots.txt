@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://industrial.bizcn.org/sitemap.xml
